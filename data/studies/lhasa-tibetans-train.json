@@ -1,0 +1,27 @@
+{
+ "id": "lhasa-tibetans-train",
+ "source": "gonggalanzi-2017",
+ "place": "Lhasa, 3,658 m, by day 3",
+ "arrive_from": 50,
+ "nights_before": [
+  2800
+ ],
+ "plan": "typical",
+ "sleep_alt": 3658,
+ "day_alt": 3658,
+ "n": 859,
+ "ill": 9,
+ "rate": 1.0,
+ "score": "Lake Louise score with the sleep question",
+ "cutoff": "4 or more, with a headache",
+ "scale": "lls4",
+ "asked": "stay",
+ "night_number": 1,
+ "who": "Tibetan students after seven years in the lowlands",
+ "how_up": "train",
+ "metres_per_night": 858,
+ "medicine": "none",
+ "use": "not-used",
+ "notes": "1.2% of those free of symptoms before leaving.",
+ "why_not": "Tibetans carry inherited protection; the model is about lowlanders"
+}

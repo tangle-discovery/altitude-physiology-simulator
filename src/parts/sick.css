@@ -1,0 +1,28 @@
+#sick{padding:44px var(--gut) 72px}#sick .part{margin:0 auto;max-width:40rem;overflow-anchor:none}
+.sick{font-size:20px;line-height:1.4}.sick h2{font-size:clamp(36px,10vw,56px)}.sick h3{font-size:30px;line-height:1.1;margin:0 0 10px}.sick h2:focus,.sick h3:focus{outline:none}
+.sick p+p{margin-top:.7em}.sick b{font-weight:600}.sick a{color:inherit}.sick-lead{font-size:23px;margin:12px 0 14px}
+.sick-act{font:400 clamp(25px,6.8vw,42px)/1.12 Plate,Georgia,serif}.sick-act:not(:empty){border:4px solid var(--snow);padding:16px;margin:0 0 18px;position:sticky;top:54px;z-index:5;background:var(--night)}
+.sick-call{font-size:17px;line-height:1.5;border-left:4px solid var(--sign);background:#ffffff10;padding:12px 15px;margin:0 0 20px}.sick-call b{font-weight:600}.sick-call a{color:inherit}
+.sick-list,.sick-hours{border-bottom:1px solid #ffffff3d}
+.sick-row{display:flex;gap:16px;align-items:center;min-height:68px;padding:10px 0;border-top:1px solid #ffffff3d;cursor:pointer;line-height:1.25;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.sick-row input{appearance:none;-webkit-appearance:none;flex:none;width:36px;height:36px;margin:0 0 0 3px;border:2px solid var(--snow);display:grid;place-content:center;color:var(--night);cursor:pointer}
+.sick-row input[type=radio]{border-radius:50%}.sick-row input:checked{background:var(--snow)}.sick-row input:checked:after{content:"\2715";font-size:24px;line-height:1}.sick-row input[type=radio]:checked:after{content:"";width:14px;height:14px;border-radius:50%;background:var(--night)}
+.sick-sub{display:block;font-size:18px;opacity:.82;margin-top:2px}
+.sick-do{border-left:6px solid var(--snow);padding:4px 0 4px 16px;margin:0 0 16px 18px}
+.sick-try{font-size:18px;margin-top:14px;opacity:.9}
+.sick-sub2{font-size:18px;margin:18px 0 6px;opacity:.9}
+.sick-b{display:block;width:100%;min-height:72px;border:2px solid var(--snow);font-size:23px;margin:18px 0 0}.sick-b[hidden]{display:none}
+.sick-away{margin-top:18px}.sick-rest>section{padding-top:52px;scroll-margin-top:40px}
+.sick-h{font:400 clamp(56px,17vw,92px)/1 Plate,Georgia,serif;min-height:1em}.sick-h span{font:400 20px/1.2 Sign,sans-serif;display:inline-block;vertical-align:middle}
+.sick-step{display:flex;gap:12px;margin:12px 0 4px}.sick-step button{flex:1;min-height:76px;border:2px solid var(--sign);font-size:22px;touch-action:manipulation;user-select:none;-webkit-user-select:none}.sick-step b{font-size:34px;line-height:1;vertical-align:-3px;color:var(--sign);font-weight:400}
+.sick-range{appearance:none;-webkit-appearance:none;display:block;width:100%;height:60px;background:linear-gradient(var(--rock),var(--rock)) center/100% 3px no-repeat;margin:0;cursor:pointer;touch-action:pan-y}
+.sick-range::-webkit-slider-thumb{-webkit-appearance:none;width:44px;height:44px;border-radius:50%;background:var(--sign)}.sick-range::-moz-range-thumb{width:44px;height:44px;border:0;border-radius:50%;background:var(--sign)}
+.sick-pick{margin:4px 0 12px}.sick-pick .pickin{font-size:22px;min-height:60px}
+.sick-l{display:flex;gap:14px;margin-top:14px}.sick-g{flex:none;width:28px;font-size:32px;line-height:1}.sick-l i{font:italic 21px/1.2 Plate,serif;display:block}
+.sick-verdict{font:400 27px/1.18 Plate,Georgia,serif;margin-bottom:14px}
+.sick-net{border-left:3px solid var(--snow);padding:2px 0 2px 14px;margin-top:16px;opacity:.95}
+.sick-opt{display:grid;grid-template-columns:1fr auto;gap:0 14px;align-items:end;border-top:1px solid #ffffff3d;padding:14px 0 16px;margin-top:14px}.sick-opt p{margin:0!important}.sick-opt b{display:block;font-size:24px}
+.sick-n{font:400 46px/1 Plate,serif;text-align:right}.sick-n span:last-child{font:400 18px Sign,sans-serif}.sick-n .mk{line-height:1}.sick-n .mk:after{width:9px;height:9px;vertical-align:.7em}.sick .pickin::placeholder{color:#c3cad4;opacity:1}
+.sick-hund{grid-column:1/3;display:block;width:100%;height:28px;margin-top:8px}.sick-hund path{stroke:var(--snow);stroke-width:2}
+.sick-more{border-bottom:1px solid #ffffff3d}.sick-more summary{min-height:64px;display:flex;align-items:center;cursor:pointer;text-decoration:underline;text-underline-offset:5px}.sick-more .sick-list{border-bottom:0}
+.sick-do i{font:italic 19px/1.2 Plate,serif}

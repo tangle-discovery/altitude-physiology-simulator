@@ -1,0 +1,16 @@
+{
+ "id": "ams-stomach",
+ "name": "No appetite, feeling sick, being sick",
+ "of": "ams",
+ "plain": "Food you would normally eat puts you off. Vomiting is the stronger sign.",
+ "test": "Would you eat your favourite meal now?",
+ "first_hours": [
+  2,
+  24
+ ],
+ "do_now": "If it does not pass with rest, or gets worse, go down 300 to 1,000 m, with someone. Do not sleep higher until it has gone.",
+ "sources": [
+  "cdc-yellow-book-altitude",
+  "roach-2018"
+ ]
+}

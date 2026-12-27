@@ -1,0 +1,14 @@
+{
+  "id": "porters-are-lowlanders-too",
+  "say": "The person carrying the bags may be from the lowlands and as open to altitude as you. In one 22-day trek, [[p:basnyat-litch-1997|everyone who had to be evacuated was a porter]]. Ask how they slept, and mean it.",
+  "why": "Porters and Western trekkers fell ill [[p:basnyat-litch-1997|about equally often, 52% and 55%]].",
+  "when": {
+    "place": "people",
+    "min_alt": 3000,
+    "night": null
+  },
+  "kind": "wish",
+  "sources": [
+    "basnyat-litch-1997"
+  ]
+}

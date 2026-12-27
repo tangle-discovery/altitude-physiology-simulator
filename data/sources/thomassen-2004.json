@@ -1,0 +1,12 @@
+{
+  "id": "thomassen-2004",
+  "cite": "Thomassen 2004, Am J Emerg Med",
+  "title": "Carbon monoxide poisoning while using a small cooking stove in a tent",
+  "year": 2004,
+  "link": "https://doi.org/10.1016/j.ajem.2004.02.011",
+  "design": "experiment, no comparison group",
+  "n": 7,
+  "who": "healthy men with a kerosene stove burning in a small tent for two hours",
+  "found": "carbon monoxide took up 21.5% of the haemoglobin while the finger probe only slipped from 98 to 95.3%",
+  "read": "abstract"
+}

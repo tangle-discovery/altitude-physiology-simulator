@@ -1,0 +1,14 @@
+{
+ "id": "ascent-rate-the-500-rule",
+ "say": "Above 3,000 m, guides keep a simple rule: let the height you sleep at rise [[p:luks-2024|no more than about 500 m a night, with a rest day every 3 to 4 days]].",
+ "why": "It is the Wilderness Medical Society's graded advice, and it is close to what the drag here teaches by hand: it is the night you sleep at, more than the height you touch by day, that sets the odds, so a big jump in sleeping height is the thing to break up.",
+ "when": {
+  "place": "trip",
+  "min_alt": 2500,
+  "night": null
+ },
+ "kind": "craft",
+ "sources": [
+  "luks-2024"
+ ]
+}

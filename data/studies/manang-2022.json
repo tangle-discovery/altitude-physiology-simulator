@@ -1,0 +1,31 @@
+{
+ "id": "manang-2022",
+ "source": "cameron-2026",
+ "place": "Manang, Nepal, 3,500 m",
+ "arrive_from": 800,
+ "nights_before": [
+  1100,
+  1500,
+  2100,
+  2700,
+  3200
+ ],
+ "plan": "typical",
+ "sleep_alt": 3500,
+ "day_alt": 3500,
+ "n": 143,
+ "ill": 64,
+ "rate": 44.8,
+ "score": "Lake Louise score with the sleep question",
+ "cutoff": "3 or more, with a headache",
+ "scale": "lls3",
+ "asked": "stay",
+ "night_number": 1,
+ "who": "adults",
+ "how_up": "on foot and by jeep",
+ "metres_per_night": 300,
+ "medicine": "49% on acetazolamide",
+ "use": "not-used",
+ "notes": "",
+ "why_not": "half the group took acetazolamide"
+}

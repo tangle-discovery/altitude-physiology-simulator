@@ -1,0 +1,12 @@
+{
+ "id": "baillie-2009",
+ "cite": "Baillie 2009, QJM",
+ "title": "Oral antioxidant supplementation does not prevent acute mountain sickness: double blind, randomized placebo-controlled trial",
+ "year": 2009,
+ "link": "https://doi.org/10.1093/qjmed/hcp026",
+ "design": "randomised, blinded trial",
+ "n": 83,
+ "who": "volunteers taken to 5,200 m in Bolivia",
+ "found": "66% ill on placebo and 69% on antioxidant vitamins at day two",
+ "read": "abstract"
+}

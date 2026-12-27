@@ -1,0 +1,14 @@
+{
+  "id": "a-third-of-the-urinals",
+  "say": "Two huts on Mont Blanc had their men's urinals quietly sampled. [[p:robach-2016|More than a third]] of 430 samples held a drug: mostly the altitude tablet, then sleeping pills. The strong ones around you may have had help.",
+  "why": "Robach, a machine hidden in the plumbing, no names taken. Women could not be sampled. A sample is not a person, and a drug may be there for another illness. Useful the next time you feel like the only one struggling.",
+  "when": {
+    "place": "people",
+    "min_alt": 3000,
+    "night": null
+  },
+  "kind": "feel",
+  "sources": [
+    "robach-2016"
+  ]
+}

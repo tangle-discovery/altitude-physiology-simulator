@@ -1,0 +1,45 @@
+{
+ "id": "everest-base-camp-rushed",
+ "name": "Everest base camp, 8 days",
+ "home": 50,
+ "nights": [
+  {
+   "name": "Kathmandu",
+   "alt": 1324
+  },
+  {
+   "name": "Phakding",
+   "alt": 2610
+  },
+  {
+   "name": "Namche Bazaar",
+   "alt": 3440
+  },
+  {
+   "name": "Namche Bazaar",
+   "alt": 3440
+  },
+  {
+   "name": "Tengboche",
+   "alt": 3860
+  },
+  {
+   "name": "Dingboche",
+   "alt": 4410
+  },
+  {
+   "name": "Lobuche",
+   "alt": 4940
+  },
+  {
+   "name": "Gorak Shep",
+   "alt": 5164,
+   "day": 5364
+  }
+ ],
+ "hoursUp": 4,
+ "note": "Home height is our assumption: a lowland city. The same trail without the second night at Dingboche, then a helicopter out.",
+ "sources": [
+  "itinerary-ebc-8-days"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "id": "gertsch-2004",
+ "cite": "Gertsch 2004, BMJ",
+ "title": "Randomised, double blind, placebo controlled comparison of ginkgo biloba and acetazolamide for prevention of acute mountain sickness among Himalayan trekkers: the prevention of high altitude illness trial (PHAIT)",
+ "year": 2004,
+ "link": "https://doi.org/10.1136/bmj.38043.501690.7c",
+ "design": "randomised, blinded trial",
+ "n": 614,
+ "who": "trekkers from 4,280 or 4,358 m to 4,928 m",
+ "found": "34% ill on placebo, 12% on acetazolamide, 35% on ginkgo, 14% on both",
+ "read": "abstract"
+}

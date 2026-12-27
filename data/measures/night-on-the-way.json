@@ -1,0 +1,16 @@
+{
+ "id": "night-on-the-way",
+ "name": "One night at about 1,600 to 2,400 m first",
+ "kind": "habit",
+ "short": "Travel surveys say people who sleep a night or two part of the way up are ill less. Nobody has tested it by drawing lots, and the newest guideline says so plainly.",
+ "compared_with": "flying or driving straight to the high bed",
+ "effect": null,
+ "harms": "None known, apart from the day it takes.",
+ "who_left_out": "No trial, so nobody can say who gains most.",
+ "belief": "That a night in a city such as Denver is proven. It makes sense, and that is all.",
+ "sources": [
+  "luks-2024",
+  "croughs-2011",
+  "honigman-1993"
+ ]
+}

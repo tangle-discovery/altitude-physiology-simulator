@@ -1,0 +1,30 @@
+{
+ "id": "machermo-2010",
+ "source": "newcomb-2011",
+ "place": "Machermo, Nepal, 4,470 m",
+ "arrive_from": 1300,
+ "nights_before": [
+  2800,
+  3440,
+  3440,
+  3680,
+  4110
+ ],
+ "plan": "typical",
+ "sleep_alt": 4470,
+ "day_alt": 4470,
+ "n": 131,
+ "ill": 28,
+ "rate": 21.4,
+ "score": "Lake Louise score with the sleep question",
+ "cutoff": "3 or more, with a headache",
+ "scale": "lls3",
+ "asked": "morning",
+ "night_number": 1,
+ "who": "adults",
+ "how_up": "plane, then on foot",
+ "metres_per_night": 360,
+ "medicine": "some",
+ "use": "held-out",
+ "notes": "Trekkers only. 21% of 131 gives 28."
+}

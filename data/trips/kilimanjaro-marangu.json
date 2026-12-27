@@ -1,0 +1,33 @@
+{
+ "id": "kilimanjaro-marangu",
+ "name": "Kilimanjaro by the Marangu route, 5 days",
+ "home": 50,
+ "nights": [
+  {
+   "name": "Moshi",
+   "alt": 900
+  },
+  {
+   "name": "Mandara Hut",
+   "alt": 2750
+  },
+  {
+   "name": "Horombo Hut",
+   "alt": 3720
+  },
+  {
+   "name": "Kibo Hut",
+   "alt": 4703
+  },
+  {
+   "name": "Horombo Hut",
+   "alt": 3720,
+   "day": 5895
+  }
+ ],
+ "hoursUp": 6,
+ "note": "Home height is our assumption: a lowland city. Three new heights on three nights in a row. Moshi at about 900 m is from general knowledge.",
+ "sources": [
+  "itinerary-marangu-5-days"
+ ]
+}

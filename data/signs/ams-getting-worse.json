@@ -1,0 +1,16 @@
+{
+ "id": "ams-getting-worse",
+ "name": "Worse on the second day at the same height",
+ "of": "ams",
+ "plain": "Mountain sickness usually settles in 12 to 48 hours if you climb no higher. If it grows instead, something is wrong.",
+ "test": "Compare this morning with yesterday morning, out loud, with someone who slept near you.",
+ "first_hours": [
+  24,
+  72
+ ],
+ "do_now": "Go down today, with someone. Getting worse at the same height means the plan has failed, not you.",
+ "sources": [
+  "cdc-yellow-book-altitude",
+  "luks-2024"
+ ]
+}

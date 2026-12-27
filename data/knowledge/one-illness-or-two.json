@@ -1,0 +1,16 @@
+{
+  "id": "one-illness-or-two",
+  "say": "Is the common headache the first step to the deadly brain swelling, or a separate thing that comes first? Specialists disagree. Nobody can tell from inside a headache, so any that gets worse gets one answer: down.",
+  "why": "One scan study concluded the two [[p:mairer-2012|do not share a cause]]; another saw changes [[p:schoonman-2008|that tracked how ill people felt]]. A 2026 review thinks even the common illness is [[p:burtscher-j-2026|more than one]]. The treatments are the same for now, which is why the quarrel does not change what you do.",
+  "when": {
+    "place": "brain",
+    "min_alt": 3000,
+    "night": null
+  },
+  "kind": "dispute",
+  "sources": [
+    "mairer-2012",
+    "schoonman-2008",
+    "burtscher-j-2026"
+  ]
+}

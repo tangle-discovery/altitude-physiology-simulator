@@ -1,0 +1,17 @@
+{
+ "id": "alcohol",
+ "name": "Alcohol",
+ "kind": "habit",
+ "short": "At 3,000 m a few drinks lowered blood oxygen and breathing in ten young climbers. In a count on Kinabalu, drinkers were ill more often. Another survey found no link.",
+ "compared_with": "no alcohol",
+ "effect": null,
+ "harms": "A hangover feels exactly like mountain sickness, so you lose your warning.",
+ "who_left_out": "No trial has counted who falls ill.",
+ "belief": "That a drink helps you sleep up here. It takes away some of the extra breathing you need.",
+ "sources": [
+  "roeggla-1995",
+  "yang-2020",
+  "horiuchi-2024",
+  "cdc-yellow-book-altitude"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "nussbaumer-ochsner-2012",
+  "cite": "Nussbaumer-Ochsner 2012, Sleep",
+  "title": "Effect of short-term acclimatization to high altitude on sleep and nocturnal breathing",
+  "year": 2012,
+  "link": "https://doi.org/10.5665/sleep.1708",
+  "design": "sleep laboratory measurements before and after ascent",
+  "n": 16,
+  "who": "healthy mountaineers, first and third night at 4,559 m",
+  "found": "breathing pauses and shallow spells went from 0.1 to 60.9 an hour on the first night; sleep got better by the third night although the uneven breathing stayed",
+  "read": "abstract"
+}

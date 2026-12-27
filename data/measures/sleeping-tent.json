@@ -1,0 +1,26 @@
+{
+ "id": "sleeping-tent",
+ "name": "Sleeping in a thin air tent at home",
+ "kind": "device",
+ "short": "As tested, no clear gain. In one trial the few people whose tents really worked were ill less often.",
+ "compared_with": "the same tent with ordinary air",
+ "effect": {
+  "per100_without": 40,
+  "per100_with": 47,
+  "lo": 33,
+  "hi": 68,
+  "n": 140,
+  "trials": 3,
+  "lasted": "the first day at real or pretend height",
+  "interval": "95% interval",
+  "note": "in one trial, among 21 people who truly slept above 2,200 m, 14 in 100 were ill against 52"
+ },
+ "harms": "Bad sleep for weeks before you leave. Cost.",
+ "who_left_out": "People who gave up on the tent.",
+ "belief": "A shortcut to being used to height. The nights you do at home seem to need to be many and high enough.",
+ "sources": [
+  "molano-franco-2019",
+  "dehnert-2014",
+  "luks-2024"
+ ]
+}

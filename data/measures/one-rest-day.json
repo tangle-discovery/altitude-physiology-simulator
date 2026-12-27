@@ -1,0 +1,26 @@
+{
+ "id": "one-rest-day",
+ "name": "One rest day on a fast route",
+ "kind": "habit",
+ "short": "On Kilimanjaro, people who took one spare night at 3,760 m were ill as often at 4,730 m as people who did not. One spare night does not rescue a plan that is far too fast.",
+ "compared_with": "the same route a day quicker, chosen by the walkers themselves",
+ "effect": {
+  "per100_without": 42,
+  "per100_with": 46,
+  "lo": 38,
+  "hi": 55,
+  "n": 149,
+  "trials": 0,
+  "lasted": "counted on the evening of arrival at 4,730 m",
+  "interval": "90% interval worked out by us from the counts",
+  "note": "28 of 67 without and 38 of 82 with. A survey, not a trial: more of the quick group took acetazolamide (26 of 58 against 19 of 78). A gain of up to 9 in 100 could still hide in these numbers. Two other counts on the mountain saw no clear difference either."
+ },
+ "harms": "One more night to pay for, and at a height where some people already sleep badly.",
+ "who_left_out": "Nearly one in four of those asked at the first hut was not seen again at the top hut.",
+ "belief": "Take the extra day and you will be fine. We found no trial of it.",
+ "sources": [
+  "jackson-2010",
+  "davies-2009",
+  "eigenberger-2014"
+ ]
+}

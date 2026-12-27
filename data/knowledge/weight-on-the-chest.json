@@ -1,0 +1,14 @@
+{
+  "id": "weight-on-the-chest",
+  "say": "You may wake with a start, a weight on the chest and not enough air. Sit up, let your breathing settle, take a few steps, lie down again. People in Alpine huts were doing exactly this [[p:mosso-1898|in the 1890s]].",
+  "why": "Mosso, page 186: \"It often happens that one is aroused suddenly from sleep by a sense of discomfort unfelt before, with a weight on the chest and a difficulty in breathing.\" His brother got up in the night, walked a little and slept again. If sitting still does not bring your breath back, that is a different thing and a reason to go down.",
+  "when": {
+    "place": "night",
+    "min_alt": 2500,
+    "night": 1
+  },
+  "kind": "feel",
+  "sources": [
+    "mosso-1898"
+  ]
+}

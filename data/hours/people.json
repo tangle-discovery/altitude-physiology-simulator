@@ -1,0 +1,22 @@
+{
+ "id": "people",
+ "order": 8,
+ "clock": "Meanwhile, in the other beds",
+ "light": "night",
+ "title": "A hundred healthy people on your trip",
+ "part": "hundred",
+ "knows": "people",
+ "lead": "Same height, same day, the same clean bill of health. Some sleep through; some lie awake with a sick head; and nobody can say beforehand which. The spread you see here is drawn from how widely healthy people's breathing drives really differ.",
+ "after": [
+  "This is the heart of it. Fitness does not protect you; young strong people fill the rescue posts. Having been ill before is the best single clue there is, and even that only [[p:macinnis-2015|picks out about half]] of the people who will be ill again.",
+  "Drag the whole crowd up the mountain and watch how far apart two equally healthy bodies drift. Add one night lower down and watch some of the lamps go out."
+ ],
+ "deeper": [
+  "Why the spread is so wide is not fully settled. The strength of the breathing response to low oxygen, which differs severalfold between healthy people, is part of it, but it does not predict illness cleanly either.",
+  "We draw each person from the measured range of that response and a few other knobs. The crowd's spread is honest; which dot is you is not something this, or anyone, can tell you."
+ ],
+ "sources": [
+  "macinnis-2015",
+  "schneider-2002"
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "id": "heart-failure",
+ "name": "Heart failure",
+ "asked": "I have heart failure. Is a mountain trip out of the question?",
+ "short": "Not always. People with steady heart failure managed a few hours at 3,454 m, with about a fifth less effort in them. Nights up high have hardly been studied. If yours is not steady, doctors say stay below 2,500 m.",
+ "known": [
+  "In [[p:schmid-2015|29 people]] with stable heart failure taken to 3,454 m by train, peak effort fell by [[p:schmid-2015|22%]]. Two had mild mountain sickness and one had a short run of a dangerous heart rhythm while exercising flat out. Nobody had to leave early.",
+  "The weaker you are at home, the more height takes. In thin air, each 1,000 m cost healthy people about [[p:agostoni-2000|3%]] of their peak work and the most limited patients about [[p:agostoni-2000|11%]].",
+  "Fluid is the thing to watch. The review for doctors warns that people with heart failure [[p:luks-2022|can hold on to fluid]] up high, and one 78-year-old visitor was found with [[p:letourneau-2020|lungs full of it]].",
+  "European heart societies suggest climbing slowly, [[p:parati-2018|300 to 500 m a day]], and only when the condition is stable. That is expert opinion."
+ ],
+ "unknown": [
+  "A night, or a week. We found no study in which visitors with steady heart failure slept high. In 16 people taken into hospital with worsening heart failure at 2,640 m, [[p:vargas-ramirez-2018|every one]] had sleep apnoea, and oxygen in sleep averaged about [[p:vargas-ramirez-2018|81%]].",
+  "How to tell heart failure from altitude lung swelling on a mountain. Without a scan, often nobody can. The first step is the same: oxygen and down."
+ ],
+ "ask": [
+  "Am I steady enough, and what would make you say no?",
+  "If my weight climbs up there, what do I change, and at what point do I leave?",
+  "Do my water tablets mix safely with acetazolamide, or with a bad stomach?",
+  "Is my implanted device checked and set for exercise?"
+ ],
+ "go_down": [
+  "Your [[p:nhs-heart-failure|weight goes up suddenly]], your ankles swell, or you need more pillows to sleep.",
+  "You wake up fighting for breath, or are breathless sitting still. Go down. It hardly matters which of the two causes it is.",
+  "A racing heartbeat, fainting, or a shock from your device. If there is [[p:nhs-heart-attack|squeezing chest pain]] too, stay still and call for rescue."
+ ],
+ "left_out": "Women (4 of the 29), people with unsteady heart failure, and people whose heart pumps well but is stiff. That last kind is common in older people.",
+ "sources": [
+  "schmid-2015",
+  "agostoni-2000",
+  "luks-2022",
+  "letourneau-2020",
+  "parati-2018",
+  "vargas-ramirez-2018",
+  "nhs-heart-failure",
+  "nhs-heart-attack"
+ ]
+}

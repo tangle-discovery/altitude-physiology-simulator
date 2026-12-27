@@ -1,0 +1,14 @@
+{
+  "id": "heat-looks-like-height",
+  "say": "On a hot climb, heat and height look the same: [[p:yamakei-clinics-2023a|sick, worn out and wobbly]]. In the Japanese Alps clinics see both in one person. Shade, water, a wet neck. Not better in an hour? Treat it as height.",
+  "why": "From doctors at a clinic at 2,900 m after a 1,700 m climb, usually late in the afternoon. The hour is our own suggestion. Somebody muddled, or hot and no longer making sense, is an emergency whichever it is.",
+  "when": {
+    "place": "sick",
+    "min_alt": 2000,
+    "night": 1
+  },
+  "kind": "cue",
+  "sources": [
+    "yamakei-clinics-2023a"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+ "id": "mirela",
+ "name": "Mirela",
+ "invented": true,
+ "line": "Mirela, 29, came up the service road in her wheelchair and took the bed by the window.",
+ "condition": null,
+ "engine": {},
+ "learn": "Air cushions press harder as you climb. In a laboratory a small pressure drop added [[p:linder-2026|11%]] to the load on the skin. She checked hers on arrival, before supper.",
+ "sources": [
+  "linder-2026"
+ ]
+}

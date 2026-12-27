@@ -1,0 +1,18 @@
+{
+ "id": "other-carbon-monoxide",
+ "name": "Fumes from a stove or heater",
+ "of": "other",
+ "plain": "Carbon monoxide has no smell. Headache, sick, dizzy, weak: just like mountain sickness. A gas stove in a small tent can fill it with a dangerous amount within 15 minutes.",
+ "test": "Did everyone in the tent or hut fall ill at once? Do they feel better outside and worse inside? Then it is the air. A finger probe is no help: it can read normal.",
+ "first_hours": [
+  0,
+  12
+ ],
+ "do_now": "Everybody out. Stove off, doors open. Get help even if you feel better. Give oxygen if there is some.",
+ "sources": [
+  "nhs-carbon-monoxide",
+  "thurman-2023",
+  "leigh-smith-2004",
+  "cdc-yellow-book-altitude"
+ ]
+}

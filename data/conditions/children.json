@@ -1,0 +1,48 @@
+{
+ "id": "children",
+ "name": "Babies and children",
+ "asked": "How high can I take my baby or my child?",
+ "short": "Small children cannot tell you they feel ill. Watch for fussing, refusing food, not playing and not sleeping. If in doubt, go down. Think twice about going up with a feverish or snuffly child. Children who live high can fall ill on coming home.",
+ "known": [
+  "At moderate heights young children fell ill about as often as adults: [[p:yaron-1998|5 of 23 children, like the adults with them]] on a trip to 3,488 m, and [[p:yaron-2002|19%]] against [[p:yaron-2002|24%]] at about 3,100 m. A fast drive to 3,500 m in Chile looked much worse: [[p:moraga-2008|92% of children]] and 25% of parents.",
+  "Travel alone makes children grumpy. On a school trip, 28% met the definition of mountain sickness up high, and so did [[p:theis-1993|21%]] on the same kind of trip at sea level.",
+  "The good news is speed. In the 3,488 m study the children were [[p:yaron-1998|back to normal two hours]] after going down.",
+  "Lung swelling is rare under two years. Of 210 published childhood cases, [[p:ucros-2023|58%]] were children who live high and had just come home. It began about [[p:ucros-2023|16 hours]] after arriving.",
+  "An infection opens the door. The [[p:durmowicz-1997|large majority]] of visiting children who got lung swelling had been ill just before.",
+  "Having been ill last time says nothing about a child. Of six children ill on a first trip, [[p:rexhaj-2011|none]] was ill on the second. Four others were.",
+  "For babies there is only opinion. The middle answer from 104 doctors in the French Alps was a day trip no higher than [[p:tanne-2023|1,200 m]] in the first month and [[p:tanne-2023|1,500 m]] up to three months. Nine in ten [[p:tanne-2023|advise against going up]] with a baby who has a cold. US advice asks for special care [[p:cdc-yellow-book-altitude|under six weeks]].",
+  "Babies who live above 2,440 m die in their sleep [[p:katz-2015|more often]], though it is very rare: [[p:johnston-2021|ten babies in six years]] across the United States. Putting babies to sleep on their backs [[p:katz-2015|worked equally well]] at every height."
+ ],
+ "unknown": [
+  "What several nights up high do to a baby in the first three months. We found no study.",
+  "Which height is safe at which age. The numbers above are habits of doctors, not measurements.",
+  "Mountain sickness medicines in children have hardly been tested."
+ ],
+ "ask": [
+  "Was my baby born early, on oxygen, or with a heart murmur? If so, ask before any trip above the foothills.",
+  "What do I give for a headache, by my child's weight?",
+  "My child had lung swelling before. Has anybody looked at the heart? In 50 such children, [[p:giesenhagen-2019|four]] had a heart problem nobody knew about."
+ ],
+ "go_down": [
+  "Cannot be settled, will not feed, is floppy or hard to wake. Go down now.",
+  "Fast or grunting breathing, a wet cough, blue lips. On brown or black skin, look at the [[p:nhs-seizure|gums and inside the eyelids]]. Say how high you are and when you arrived. It is [[p:ebert-santos-2017|often taken for pneumonia]].",
+  "Stumbling in a child who walked well yesterday."
+ ],
+ "left_out": "Babies under three months, children with heart, lung or blood conditions, and any careful count of how many children travel and are fine.",
+ "sources": [
+  "yaron-1998",
+  "yaron-2002",
+  "moraga-2008",
+  "theis-1993",
+  "ucros-2023",
+  "durmowicz-1997",
+  "rexhaj-2011",
+  "tanne-2023",
+  "cdc-yellow-book-altitude",
+  "katz-2015",
+  "johnston-2021",
+  "giesenhagen-2019",
+  "nhs-seizure",
+  "ebert-santos-2017"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "coca",
+ "name": "Coca leaves or tea",
+ "kind": "remedy",
+ "short": "Offered in every hotel in the high Andes. It has never been properly tested for altitude illness.",
+ "compared_with": "nothing",
+ "effect": null,
+ "harms": "A cocaine test can turn positive after tea. The leaf is against the law in many countries.",
+ "who_left_out": "No trial to leave anyone out of.",
+ "belief": "That locals drink it, so it must work. In surveys of travellers in Cusco, those who used it were ill no less often.",
+ "sources": [
+  "luks-2024",
+  "salazar-2012",
+  "caravedo-2022"
+ ]
+}

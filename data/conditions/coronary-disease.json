@@ -1,0 +1,40 @@
+{
+ "id": "coronary-disease",
+ "name": "Coronary heart disease",
+ "asked": "I have had a heart attack, a stent or angina. When can I go high?",
+ "short": "Experts disagree about the wait after a heart attack: from about four weeks to six months or more. They agree on the rest. Be stable and tested first, and take the first day gently, because that is when sudden deaths cluster.",
+ "known": [
+  "The disagreement is real. A US review says wait [[p:luks-2022|4 weeks]] after an uncomplicated heart attack and [[p:luks-2022|3 months]] after a complicated one, yet its own table warns against the first 90 days. European heart societies say [[p:parati-2018|at least 6 months]], and [[p:parati-2018|6 to 12 months]] after a stent. No trial has compared them.",
+  "The first day matters most. Among 301 sudden heart deaths in the Austrian mountains, the odds of dying on day one were [[p:lo-2013|5.7 times]] as high (2.8 to 11.6) for people who had slept below 700 m as for those who had slept above 1,299 m. One night part of the way up may help.",
+  "This is not about great heights. Those deaths happened at [[p:lo-2013|1,710 m]] on average, most often around midday.",
+  "They gather in [[p:burtscher-2017|men over 34 with an earlier heart attack]], on an unusually hard first day, after hours without food or drink. One heart specialist advises [[p:levine-2015|at least 5 days]] of getting used to the height before hard effort.",
+  "In a test at 3,454 m, [[p:schmid-2006|22 people]] with repaired arteries, about a year after a heart attack, showed no sign of a starved heart. Their peak effort fell by [[p:schmid-2006|19%]]. They were low-risk people, there for the day."
+ ],
+ "unknown": [
+  "Women. Only two of those 22 were women, and a similar test with weaker hearts had [[p:erdmann-1998|23 men]] and none.",
+  "Nights at height, weeks at height, and heights above about 3,500 m.",
+  "Whether pacemakers and implanted defibrillators behave the same very high up. The review says there is [[p:luks-2022|not enough data]]."
+ ],
+ "ask": [
+  "Do I need an exercise test first, and how hard may I push up there?",
+  "How long would you want me to wait, and why that long?",
+  "I carry nitroglycerin. Which medicines for the lungs up high must I never take with it?",
+  "What do I do about my blood thinners if I am hurt far from help?"
+ ],
+ "go_down": [
+  "[[p:nhs-heart-attack|Squeezing chest pain, pain spreading to the arm, neck or jaw, sweating]]. Stop, sit down, call for rescue. Treat it as a heart attack. Do not walk down to see if it passes.",
+  "Breathlessness at rest, or angina that comes with less effort than at home.",
+  "A pounding, uneven heartbeat with faintness."
+ ],
+ "left_out": "Women, people with recent or unrepaired disease, and anyone who gets chest pain on a home test. All were kept out of the studies.",
+ "sources": [
+  "luks-2022",
+  "parati-2018",
+  "lo-2013",
+  "burtscher-2017",
+  "levine-2015",
+  "schmid-2006",
+  "erdmann-1998",
+  "nhs-heart-attack"
+ ]
+}

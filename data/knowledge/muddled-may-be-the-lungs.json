@@ -1,0 +1,15 @@
+{
+  "id": "muddled-may-be-the-lungs",
+  "say": "Someone muddled and sleepy may have a lung problem, not a brain problem. A few people never complain of their breath: the brain [[p:cdc-yellow-book-altitude|simply runs short]]. Look at the lips, count the breaths. Either way: oxygen, and down.",
+  "why": "The handbook of the US public health service says lung swelling can show itself only as confusion and drowsiness in people whose breathing answers weakly to thin air. At a Colorado resort [[p:hultgren-1996|14 in 100]] of those with lung swelling had signs from the brain as well.",
+  "when": {
+    "place": "lung",
+    "min_alt": 3000,
+    "night": null
+  },
+  "kind": "cue",
+  "sources": [
+    "cdc-yellow-book-altitude",
+    "hultgren-1996"
+  ]
+}

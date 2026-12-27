@@ -1,0 +1,8 @@
+{
+ "id": "spare-night-routes",
+ "kind": "computed",
+ "value": 117,
+ "unit": "routes",
+ "say": "117 published routes",
+ "script": "scripts/frontier.mjs"
+}

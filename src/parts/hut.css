@@ -1,0 +1,28 @@
+.hut{margin:0}.part[data-part=hut]{margin-top:10px}
+.hut-stage{position:relative;width:100vw;left:50%;transform:translateX(-50%);overflow:hidden;background:#05080f}
+.hut-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;user-select:none}
+.hut-breath{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+.hut-hits{position:absolute;inset:0}
+.hut-hit{position:absolute;background:none;border:0;margin:0;padding:0;cursor:pointer;border-radius:5px;-webkit-tap-highlight-color:transparent;transition:background .12s}
+.hut-hit:hover{background:#ffc8001f}
+.hut-hit:focus-visible{outline:3px solid var(--sign);outline-offset:0}
+.hut-hit[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--sign);background:#ffc80014}
+.hut figcaption{max-width:42rem;margin:12px auto 0}
+.hut-say{font-size:19px;min-height:3.2em}.hut-say b{font-weight:600}
+.hut-ctrl{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:6px 0 2px}
+.hut-h{font-size:16px;opacity:.9}
+.hut-range{flex:1;min-width:170px;accent-color:var(--sign);touch-action:pan-y}
+.hut-alt{font:600 20px/1 Sign,sans-serif;font-variant-numeric:tabular-nums;min-width:3.6em;text-align:right}
+.hut-card{position:relative;max-width:42rem;margin:14px auto 2px;background:var(--stone);border-left:4px solid var(--sign);padding:16px 44px 16px 18px}
+.hut-face{float:left;width:78px;margin:2px 14px 6px 0;border-radius:8px;background-color:#141b27;background-repeat:no-repeat;box-shadow:0 1px 7px #0a101c4d}
+.hut-card h3{font-size:26px;margin:0 0 6px}
+.hut-card .src,.hut-learn{clear:left}
+.hut-card h3:focus-visible{outline:none}
+.hut-x{position:absolute;top:6px;right:8px;background:none;border:0;color:var(--snow);font-size:28px;line-height:1;cursor:pointer;padding:4px 8px}
+.hut-x:hover{color:var(--sign)}
+.hut-line{font-size:19px;margin:0}
+.hut-vitals{font-size:17px;margin-top:8px}.hut-vitals .fine{display:inline}
+.hut-learn{margin-top:10px}
+.hut-card .src{margin-top:10px}
+@media(min-width:800px){.hut-say{font-size:21px}.hut-stage{max-width:1400px;left:50%}}
+@media(prefers-reduced-motion:reduce){.hut-hit{transition:none}}

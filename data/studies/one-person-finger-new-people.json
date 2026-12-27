@@ -1,0 +1,16 @@
+{
+ "id": "one-person-finger-new-people",
+ "source": "goves-2024",
+ "use": "one-person",
+ "test": "the same cut off",
+ "when": "on the way",
+ "place": "Taiwan, new people",
+ "n": null,
+ "ill": null,
+ "what_counted": "4 or more on the old score",
+ "caught_of_100_ill": 39,
+ "cleared_of_100_well": 58,
+ "area_under_curve": null,
+ "checked_on_new_people": true,
+ "notes": "Chen 2012 as reported in the review. On new people the cut off did worse than a coin."
+}

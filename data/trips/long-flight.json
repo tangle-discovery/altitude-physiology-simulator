@@ -1,0 +1,16 @@
+{
+ "id": "long-flight",
+ "name": "A long flight",
+ "home": 50,
+ "nights": [
+  {
+   "name": "Aircraft cabin",
+   "alt": 2438
+  }
+ ],
+ "hoursUp": 0.5,
+ "note": "Not a mountain: the highest cabin height allowed in normal flight, about 2,438 m (8,000 ft), for one night.",
+ "sources": [
+  "muhm-2007"
+ ]
+}

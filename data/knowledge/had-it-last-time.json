@@ -1,0 +1,15 @@
+{
+  "id": "had-it-last-time",
+  "say": "\"I was ill last time\" tells you less than you think. Across 17 studies, past illness spotted [[p:macinnis-2015|50 of every 100]] people who fell ill, and wrongly warned 28 of every 100 who stayed well.",
+  "why": "MacInnis pooled 7,921 people. The past trip counts for more when the climb is the same: 29 adults taken twice to 3,450 m in the same way [[p:rexhaj-2011|mostly repeated their first result]]. In 27 children the first trip foretold nothing. \"I was fine last time\" is just as weak.",
+  "when": {
+    "place": "people",
+    "min_alt": 2500,
+    "night": null
+  },
+  "kind": "dispute",
+  "sources": [
+    "macinnis-2015",
+    "rexhaj-2011"
+  ]
+}

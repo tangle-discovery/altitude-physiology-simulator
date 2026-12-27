@@ -1,0 +1,15 @@
+{
+  "id": "draw-your-nights",
+  "say": "Draw your trip as a line of beds, not a line of walks: one point for the height of each night. The jump that will hurt [[p:medex-2008|shows at once]], as it never does in a list of days.",
+  "why": "Expedition doctors have told trekkers to do this since at least 2008. The guideline counts [[p:luks-2024|where you sleep above where you walk]]. We found no study of whether drawing it changes what people do.",
+  "when": {
+    "place": "trip",
+    "min_alt": 2500,
+    "night": null
+  },
+  "kind": "craft",
+  "sources": [
+    "medex-2008",
+    "luks-2024"
+  ]
+}

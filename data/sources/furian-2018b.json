@@ -1,0 +1,12 @@
+{
+ "id": "furian-2018b",
+ "cite": "Furian 2018, Chest",
+ "title": "Efficacy of Dexamethasone in Preventing Acute Mountain Sickness in COPD Patients: Randomized Trial",
+ "year": 2018,
+ "link": "https://doi.org/10.1016/j.chest.2018.06.006",
+ "design": "randomised trial",
+ "n": 118,
+ "who": "adults with COPD, three days at 3,100 m",
+ "found": "dexamethasone did not prevent mountain sickness: 22% ill with it, 24% with a dummy pill",
+ "read": "abstract"
+}

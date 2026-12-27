@@ -1,0 +1,13 @@
+{
+ "id": "other-low-sugar",
+ "name": "Low blood sugar",
+ "of": "other",
+ "plain": "Shaking, sweating, hunger, a fast heart, then muddle. Mostly in people who take insulin or certain diabetes tablets.",
+ "test": "Give sugar. Someone with low sugar brightens in 10 to 15 minutes.",
+ "first_hours": null,
+ "do_now": "Sugar by mouth if fully awake, then real food. If they cannot swallow or do not wake, nothing by mouth, on their side, call for help.",
+ "sources": [
+  "nhs-low-blood-sugar",
+  "cdc-yellow-book-altitude"
+ ]
+}

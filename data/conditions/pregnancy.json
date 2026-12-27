@@ -1,0 +1,43 @@
+{
+ "id": "pregnancy",
+ "name": "Pregnancy",
+ "asked": "I am pregnant. Can I visit the mountains, or sleep there?",
+ "short": "Short visits in an uncomplicated pregnancy have not been shown to do harm, but the studies are tiny. Many doctors advise sleeping no higher than about 3,000 m. High blood pressure, bleeding, anaemia or a small baby changes the answer.",
+ "known": [
+  "Visiting, what was measured: seven women about 34 weeks pregnant exercised at [[p:artal-1995|1,830 m]]. They tired sooner, and their babies' heart rates did not differ. Twelve women near 36 weeks rode a cable car to [[p:baumann-1985|2,200 m]] and cycled for three minutes. The babies' heart rates barely changed. Six of the twelve had regular tightenings on the way up, which then stayed the same or eased.",
+  "Visiting, what women reported: in a survey of 459 pregnancies, miscarriage was no more common in the [[p:keyes-2016|244]] that included time above 2,440 m. Early labour was commoner, but that could be chance ([[p:keyes-2016|2.3 times]] the odds, 0.97 to 5.4). Babies needed oxygen at birth more often ([[p:keyes-2016|2.34 times]], 1.04 to 5.26). A survey like this raises a question. It cannot answer it.",
+  "Living high is different from visiting. Babies are lighter by about [[p:grant-2022|55 g]] for each 1,000 m higher that their mothers live, counted over [[p:grant-2022|1.6 million]] pregnancies. It shows in the same mother too: when she moved up between two births, the [[p:ertl-2019|second baby was lighter]] than expected.",
+  "The advice is opinion, and it differs. The US health agency suggests [[p:cdc-yellow-book-altitude|not sleeping above about 3,050 m]]. One review calls such limits [[p:keyes-2023|too cautious]] for uncomplicated pregnancies. Another tells women at risk of pre-eclampsia or a slow-growing baby [[p:jean-2012|not to go high]], above all after week 20."
+ ],
+ "unknown": [
+  "Nobody has followed pregnant visitors through days or weeks at height. The climbers' medical commission [[p:uiaa-women-2008|said so in 2008]], and we found no such study since.",
+  "The first three months of pregnancy: almost nothing beyond the survey.",
+  "Whether pregnant women get mountain sickness more or less. One review found [[p:keyes-2023|no published case]], which may only mean that nobody looked.",
+  "Whether living high raises the rate of pre-eclampsia. [[p:burton-2025|Studies disagree]]."
+ ],
+ "ask": [
+  "Are my blood pressure, my blood count and the baby's growth normal right now?",
+  "How high would you be happy for me to sleep, and for how many nights?",
+  "Which mountain sickness medicines are out for me? Acetazolamide is [[p:uiaa-women-2008|advised against]] in the first three months and near the end.",
+  "How far is my route from a place that can care for a baby born early?"
+ ],
+ "go_down": [
+  "Bleeding, waters breaking, regular tightenings, or the baby moving less than usual.",
+  "[[p:nhs-pre-eclampsia|A bad headache, flashing lights, vomiting, pain below the ribs, or sudden swelling of the face, hands or feet]]. Pre-eclampsia can look just like mountain sickness. Go down and be seen at once.",
+  "Breathlessness at rest, or a fall onto your belly."
+ ],
+ "left_out": "Women with complications, women in the first months, and anyone who slept high for several nights. The two experiments lasted hours. The survey reached mostly active, outdoor women.",
+ "sources": [
+  "artal-1995",
+  "baumann-1985",
+  "keyes-2016",
+  "grant-2022",
+  "ertl-2019",
+  "cdc-yellow-book-altitude",
+  "keyes-2023",
+  "jean-2012",
+  "uiaa-women-2008",
+  "burton-2025",
+  "nhs-pre-eclampsia"
+ ]
+}

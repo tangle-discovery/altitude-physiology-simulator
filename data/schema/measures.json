@@ -1,0 +1,66 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "measures",
+ "type": "object",
+ "required": [
+  "id",
+  "name",
+  "kind",
+  "short",
+  "sources"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+  },
+  "name": {
+   "type": "string"
+  },
+  "kind": {
+   "enum": [
+    "habit",
+    "medicine",
+    "device",
+    "remedy"
+   ]
+  },
+  "short": {
+   "type": "string"
+  },
+  "compared_with": {
+   "type": "string"
+  },
+  "effect": {
+   "type": [
+    "object",
+    "null"
+   ]
+  },
+  "harms": {
+   "type": [
+    "string",
+    "array"
+   ]
+  },
+  "who_left_out": {
+   "type": [
+    "string",
+    "array"
+   ]
+  },
+  "belief": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "sources": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "uses": "sources"
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "id": "montgomery-1989b",
+ "cite": "Montgomery 1989, JAMA",
+ "title": "Incidence of acute mountain sickness at intermediate altitude",
+ "year": 1989,
+ "link": "https://doi.org/10.1001/jama.1989.03420050082044",
+ "design": "questionnaire survey with a sea level comparison group",
+ "n": 550,
+ "who": "454 people at week-long meetings at ski resorts near 2,000 m, 96 at a sea level meeting",
+ "found": "the same symptoms were reported by 25% at about 2,000 m and by 5% at sea level; 90% of symptoms fell in the first 72 hours",
+ "read": "abstract"
+}

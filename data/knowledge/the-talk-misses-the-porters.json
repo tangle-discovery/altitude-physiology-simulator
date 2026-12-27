@@ -1,0 +1,14 @@
+{
+  "id": "the-talk-misses-the-porters",
+  "say": "At one clinic in Nepal [[p:timilsina-2024|62 in 100 patients]] were Nepali. At its altitude talks, 5 in 100 of the audience were. If there is a talk in your village, bring the whole crew.",
+  "why": "One season at 3,540 m: 376 patients, 846 listeners. Infections were the commonest trouble; altitude illness was about one case in six. So the gap does not measure altitude illness. The staff put it down partly to language.",
+  "when": {
+    "place": "people",
+    "min_alt": 3000,
+    "night": null
+  },
+  "kind": "mistake",
+  "sources": [
+    "timilsina-2024"
+  ]
+}

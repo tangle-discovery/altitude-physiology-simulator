@@ -1,0 +1,13 @@
+{
+ "id": "check",
+ "order": 10,
+ "clock": "In daylight",
+ "light": "stone",
+ "title": "How far to trust this",
+ "part": "check",
+ "knows": "check",
+ "lead": "Every dot is a measurement somebody made on real people in chambers, on expeditions or in mountain towns. The line is our computed body. Where they part, the body is wrong.",
+ "after": [],
+ "deeper": [],
+ "sources": []
+}

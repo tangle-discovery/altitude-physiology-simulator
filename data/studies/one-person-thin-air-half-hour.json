@@ -1,0 +1,16 @@
+{
+ "id": "one-person-thin-air-half-hour",
+ "source": "burtscher-2004",
+ "use": "one-person",
+ "test": "finger reading after half an hour of thin air",
+ "when": "at home",
+ "place": "people already known to fall ill, or never to",
+ "n": 150,
+ "ill": 63,
+ "what_counted": "known to fall ill",
+ "caught_of_100_ill": null,
+ "cleared_of_100_well": null,
+ "area_under_curve": null,
+ "checked_on_new_people": false,
+ "notes": "86 of 100 sorted rightly. The two groups were picked because they were unlike, which makes any test look good."
+}

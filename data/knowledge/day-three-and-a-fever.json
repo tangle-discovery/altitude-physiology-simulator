@@ -1,0 +1,16 @@
+{
+  "id": "day-three-and-a-fever",
+  "say": "On a ski holiday the lungs' trouble tends to come [[p:hultgren-1996|around day three]], not on arrival, and one in five has a fever. So it is easily called a chest infection. Breathless while sitting still is the sign that matters.",
+  "why": "One hundred and fifty patients at a Colorado resort at 2,928 m. A Lhasa hospital doctor gives travellers the same cue: a cough or breathlessness [[p:tibet-daily-2024|getting worse around the third day]]. On an expedition it can come later: [[p:park-2025|about eight days]] above 3,000 m for climbers on Aconcagua.",
+  "when": {
+    "place": "lung",
+    "min_alt": 2500,
+    "night": 3
+  },
+  "kind": "cue",
+  "sources": [
+    "hultgren-1996",
+    "tibet-daily-2024",
+    "park-2025"
+  ]
+}

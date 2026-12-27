@@ -1,0 +1,12 @@
+{
+  "id": "castellani-2010",
+  "cite": "Castellani 2010, J Appl Physiol",
+  "title": "Effect of hypohydration and altitude exposure on aerobic exercise performance and acute mountain sickness",
+  "year": 2010,
+  "link": "https://doi.org/10.1152/japplphysiol.00517.2010",
+  "design": "crossover chamber study",
+  "n": 7,
+  "who": "seven men, dried out by 4% of body weight or not, at 3,048 m",
+  "found": "by the usual score 2 of 7 were ill when well watered and 4 of 7 when dried out; the difference in severity could be chance",
+  "read": "abstract"
+}

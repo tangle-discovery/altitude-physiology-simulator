@@ -1,0 +1,14 @@
+{
+ "id": "score-blind-spots",
+ "name": "What the score cannot see",
+ "of": "ams",
+ "plain": "You fill it in yourself. It misses the person who says \"I am fine\", the person whose brain is already slow, and fluid in the lungs, which can start with no headache. It also counts a hard day or a hangover as illness.",
+ "test": "Ask the person who shares the tent, not only the person who is ill.",
+ "first_hours": null,
+ "do_now": "Agree before the trip that any one of you may say \"we go down\", and nobody argues.",
+ "sources": [
+  "roach-2018",
+  "cdc-yellow-book-altitude",
+  "luks-2024"
+ ]
+}

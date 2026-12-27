@@ -1,0 +1,9 @@
+{
+  "id": "stop-coffee",
+  "q": "should I stop drinking coffee at altitude",
+  "a": "Not if you drink it every day. Stopping can give you [[p:cdc-yellow-book-altitude|a withdrawal headache]] that looks like mountain sickness. Keep to your usual amount and have it early, since sleep is hard enough up there.",
+  "sources": [
+    "cdc-yellow-book-altitude"
+  ],
+  "place": "#plan"
+}

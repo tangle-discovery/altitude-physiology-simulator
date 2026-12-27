@@ -1,0 +1,15 @@
+{
+  "id": "the-first-week-home",
+  "say": "Heavy and sleepy in the first week home? Nobody seems to have followed holiday trekkers to find out. The research is on people who came down [[p:wang-x-2025|after long stays, with very thick blood]].",
+  "why": "We searched Europe PMC for tiredness after coming down. Pooled trials say rhodiola [[p:mou-2026|eased some symptoms after coming down]]; the summary does not say how long people had been up. For a two-week trek there is a gap where the answer should be. Lost sleep and a long flight are the plain suspects. Breathlessness or a swollen leg after a flight needs a doctor.",
+  "when": {
+    "place": "trip",
+    "min_alt": 2500,
+    "night": null
+  },
+  "kind": "wish",
+  "sources": [
+    "wang-x-2025",
+    "mou-2026"
+  ]
+}

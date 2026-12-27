@@ -1,0 +1,17 @@
+{
+  "id": "stove-before-altitude",
+  "say": "Headache in a closed tent with a stove burning: think of the stove first. Its gas gives [[p:foutch-1988|the same headache and sickness]] as altitude. Get everybody out into the air, and get help if anyone is drowsy.",
+  "why": "Two climbers died this way at 4,330 m. In 1913 Haldane's party wrote that the likeness between the two illnesses \"is specially striking\" ([[p:douglas-1913|page 194]]). [[p:thurman-2023|Gas canister stoves]] do it too. Cooking in [[p:keyes-2001|snow caves]] raised the gas in 22 campers only a little. A clue, from reasoning and not from a study: the stove hits everyone in the tent at once.",
+  "when": {
+    "place": "sick",
+    "min_alt": 0,
+    "night": 1
+  },
+  "kind": "mistake",
+  "sources": [
+    "foutch-1988",
+    "douglas-1913",
+    "thurman-2023",
+    "keyes-2001"
+  ]
+}

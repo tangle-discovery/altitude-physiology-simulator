@@ -1,0 +1,47 @@
+{
+ "id": "diabetes",
+ "name": "Diabetes",
+ "asked": "I have diabetes. What changes up high, with my sugar, my pump and my meter?",
+ "short": "Low sugar and mountain sickness feel alike, so test whenever you feel odd. Insulin must not freeze, meters and sensors fail in the cold, and a pump lets out a little extra as you climb. Tell the people with you what to look for.",
+ "known": [
+  "Diabetes does not seem to bring [[p:hillebrandt-2023|more mountain sickness]].",
+  "Hard walking pulls sugar down, and being ill pushes it up. In eight people with type 1 on Kilimanjaro, insulin doses tended to fall, by about [[p:de-mol-2011|14%]], on the lower slopes. Above [[p:de-mol-2011|5,000 m]] sugar tended to climb instead, most in those with mountain sickness. This is one small group, and both changes could be chance.",
+  "Thin air itself did not upset [[p:de-mol-2010|nine kinds]] of meter, though most read a little high on the mountain. Cold does upset them: meters are built for about [[p:banerjee-2026|4 to 45 C]] and sensors for [[p:banerjee-2026|10 to 45 C]].",
+  "One widely used sensor is approved only up to [[p:banerjee-2026|3,048 m]].",
+  "When the air pressure falls, bubbles form in a pump and [[p:king-2011|push out insulin]] you did not ask for. In one test a full pump let out about [[p:garden-2025|0.6 units]] on the way up. On a real climb to 5,670 m, [[p:matejko-2017|19 people]] wore pumps and none had a serious low.",
+  "Ketoacidosis, the diabetic emergency, can be taken for mountain sickness because both bring vomiting and exhaustion. It has [[p:ahmad-2006|shown itself for the first time]] up high, and has come [[p:pandit-2020|together with mountain sickness]]."
+ ],
+ "unknown": [
+  "People whose diabetes has already hurt their eyes, kidneys, nerves or heart. Nearly everyone studied was free of that.",
+  "Type 2 diabetes. It is by far the commoner kind, yet we found one trek of [[p:de-mol-2012|13 people]], to 4,167 m after six months of training. Their sugar stayed under control.",
+  "Children with diabetes on a climb. In a trial at ski camps, [[p:breton-2017|32 young people]] aged 10 to 16 did well for five days with doctors watching their sugar round the clock, which no family trip has."
+ ],
+ "ask": [
+  "What is my written plan for a day when I vomit? The climbers' guide is firm that insulin is [[p:hillebrandt-2023|never stopped]] during illness.",
+  "If I need dexamethasone, how do I handle the rise in sugar [[p:luks-2022|it brings]]?",
+  "Is acetazolamide safe for me? It [[p:hillebrandt-2023|may make ketoacidosis worse]].",
+  "Is metformin right for very high trips?",
+  "Do my eyes, feet and heart need a check first?"
+ ],
+ "go_down": [
+  "Odd, clumsy, slurred or bad-tempered. Companions should [[p:hillebrandt-2023|assume low sugar first]]: test, and give sugar to someone who can swallow. If that does not put it right within minutes, treat it as brain swelling and go down.",
+  "[[p:nhs-ketoacidosis|Vomiting, great thirst, deep breathing, or breath that smells of fruit]], with high sugar or ketones. That is ketoacidosis until a hospital says otherwise.",
+  "A foot that is numb, white or blistered. You may not feel frostbite start."
+ ],
+ "left_out": "People with complications, older people, and nearly everyone with type 2. The climbers studied were fit, trained and keen.",
+ "sources": [
+  "hillebrandt-2023",
+  "de-mol-2011",
+  "de-mol-2010",
+  "banerjee-2026",
+  "king-2011",
+  "garden-2025",
+  "matejko-2017",
+  "ahmad-2006",
+  "pandit-2020",
+  "de-mol-2012",
+  "breton-2017",
+  "luks-2022",
+  "nhs-ketoacidosis"
+ ]
+}

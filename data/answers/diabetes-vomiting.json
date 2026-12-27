@@ -1,0 +1,10 @@
+{
+  "id": "diabetes-vomiting",
+  "q": "type 1 diabetes and vomiting at altitude",
+  "a": "Do not assume it is the altitude. Check your sugar and ketones now, [[p:hillebrandt-2023|do not stop your insulin]], follow your sick day plan, and tell the others. Fast deep breathing, drowsiness or high ketones is an emergency: get medical help and start down. In Nepal, [[p:shlim-gallie-1992|3 of 40 trekker deaths]] looked like this.",
+  "sources": [
+    "hillebrandt-2023",
+    "shlim-gallie-1992"
+  ],
+  "place": "#sick"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "hemkund-day",
+ "source": "sahota-2013",
+ "place": "Hemkund Sahib, India, 4,330 m, day trip",
+ "arrive_from": 500,
+ "nights_before": [
+  1830,
+  3050
+ ],
+ "plan": "reported",
+ "sleep_alt": 4330,
+ "day_alt": 4330,
+ "n": 25,
+ "ill": 7,
+ "rate": 28.0,
+ "score": "Lake Louise score with the sleep question",
+ "cutoff": "3 or more, with a headache",
+ "scale": "lls3",
+ "asked": "arrival",
+ "night_number": 1,
+ "who": "pilgrims",
+ "how_up": "on foot",
+ "metres_per_night": 1280,
+ "medicine": "none",
+ "use": "fit",
+ "notes": "Nobody sleeps at the top."
+}

@@ -1,0 +1,12 @@
+{
+ "id": "furian-2026",
+ "cite": "Furian 2026, Pulmonology",
+ "title": "Self-monitoring symptoms and pulse oximetry to predict imminent altitude illness in patients with chronic obstructive pulmonary disease",
+ "year": 2026,
+ "link": "https://doi.org/10.1080/25310429.2025.2588515",
+ "design": "test against later events",
+ "n": 153,
+ "who": "adults with COPD checking themselves at 3,100 m",
+ "found": "76% had a bad effect; a worrying self-check was right 91% of the time, a clear one only 33% of the time",
+ "read": "abstract"
+}

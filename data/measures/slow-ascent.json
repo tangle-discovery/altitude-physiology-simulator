@@ -1,0 +1,27 @@
+{
+ "id": "slow-ascent",
+ "name": "Going up slowly",
+ "kind": "habit",
+ "short": "The thing most experts put first. In a survey, people who took more than three days to climb fell ill about a third as often, though almost nobody has been told by lot to go slowly.",
+ "compared_with": "a fast climb by the same kind of people",
+ "effect": {
+  "per100_without": 31,
+  "per100_with": 11,
+  "lo": null,
+  "hi": null,
+  "n": 827,
+  "trials": 0,
+  "lasted": "one night at 4,559 m",
+  "who": "climbers who had never been ill before and had not been high lately",
+  "note": "a survey, not a trial, so slow climbers may differ in other ways; those who had been ill before went from 58 to 33 in 100. The one trial that assigned groups by lot (34 climbers on a 7,546 m peak) found lower scores in the slow group."
+ },
+ "harms": "Costs days.",
+ "who_left_out": "People who turned back below the hut were never counted.",
+ "belief": "That a slow plan makes you safe. It lowers the odds; people on careful plans still fall ill.",
+ "sources": [
+  "schneider-2002",
+  "bloch-2009",
+  "luks-2024",
+  "cdc-yellow-book-altitude"
+ ]
+}

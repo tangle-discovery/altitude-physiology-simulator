@@ -1,0 +1,12 @@
+{
+ "id": "canoui-poitrine-2014",
+ "cite": "Canoui Poitrine 2014, PLoS One",
+ "title": "Risk prediction score for severe high altitude illness: a cohort study",
+ "year": 2014,
+ "link": "https://doi.org/10.1371/journal.pone.0100642",
+ "design": "cohort, score built and checked on the same people",
+ "n": 1017,
+ "who": "sea level residents who came to a mountain clinic in Paris before a trip; many never sent their form back",
+ "found": "a score of ten items with a breathing test on a bike in thin air caught 87% of severe illness and cleared 82% of the rest in people who had been high before, 87 and 73% in those who had not. Nobody has checked it on another group yet, the authors say",
+ "read": "full text"
+}

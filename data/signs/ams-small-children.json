@@ -1,0 +1,17 @@
+{
+ "id": "ams-small-children",
+ "name": "A small child who will not eat, play or settle",
+ "of": "ams",
+ "plain": "A child too young to say \"my head hurts\" shows it by losing appetite, being cross, pale and hard to comfort.",
+ "test": "Would this child be like this at home after a day of travel? If in doubt, treat it as the height.",
+ "first_hours": [
+  4,
+  24
+ ],
+ "do_now": "Go down. In one small study every ill child was well again two hours after going down.",
+ "sources": [
+  "cdc-yellow-book-altitude",
+  "yaron-1998",
+  "yaron-2002"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "remedies-get-the-credit",
+  "say": "Most altitude illness fades in a day or two whatever you take, so every remedy looks as if it worked. A climber dosing himself in 1880 saw it: [[p:whymper-1892|\"one might have recovered just as well without taking it at all.\"]]",
+  "why": "Whymper, page 50, on chlorate of potash, the approved remedy of his day. Left alone and climbing no higher, the illness usually settles in [[p:cdc-yellow-book-altitude|12 to 48 hours]]. That is why a trial needs a dummy pill.",
+  "when": {
+    "place": "trip",
+    "min_alt": 2500,
+    "night": null
+  },
+  "kind": "mistake",
+  "sources": [
+    "whymper-1892",
+    "cdc-yellow-book-altitude"
+  ]
+}

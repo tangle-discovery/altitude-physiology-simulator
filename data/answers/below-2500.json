@@ -1,0 +1,10 @@
+{
+  "id": "below-2500",
+  "q": "can you get altitude sickness at 2000m",
+  "a": "Yes, less often. At Colorado resorts from 1,920 to 2,960 m [[p:honigman-1993|1 in 4 visitors]] had it. The serious kind is rare that low but real: a French hospital treated [[p:gabry-2003|52 skiers]] for fluid on the lungs from resorts at 1,400 to 2,400 m.",
+  "sources": [
+    "honigman-1993",
+    "gabry-2003"
+  ],
+  "place": "#sick"
+}

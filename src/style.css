@@ -1,0 +1,40 @@
+@font-face{font-family:Plate;src:url(fonts/plate.woff2);font-display:swap}
+@font-face{font-family:Plate;font-style:italic;src:url(fonts/plate-italic.woff2);font-display:swap}
+@font-face{font-family:Sign;src:url(fonts/sign.woff2);font-display:swap}
+@font-face{font-family:Sign;font-weight:600;src:url(fonts/sign-bold.woff2);font-display:swap}
+:root{--night:#0a101c;--stone:#1b2432;--rock:#8b96a5;--snow:#eef2f4;--sign:#ffc800;--ink:#0d1522;--lamp:#f2b25c;--gut:16px}
+*{box-sizing:border-box;margin:0}
+html{background:var(--night);color:var(--snow);-webkit-text-size-adjust:100%;scroll-padding-top:52px}
+body{font:18px/1.45 Sign,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-weight:400;font-family:Plate,Georgia,serif;text-wrap:balance}
+h2{font-size:32px;line-height:1.12}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--sign);outline-offset:2px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;z-index:50;background:var(--sign);color:#111;padding:10px}
+#bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;padding:0 var(--gut);height:46px;background:var(--night)}
+#bar h1{font-size:17px;flex:1;line-height:1.05}
+#bar button,#bar a{font-size:16px;color:inherit;min-height:44px;display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.hour{padding:56px var(--gut) 40px;position:relative}
+.hour>*{max-width:40rem;margin-left:auto;margin-right:auto}.hour>.part{max-width:64rem}
+.clock{font:italic 20px/1 Plate,serif;margin-bottom:10px;opacity:.85}
+.lead{font-size:20px;margin-top:14px}.hour p+p{margin-top:.8em}.part{margin-top:24px;margin-bottom:24px}
+.dusk{background:#1d2335;color:#f0e9df}.night{background:var(--night);color:var(--snow)}.dawn{background:#c9d3dd;color:var(--ink)}.day{background:#eef1f1;color:var(--ink)}.stone{background:#d9d6cf;color:#191a1c}
+/* every number says what it is: a dot published, a square measured, a diamond computed, a ring assumed */
+.mk{padding:0;text-align:left;border-bottom:1px dotted currentColor;line-height:inherit}
+.mk:after{content:"";display:inline-block;width:.36em;height:.36em;margin-left:.16em;vertical-align:.55em;background:currentColor;border-radius:50%}
+.mk.m:after{border-radius:0}.mk.c:after{border-radius:0;transform:rotate(45deg)}.mk.a:after{background:none;border:1.5px solid currentColor}
+.legend{padding:11px var(--gut);font-size:14px;line-height:1.7;color:#4a5568;background:#e7ecf1;border-bottom:1px solid #0000001a}
+.legend span{white-space:nowrap}
+.legend .leg{display:inline-block;width:.5em;height:.5em;margin-left:.3em;background:currentColor;vertical-align:.02em}
+.legend .leg.p{border-radius:50%}.legend .leg.c{transform:rotate(45deg)}.legend .leg.a{background:none;border:1.5px solid currentColor}
+.know{border-top:1px solid color-mix(in srgb,currentColor 28%,transparent);padding:12px 0}.know summary{cursor:pointer;list-style-position:outside}.know i{display:block;font:italic 17px/1.3 Plate,serif;opacity:.8}.know p{margin-top:8px}.src{font-size:15px}.src .mk{margin-right:10px}
+.more{min-height:44px;text-decoration:underline;text-underline-offset:4px}
+.deeper{margin-top:20px}.deeper summary{cursor:pointer;min-height:44px;text-decoration:underline;text-underline-offset:4px}
+#sheet{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--snow);color:var(--ink);padding:18px var(--gut) 14px;max-height:62svh;overflow:auto;box-shadow:0 -8px 40px #0008}
+#sheet>*{max-width:40rem;margin-left:auto;margin-right:auto}#sheet h3{font-size:22px;line-height:1.2;margin-bottom:6px}#sheet p{margin-top:8px}#sheet a{color:inherit}.fine{font-size:15px}
+.what{font-size:15px;margin:0}.what:before{content:"";display:inline-block;width:.7em;height:.7em;margin-right:.4em;background:currentColor;border-radius:50%}.what.m:before{border-radius:0}.what.c:before{border-radius:0;transform:rotate(45deg)}.what.a:before{background:none;border:2px solid}
+.shut{display:block;min-height:44px;text-decoration:underline}
+picture img{display:block;width:100%}
+@media(min-width:800px){:root{--gut:32px}body{font-size:19px}h2{font-size:46px}#bar{height:56px;gap:28px}#bar h1{font-size:22px}.hour{padding:96px var(--gut) 72px}.lead{font-size:23px}#sheet{left:auto;right:32px;bottom:32px;width:440px;max-height:70vh}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}

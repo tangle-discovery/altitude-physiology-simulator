@@ -1,0 +1,13 @@
+{
+ "id": "wayra",
+ "name": "Wayra",
+ "invented": true,
+ "line": "Wayra, 52, born at 3,600 m and living there still. She came home from the coast this morning.",
+ "condition": "born-high",
+ "engine": {},
+ "learn": "Healthy people who live that high sleep at about [[p:rexhaj-2016|87%]] oxygen. That is ordinary for her. Coming home is her risk: [[p:hultgren-1978|3%]] of adult returns brought lung swelling.",
+ "sources": [
+  "rexhaj-2016",
+  "hultgren-1978"
+ ]
+}

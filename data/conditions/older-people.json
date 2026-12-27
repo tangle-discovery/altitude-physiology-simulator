@@ -1,0 +1,36 @@
+{
+ "id": "older-people",
+ "name": "Older people",
+ "asked": "I am over 65. Am I too old for this?",
+ "short": "Your age by itself does not bring more mountain sickness. Your heart, your lungs, your medicines and how hard you push on the first day matter more. In the one study of older visitors at 2,500 m, 16% fell ill, no more than younger people.",
+ "known": [
+  "Across [[p:wu-2018|17 studies]] and 4,824 people, age made no clear difference to mountain sickness.",
+  "In Colorado, 97 visitors aged 59 to 83 spent five days at 2,500 m. One in five had heart disease and one in three had high blood pressure. [[p:roach-1995|16%]] had mountain sickness and nobody had a bad heart event.",
+  "The breathing response to thin air [[p:richalet-2015|holds up with age]], at least into the seventies. In men it even grows. The heart answers less briskly than it used to.",
+  "The real risk with age is the heart. Sudden deaths in the mountains gather in [[p:burtscher-2017|men over 34 with heart disease]] on the first hard day.",
+  "Sleeping part of the way up the night before [[p:lo-2013|went with fewer sudden heart deaths]] on the first day in the Austrian mountains. That is a pattern, not proof."
+ ],
+ "unknown": [
+  "People over 80. Almost none were in these studies.",
+  "Sleeping above 3,500 m in later life, and going up with memory problems or frailty."
+ ],
+ "ask": [
+  "Have I had chest tightness or breathlessness on hills this year that should be looked at first?",
+  "Which of my medicines slow my breathing at night, thin my blood or dry me out?",
+  "Should I be tested on a treadmill before a walking holiday?"
+ ],
+ "go_down": [
+  "New confusion. Up high, do not put it down to age or tiredness. See whether the person can [[p:luks-2024|walk heel to toe]] in a straight line, and go down with them.",
+  "Chest pressure, or breathlessness out of proportion to the path.",
+  "A fall with a knock to the head if you take a blood thinner."
+ ],
+ "left_out": "The frail. People who join mountain studies in their seventies are fitter than most, so these results flatter everybody else.",
+ "sources": [
+  "wu-2018",
+  "roach-1995",
+  "richalet-2015",
+  "burtscher-2017",
+  "lo-2013",
+  "luks-2024"
+ ]
+}

@@ -1,0 +1,10 @@
+.lls{margin:14px 0;display:grid;gap:14px;max-width:34rem}
+.llsq{display:grid;grid-template-columns:8.5rem 1fr;align-items:center;gap:8px 12px}
+.llsq label{font-weight:600}.llsq input{width:100%;accent-color:var(--sign);min-height:36px}
+.llsq output{grid-column:2;font-size:15px;opacity:.8;margin-top:-6px}
+.llsout{font-size:19px;margin:18px 0;padding:14px 16px;background:#0003;border-left:3px solid currentColor}
+.dawn .llsout,.day .llsout,.stone .llsout{background:#0000000d}
+.llsout.over{border-left-color:#d64500}
+.llsout b{font-weight:600;font-size:22px}
+.llsnote h3{font:400 23px/1.2 Plate,serif;margin:24px 0 8px}.llsnote p{margin-top:10px}
+@media(max-width:560px){.llsq{grid-template-columns:1fr}.llsq output{grid-column:1}}

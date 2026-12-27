@@ -1,0 +1,35 @@
+{
+ "id": "sleep-apnoea",
+ "name": "Sleep apnoea",
+ "asked": "I have sleep apnoea. Do I need to carry my machine up?",
+ "short": "Yes, if you possibly can. Without it the pauses pile up and your oxygen falls much further than at home. Sort out power before you leave. If you cannot take it, ask your doctor about other ways, not on the last day.",
+ "known": [
+  "Without the machine, breathing stops went from [[p:nussbaumer-ochsner-2012b|51 an hour]] at 490 m to [[p:nussbaumer-ochsner-2012b|86]] at 2,590 m, and oxygen saturation asleep from [[p:nussbaumer-ochsner-2012b|93% to 85%]]. These were 45 people who used one at home.",
+  "Height adds a second kind of pause. At home your throat closes. Up high your brain also stops asking for breath now and then, as it does in healthy people. A machine that only holds the throat open does not fully cure that.",
+  "With a self-adjusting machine at 2,590 m there were still [[p:latshang-2012|19 stops an hour]]. Adding acetazolamide brought it to [[p:latshang-2012|7]], and time below 90% oxygen from [[p:latshang-2012|57% to 13%]] of the night.",
+  "Without the machine, acetazolamide helped too, but only part of the way: [[p:nussbaumer-ochsner-2012b|61 stops an hour]] at 2,590 m.",
+  "A mouth guard made for sleep apnoea can be [[p:cdc-yellow-book-altitude|a useful stand-in]] where there is no power.",
+  "Children can have it as well. In ten children who live high, a sleep test at 1,644 m showed [[p:hughes-2017|2 stops an hour]] and one at 2,531 m showed [[p:hughes-2017|11]]. A test done lower down can miss it."
+ ],
+ "unknown": [
+  "Above 2,590 m, or for longer than three nights. The trials stopped there.",
+  "People who have sleep apnoea and do not know it. If someone in your room reports loud snoring with gaps, take that to a doctor."
+ ],
+ "ask": [
+  "Does my machine adjust itself for height, and up to what height is it approved?",
+  "What battery do I need for a night in a hut?",
+  "Would extra oxygen, or acetazolamide, make sense for me?",
+  "Which of my tablets, and how much alcohol, make my breathing shallower at night?"
+ ],
+ "go_down": [
+  "Hard to wake, muddled on waking, or falling asleep in the middle of things.",
+  "A morning headache that does not lift after an hour or two of being up. Climb no higher until it has."
+ ],
+ "left_out": "People whose sleep apnoea was never found, and people who also have heart or lung disease. Both trials took people already used to their machine.",
+ "sources": [
+  "nussbaumer-ochsner-2012b",
+  "latshang-2012",
+  "cdc-yellow-book-altitude",
+  "hughes-2017"
+ ]
+}

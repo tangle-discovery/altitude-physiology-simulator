@@ -1,0 +1,21 @@
+{
+ "id": "alps-hut-weekend",
+ "name": "A weekend at the Alps' highest hut",
+ "home": 400,
+ "nights": [
+  {
+   "name": "Gnifetti Hut",
+   "alt": 3647
+  },
+  {
+   "name": "Margherita Hut",
+   "alt": 4554
+  }
+ ],
+ "hoursUp": 5,
+ "note": "Home height is our assumption: a lowland Alpine city. Many mountain sickness trials bring people up to the higher hut in about a day.",
+ "sources": [
+  "wikipedia-gnifetti-hut",
+  "wikipedia-margherita-hut"
+ ]
+}

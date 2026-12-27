@@ -1,0 +1,14 @@
+{
+ "id": "other-dehydration",
+ "name": "Too little water",
+ "of": "other",
+ "plain": "Thirst, a dry mouth, dark strong pee, a headache and a light head. It copies mountain sickness closely.",
+ "test": "Drink small sips over an hour and rest. Water fixes thirst, not mountain sickness.",
+ "first_hours": null,
+ "do_now": "Drink to thirst and eat something salty. If the headache stays, treat it as the height.",
+ "sources": [
+  "nhs-dehydration",
+  "luks-2024",
+  "cdc-yellow-book-altitude"
+ ]
+}

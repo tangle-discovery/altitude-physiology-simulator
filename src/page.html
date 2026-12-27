@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a101c">
+<meta name="description" content="Drag each night's bed up the mountain and watch the sleeper's breathing come apart. Oxygen, sleep and illness for your own trip, computed and checked against measurements.">
+<title>What thin air does to a body</title>
+<style>/*CSS*/</style>
+</head><body>
+<a class="skip" href="#trip">Go to your trip</a>
+<header id="bar">
+  <h1>What thin air does to a body</h1>
+  <button type="button" id="feet" aria-pressed="false">Feet</button>
+  <a id="ill" href="#sick">I feel ill up here</a>
+</header>
+<main>
+  <section id="trip" aria-label="Your trip"><div class="part" data-part="night-sky"><!--POSTER--></div></section>
+  <p class="legend">Every number here says where it came from, and opens its source when you tap it: <span><i class="leg p" aria-hidden="true"></i> published</span>, <span><i class="leg m" aria-hidden="true"></i> measured</span>, <span><i class="leg c" aria-hidden="true"></i> computed here</span>, <span><i class="leg a" aria-hidden="true"></i> assumed</span>.</p>
+  <!--TEXT-->
+  <section id="sick" aria-labelledby="t-sick"><div class="part" data-part="sick"></div></section>
+</main>
+<footer><p>These estimates describe groups. They cannot predict whether a trip is safe for you.</p>
+<p>Place data adapted from <a href="https://www.geonames.org/">GeoNames</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Terrain and aerial imagery adapted from swissALTI3D and SWISSIMAGE ©swisstopo. Human meshes adapted from MakeHuman (CC0).</p>
+<details><summary>Hind and Old Standard TT font licences</summary><!--FONT-LICENCES--></details></footer>
+<aside id="sheet" role="dialog" aria-modal="false" aria-labelledby="sheet-t" hidden></aside>
+<script type="application/json" id="data">/*DATA*/</script>
+<script type="application/json" id="art">/*ART*/</script>
+<script type="module">/*JS*/
+Page.start();</script>
+</body></html>

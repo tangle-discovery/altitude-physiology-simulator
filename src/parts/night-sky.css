@@ -1,0 +1,68 @@
+.part.ns,#trip>.part{margin:0}
+.ns-in{position:relative;font-family:Sign,system-ui,sans-serif}
+.ns-sky{position:relative;height:27svh;min-height:172px;background:var(--night);color:var(--snow)}
+.ns-scene{position:absolute;inset:0;width:100%;height:100%}
+.ns-who{position:absolute;right:var(--gut);top:6px;display:flex;justify-content:flex-end;gap:0 .28em;font:italic 15.5px/1.2 Plate,Georgia,serif;white-space:nowrap;max-width:calc(100% - 2*var(--gut) - 84px)}.ns-nm{overflow:hidden;text-overflow:ellipsis;margin-right:0}.ns-nm+span{margin-left:-.28em}
+.ns-acts{position:absolute;left:var(--gut);top:0;display:flex;flex-direction:column;align-items:flex-start}
+.ns-acts button,.ns-do button,.ns-two button{min-height:40px;font-size:16px;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;text-align:left;padding:0}
+.ns-acts button{min-height:34px}
+.ns-trips{display:flex;gap:0 20px;overflow-x:auto;scrollbar-width:none;padding:0 var(--gut);height:44px;border-top:1px solid #0d152226}.ns-trips button{flex:none;height:44px;padding:0;white-space:nowrap;font-size:16px;color:#22304a}
+.ns-trips button[aria-pressed=true],.ns-trips .mine{font-weight:600;color:var(--ink);box-shadow:inset 0 -3px var(--ink)}.ns-own{order:-2;position:sticky;left:0;z-index:1;background:#d7e0e7;font-weight:600;color:var(--ink)!important;padding-right:12px!important;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}.ns-trips .mine{text-decoration:none}
+.ns-plan{display:grid;grid-template-columns:1fr 1fr;gap:4px 14px;padding:8px var(--gut) 10px;background:#eef3f6;scroll-margin-top:50px}.ns-plan label,.ns-stay span{font-size:16px}.ns-plan .pickin{background:#fff;font-size:17px;padding:8px}.ns-plan .picklist{width:calc(100vw - 2*var(--gut));max-width:32rem;max-height:min(46svh,330px)}.ns-f2 .picklist{left:auto}
+.ns-stay{grid-column:1/-1;display:flex;align-items:center;gap:6px}.ns-stay button{width:48px;height:48px;font-size:28px;line-height:1}.ns-stay button:disabled{opacity:.3}.ns-n{font-weight:600;font-size:19px;min-width:4.6em;text-align:center}
+.ns-slip{position:absolute;left:0;top:0;z-index:4;padding:9px 11px 10px;background:#f7fafb;color:var(--ink);font-size:14.5px;line-height:1.28;pointer-events:none;visibility:hidden;box-shadow:0 3px 18px #0a101c59}.ns-slip.on{visibility:visible}.ns-slip b{display:block;font-weight:600;font-size:16px}.ns-slip span{display:block;margin-top:3px}
+.ns-slip:before{content:"";position:absolute;left:var(--x);margin-left:-8px;bottom:100%;border:8px solid transparent;border-top:0;border-bottom-color:#f7fafb}.ns-slip.up:before{bottom:auto;top:100%;border:8px solid transparent;border-bottom:0;border-top-color:#f7fafb}
+.ns-snow{background:linear-gradient(#dbe4ea,#d3dde5 200px);color:var(--ink)}
+.ns-say{padding:7px var(--gut) 0;font-size:17px;line-height:23px;height:126px;overflow:hidden}
+.ns-say b{font-weight:600;white-space:nowrap}
+.ns-say .mk{font-weight:600}
+.ns-lever{padding:0 var(--gut) 10px;margin:-6px 0 0;font-size:14px;line-height:20px;color:#3a4657}
+.ns-lever a{color:inherit;font-weight:600;text-decoration-thickness:1px;text-underline-offset:2px}
+.ns-lever a:focus-visible{outline:2px solid #0a101c;outline-offset:2px;border-radius:2px}
+.ns-loom{position:relative;height:max(320px,calc(68svh - 216px));user-select:none;-webkit-user-select:none;overflow:hidden}
+.ns-ground{position:absolute;inset:0;width:100%;height:100%}
+.ns-level{position:absolute;left:0;top:0;height:0;border-top:2px solid #0a101c;opacity:0;pointer-events:none}.ns-level.on{opacity:1}
+.ns-level span{position:absolute;left:0;top:-13px;min-width:38px;padding:1px 2px 0;background:#0a101c;color:#fff;font-weight:600;font-size:15px;line-height:23px;text-align:center}
+.ns-cols{position:absolute;top:0;bottom:0;right:0;overflow:hidden}.slide .ns-cols{overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}
+.ns-run{position:relative;height:100%}
+.ns-col{position:absolute;top:0;bottom:0;pointer-events:none}.ns-col.ease{transition:left .32s ease-out,width .32s ease-out}.ns-col.held{z-index:3}
+.ns-bed{position:absolute;left:0;right:0;top:0;pointer-events:auto;touch-action:none;cursor:grab;will-change:transform;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}.slide .ns-bed{touch-action:pan-x}
+.ns-bed:active{cursor:grabbing}.ns-bed canvas{position:absolute;left:1px;top:0;width:calc(100% - 2px);display:block}
+.ns-bed:focus{outline:0}
+.ns-head{position:absolute;left:0;top:calc(var(--lie)*.12);width:calc(var(--lie)*1.02);height:calc(var(--lie)*.93);display:block}
+/* the sign: a plate with a tip up and a tip down. The chosen one is big and carries arrows. */
+.ns-col{--sh:29px;--tip:5px;--sw:88px}.ns-col.sel{--sh:58px;--tip:15px;--sw:112px;z-index:2;background:linear-gradient(#ffffff00 4%,#ffffffb3 40%,#ffffff26)}
+.ns-sign,.ns-bed:before{position:absolute;left:0;right:0;max-width:var(--sw);margin-inline:auto;top:calc(var(--up) - var(--sh)/2);height:var(--sh);clip-path:polygon(0 var(--tip),50% 0,100% var(--tip),100% calc(100% - var(--tip)),50% 100%,0 calc(100% - var(--tip)));transition:scale .12s ease-out}
+.ns-sign{z-index:2;background:var(--sign);color:#15120a;font-weight:600;font-size:var(--fs);line-height:calc(var(--sh) + 1px);letter-spacing:-.01em;text-align:center;font-variant-numeric:tabular-nums}.sel .ns-sign{font-size:var(--fb)}
+.sel .ns-sign:before,.sel .ns-sign:after{content:"";position:absolute;left:50%;margin-left:-7px;border:7px solid transparent}.sel .ns-sign:before{top:6px;border-top:0;border-bottom:8px solid #15120a}.sel .ns-sign:after{bottom:6px;border-bottom:0;border-top:8px solid #15120a}
+.ns-bed:before{content:"";z-index:1;left:-3px;right:-3px;max-width:calc(var(--sw) + 6px);--sh:35px;background:#0a101c;opacity:0}.sel .ns-bed:before{--sh:65px;--tip:17px;opacity:1}.held .ns-sign,.held .ns-bed:before{scale:1.09}
+.ns-bed:focus-visible:before{opacity:1;background:#fff;outline:0;--sh:39px}.sel .ns-bed:focus-visible:before{--sh:70px;left:-5px;right:-5px}
+@keyframes ns-nod{0%,52%,100%{translate:0 0}14%{translate:0 -16px}34%{translate:0 14px}}
+.ns-loom:not(.known) .sel .ns-bed{animation:ns-nod 3.6s ease-in-out 1.2s 5}
+.ns-hand{position:absolute;z-index:3;left:calc(50% + 12px);top:calc(var(--up) + 12px);width:32px;height:36px;pointer-events:none}.known .ns-hand{display:none}
+.ns-tip{position:absolute;left:0;top:0;z-index:5;padding:5px 11px 4px;background:#0a101c;color:#fff;font-weight:600;font-size:17px;line-height:25px;white-space:nowrap;pointer-events:none;visibility:hidden}.ns-tip.on{visibility:visible}
+.ns-tip:after{content:"";position:absolute;left:var(--x);top:100%;margin-left:-8px;border:8px solid transparent;border-bottom:0;border-top-color:#0a101c}.ns-tip.up:after{top:auto;bottom:100%;border:8px solid transparent;border-top:0;border-bottom-color:#0a101c}
+.ns-hem{position:absolute;z-index:2;left:50%;transform:translateX(-50%);top:calc(var(--up) + var(--sh)/2 + 3px);padding:0 4px;white-space:nowrap;color:#fff;font-weight:600;font-size:14px;line-height:19px;font-variant-numeric:tabular-nums}.sel .ns-hem{font-size:17px;line-height:22px;padding:0 7px}
+.ns-was{position:absolute;z-index:3;left:0;right:0;border-top:2px dotted #0a101c;opacity:0;transition:opacity .4s}.ns-was.on{opacity:1;transition:none}.ns-was.on.near{opacity:0}
+.ns-was span{position:absolute;left:50%;transform:translateX(-50%);bottom:3px;padding:0 4px;background:#dbe4ea;color:#0a101c;font-size:13px;line-height:17px}
+.ns-no{position:absolute;bottom:19px;left:0;right:0;font-size:14px;line-height:18px;text-align:center;white-space:nowrap;overflow:hidden;color:#1b2636}.ns-no b{font-weight:600}.sel .ns-no{font-weight:600;color:#0a101c}
+.ns-plus{position:absolute;z-index:2;left:100%;bottom:0;width:38px;height:44px;margin-left:-19px;padding:21px 0 0;color:#0a101c;font-weight:600;font-size:23px;line-height:1;pointer-events:auto}
+.ns-trips button:focus-visible,.ns-stay button:focus-visible,.ns-plus:focus-visible,.ns-do button:focus-visible,.ns-sel:focus-visible,.ns-say .mk:focus-visible{outline-color:#0a101c;outline-offset:-2px}
+.ns-where{padding:12px var(--gut) 6px;max-width:44rem;scroll-margin-top:52px}
+.ns-q{display:block;font-family:Plate,Georgia,serif;font-size:21px;line-height:1.2;min-height:26px}
+.ns-where .pickin{background:#ffffff8c;padding:10px 8px;font-size:18px}.ns-where .picklist{max-height:min(46svh,330px)}
+.ns-do{display:flex;gap:0 24px;flex-wrap:wrap;margin-top:4px}.ns-do button{min-height:44px;font-size:17px}[hidden]{display:none!important}
+.ns-note{font-size:15px;margin-top:6px;min-height:1em}
+.ns-key{display:flex;gap:14px;align-items:flex-start;padding:8px var(--gut) 26px;font-size:15px;line-height:1.35;max-width:46rem}.ns-scale{width:150px;height:30px;margin-top:3px;flex:none}
+.ns-pair{padding:34px var(--gut) 40px;background:var(--night)}.ns-pair h2{margin-bottom:8px}.ns-ps{max-width:40rem}
+.ns-two{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:900px;margin:14px 0}.ns-mini{width:100%;height:112px;display:block}.ns-cloth{width:100%;height:190px;display:block}
+.ns-two figcaption{padding-top:8px;font-size:16px;line-height:1.35}.ns-two strong{display:block;font-weight:600;font-size:18px;line-height:1.25}.ns-two span{display:block}.ns-pair .fine{color:#aab5c1;max-width:46em}
+@media(min-width:800px){
+.ns-sky{height:40svh}.ns-who{top:14px;font-size:22px;max-width:50%}.ns-acts{top:6px}.ns-acts button{min-height:38px;font-size:18px}
+.ns-say{font-size:22px;line-height:32px;height:82px;padding-top:9px}
+.ns-loom{height:max(360px,calc(60svh - 188px))}.ns-trips{height:48px;gap:0 30px}.ns-trips button{height:48px;font-size:18px}.ns-plan .picklist{max-height:240px}.ns-plan{grid-template-columns:260px 260px auto;gap:4px 28px;padding-top:14px;padding-bottom:16px}.ns-stay{grid-column:auto;align-self:end}.ns-slip{font-size:16px}.ns-slip b{font-size:18px}
+.ns-col{--sh:36px;--tip:8px}.ns-col.sel{--sh:74px;--tip:18px;--sw:132px}.ns-bed:before{--sh:42px}.sel .ns-bed:before{--sh:82px;--tip:20px}.sel .ns-hem{font-size:20px;line-height:27px}.ns-tip{font-size:22px;line-height:32px;padding:7px 16px 6px}.ns-hand{width:42px;height:48px;left:calc(50% + 30px)}
+.ns-hem{font-size:16px;line-height:23px}.ns-bed canvas{left:5px;width:calc(100% - 10px)}.ns-head{left:4px}.ns-no{font-size:16px;bottom:15px}.ns-plus{padding-top:18px}.ns-level span{min-width:62px;font-size:19px;line-height:30px;top:-16px}
+.ns-mini{height:190px}.ns-cloth{height:260px}.ns-pair{padding-top:56px}
+}
+@media(max-width:379px){.ns-say{font-size:16px;line-height:22px;height:142px}}

@@ -1,0 +1,12 @@
+{
+ "id": "saxer-2019",
+ "cite": "Saxer 2019, BMC Pulm Med",
+ "title": "Asthma rehabilitation at high vs. low altitude: randomized parallel-group trial",
+ "year": 2019,
+ "link": "https://doi.org/10.1186/s12890-019-0890-y",
+ "design": "randomised trial",
+ "n": 50,
+ "who": "adults with asthma in a 3-week rehabilitation course at 3,100 m or 760 m",
+ "found": "asthma control improved about equally at both heights",
+ "read": "abstract"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "one-person-heart-rhythm-app",
+ "source": "mellor-2018",
+ "use": "one-person",
+ "test": "heart rhythm on a phone",
+ "when": "on the way, 1,400 m",
+ "place": "trek to 5,140 m",
+ "n": 21,
+ "ill": 11,
+ "what_counted": "mountain sickness, any",
+ "caught_of_100_ill": null,
+ "cleared_of_100_well": null,
+ "area_under_curve": null,
+ "checked_on_new_people": true,
+ "notes": "It foretold nothing."
+}

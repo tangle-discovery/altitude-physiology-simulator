@@ -1,0 +1,12 @@
+{
+ "id": "rojas-camayo-2018",
+ "cite": "Rojas-Camayo 2018, Thorax",
+ "title": "Reference values for oxygen saturation from sea level to the highest human habitation in the Andes in acclimatised persons",
+ "year": 2018,
+ "link": "https://doi.org/10.1136/thoraxjnl-2017-210598",
+ "design": "cross-sectional pulse-oximetry survey",
+ "n": 6289,
+ "who": "6,289 healthy residents aged 1-80 at 15 Andean locations from sea level to 5,100 m",
+ "found": "median SpO2 fell with altitude: 96% at 2,500 m, 92% at 3,600 m, 90% at 3,950 m, 87% at 4,100-4,500 m, 81% at 5,100 m; spread widened with height",
+ "read": "full text"
+}

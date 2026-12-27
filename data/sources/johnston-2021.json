@@ -1,0 +1,12 @@
+{
+ "id": "johnston-2021",
+ "cite": "Johnston 2021, Sci Rep",
+ "title": "Altitude and risk of sudden unexpected infant death in the United States",
+ "year": 2021,
+ "link": "https://doi.org/10.1038/s41598-021-81613-w",
+ "design": "birth and death records",
+ "n": 25305778,
+ "who": "babies born in the United States, 2005 to 2010",
+ "found": "births above 2,440 m went with 1.93 times the odds of sudden infant death (1.00 to 3.71), which was 10 babies in six years",
+ "read": "abstract"
+}

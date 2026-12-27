@@ -1,0 +1,12 @@
+{
+  "id": "grocott-2009",
+  "cite": "Grocott 2009, N Engl J Med",
+  "title": "Arterial blood gases and oxygen content in climbers on Mount Everest",
+  "year": 2009,
+  "link": "https://doi.org/10.1056/NEJMoa0801581",
+  "design": "field arterial blood samples high on a mountain",
+  "n": 10,
+  "who": "10 climbers sampled during ascent/descent of Everest; 4 samples at 8,400 m (barometric pressure 272 mmHg)",
+  "found": "at 8,400 m mean PaO2 was 24.6 mmHg (range 19.1-29.5) and mean PaCO2 13.3 mmHg (range 10.3-15.7); the alveolar-arterial O2 difference stayed raised (5.4 mmHg)",
+  "read": "abstract"
+}

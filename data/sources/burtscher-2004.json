@@ -1,0 +1,12 @@
+{
+ "id": "burtscher-2004",
+ "cite": "Burtscher 2004, High Alt Med Biol",
+ "title": "Prediction of susceptibility to acute mountain sickness by SaO2 values during short-term exposure to hypoxia",
+ "year": 2004,
+ "link": "https://doi.org/10.1089/ham.2004.5.335",
+ "design": "comparison of two known groups",
+ "n": 150,
+ "who": "mountaineers, 63 known to fall ill and 87 known not to",
+ "found": "after 20 to 30 minutes in thin air, finger readings were 4.9 points lower in those known to fall ill; a model sorted 86% rightly, in the same people it was built on",
+ "read": "abstract"
+}

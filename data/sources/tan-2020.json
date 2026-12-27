@@ -1,0 +1,12 @@
+{
+ "id": "tan-2020",
+ "cite": "Tan 2020, JAMA Netw Open",
+ "title": "Effect of Nocturnal Oxygen Therapy on Nocturnal Hypoxemia and Sleep Apnea Among Patients With Chronic Obstructive Pulmonary Disease Traveling to 2048 Meters: A Randomized Clinical Trial",
+ "year": 2020,
+ "link": "https://doi.org/10.1001/jamanetworkopen.2020.7940",
+ "design": "randomised crossover trial",
+ "n": 32,
+ "who": "adults with COPD sleeping at 2,048 m",
+ "found": "night oxygen saturation fell from 92% at home to 86%; oxygen through the nose at night corrected it",
+ "read": "abstract"
+}

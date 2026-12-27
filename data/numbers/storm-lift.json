@@ -1,0 +1,10 @@
+{
+  "id": "storm-lift",
+  "kind": "computed",
+  "value": 130,
+  "unit": "metres",
+  "say": "how far uphill a hut at 4,000 m seems to move when the barometer falls by 10 millibars, from the page's own pressure formula",
+  "script": "making/storm.mjs",
+  "settle": "a barometer and a finger probe left running in one hut through a week of changing weather",
+  "tolerance": 10
+}

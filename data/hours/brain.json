@@ -1,0 +1,24 @@
+{
+ "id": "brain",
+ "order": 4,
+ "clock": "Seven, breakfast",
+ "light": "dawn",
+ "title": "The headache comes to breakfast",
+ "part": "began",
+ "knows": "brain",
+ "lead": "Mountain sickness is a headache that brings company: feeling sick, no appetite, tired, dizzy. No scan and no blood test finds it. It is what a person says when you ask, which is why what you ask, and who asks, changes the count.",
+ "after": [
+  "The usual score adds up headache, gut, tiredness and dizziness, and those four do travel together. Bad sleep barely belongs with them, [[p:macinnis-2013b|the weakest of the five]], so in 2018 the sleep question was [[p:roach-2018|taken out of the score]]: thin air wrecks sleep whether or not you are ill, so counting it made healthy poor sleepers look sick.",
+  "Headache is not the whole story. In one careful look, [[p:hall-2014|about 40 in 100]] of the people with the worst headaches had slept well, and the commonest pattern was heavy tiredness with little headache at all."
+ ],
+ "deeper": [
+  "Expectation alone can bring the headache on. When one group was warned beforehand that headache was coming, [[p:benedetti-2014|more of them got it]], along with more of the body chemicals that carry pain. Telling people to dread the mountain can help make them ill.",
+  "Whether the headache and the brain swelling that can kill are the same illness, one mild and one severe, or two different things, is still argued among the people who study it."
+ ],
+ "sources": [
+  "macinnis-2013b",
+  "roach-2018",
+  "hall-2014",
+  "benedetti-2014"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "the-first-good-hour",
+  "say": "The risky hour is the first good one. On day two you feel better, do something hard, and the headache comes back worse. Give the good morning a quiet afternoon.",
+  "why": "Regnier, pages 84 and 85: he felt better, [[p:regnier-1911|cut ice for half an hour]], and the pain came back worse than ever. One man's diary. Chamber studies of exercise disagree: [[p:roach-2000|seven men got worse]], [[p:schommer-2012|sixteen did not clearly]].",
+  "when": {
+    "place": "sick",
+    "min_alt": 3000,
+    "night": 2
+  },
+  "kind": "mistake",
+  "sources": [
+    "regnier-1911",
+    "roach-2000",
+    "schommer-2012"
+  ]
+}

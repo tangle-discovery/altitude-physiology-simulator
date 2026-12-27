@@ -1,0 +1,14 @@
+{
+  "id": "one-night-halfway-for-the-heart",
+  "say": "For men past their mid thirties the first day is the one to respect. In Austria, sudden deaths on day one were far more common after a night [[p:lo-2013|below 700 metres]] than after one above 1,300.",
+  "why": "Lo compared 301 men who died with others who did not: odds 5.7 times, somewhere between 2.8 and 11.6. Families answered from memory, and people who sleep high may be different people. Nobody has tested a halfway night by lot. It costs one evening.",
+  "when": {
+    "place": "blood",
+    "min_alt": 1300,
+    "night": 1
+  },
+  "kind": "cue",
+  "sources": [
+    "lo-2013"
+  ]
+}

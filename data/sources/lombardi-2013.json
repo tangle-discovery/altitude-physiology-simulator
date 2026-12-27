@@ -1,0 +1,12 @@
+{
+ "id": "lombardi-2013",
+ "cite": "Lombardi 2013, J Sleep Res",
+ "title": "High-altitude hypoxia and periodic breathing during sleep: gender-related differences",
+ "year": 2013,
+ "link": "https://doi.org/10.1111/jsr.12012",
+ "design": "sleep recordings",
+ "n": 37,
+ "who": "23 men and 14 women, healthy, at 3,400 m and 5,400 m",
+ "found": "breathing stops at 3,400 m were 40.3 an hour in men and 2.4 in women",
+ "read": "abstract"
+}

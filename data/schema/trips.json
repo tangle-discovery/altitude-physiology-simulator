@@ -1,0 +1,70 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "trips",
+ "type": "object",
+ "required": [
+  "id",
+  "name",
+  "home",
+  "nights"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+  },
+  "name": {
+   "type": "string"
+  },
+  "home": {
+   "type": "number",
+   "minimum": -450,
+   "maximum": 8849
+  },
+  "nights": {
+   "type": "array",
+   "minItems": 1,
+   "maxItems": 60,
+   "items": {
+    "type": "object",
+    "required": [
+     "name",
+     "alt"
+    ],
+    "properties": {
+     "name": {
+      "type": "string",
+      "description": "Where you sleep this night (a town, hut or camp). Empty string allowed for a bed with only a height."
+     },
+     "alt": {
+      "type": "number",
+      "minimum": -450,
+      "maximum": 8849,
+      "description": "Sleeping altitude in metres (always metres, never feet)."
+     },
+     "day": {
+      "type": "number",
+      "minimum": -450,
+      "maximum": 8849,
+      "description": "Optional. The highest altitude reached during the day before sleeping here, in metres. Lets the model credit 'climb high, sleep low': going above your bed by day and coming down to sleep. Omit it when the day's high is just the sleeping height."
+     }
+    }
+   }
+  },
+  "hoursUp": {
+   "type": "number",
+   "minimum": 0,
+   "maximum": 240
+  },
+  "note": {
+   "type": "string"
+  },
+  "sources": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "uses": "sources"
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "the-plane-is-a-mountain",
+  "say": "You have slept at altitude already: a plane cabin may be set as high as 2,438 metres. In a chamber test of 502 people lasting 20 hours, [[p:muhm-2007|discomfort rose above 2,100 metres]], but not mountain sickness.",
+  "why": "Muhm, a mock long flight. About 7 in 100 met the definition of mountain sickness at every height, even close to sea level. So some of the grey feeling after a long flight may be thin air, and some of what the score counts is not.",
+  "when": {
+    "place": "trip",
+    "min_alt": 1800,
+    "night": 1
+  },
+  "kind": "feel",
+  "sources": [
+    "muhm-2007"
+  ]
+}

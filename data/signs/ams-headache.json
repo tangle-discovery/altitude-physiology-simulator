@@ -1,0 +1,17 @@
+{
+ "id": "ams-headache",
+ "name": "A headache after going higher",
+ "of": "ams",
+ "plain": "The main sign. It comes some hours after you arrive, or in the first night, and often gets worse when you bend down or strain. A headache alone is not yet mountain sickness by the score.",
+ "test": "Drink, eat, rest an hour, take what you usually take for a headache. Does it go?",
+ "first_hours": [
+  2,
+  12
+ ],
+ "do_now": "If it does not pass with rest, or gets worse, go down 300 to 1,000 m, with someone. Do not sleep higher until it has gone.",
+ "sources": [
+  "cdc-yellow-book-altitude",
+  "roach-2018",
+  "luks-2024"
+ ]
+}

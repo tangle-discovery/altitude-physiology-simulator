@@ -1,0 +1,14 @@
+{
+  "id": "a-child-who-cannot-say",
+  "say": "A small child cannot tell you about a headache. Watch for the one who will not play, will not eat and will not be comforted. In one study [[p:yaron-1998|two hours after going down]] the ill ones were themselves again.",
+  "why": "Twenty-three children aged 3 to 36 months at 3,488 m; five were ill, about the same share as the adults with them. A small study, but it watched each child at home and on a flat journey first.",
+  "when": {
+    "place": "sick",
+    "min_alt": 2500,
+    "night": 1
+  },
+  "kind": "cue",
+  "sources": [
+    "yaron-1998"
+  ]
+}

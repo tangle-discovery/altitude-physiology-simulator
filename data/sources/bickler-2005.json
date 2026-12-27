@@ -1,0 +1,12 @@
+{
+  "id": "bickler-2005",
+  "cite": "Bickler 2005, Anesthesiology",
+  "title": "Effects of skin pigmentation on pulse oximeter accuracy at low saturation",
+  "year": 2005,
+  "link": "https://doi.org/10.1097/00000542-200504000-00004",
+  "design": "laboratory test against blood samples",
+  "n": 21,
+  "who": "11 people with dark skin and 10 with light skin, breathing thin mixtures",
+  "found": "when true saturation was 60 to 70%, three finger probes read 3.6 points too high on dark skin and 0.4 on light skin",
+  "read": "abstract"
+}

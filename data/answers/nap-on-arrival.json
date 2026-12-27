@@ -1,0 +1,9 @@
+{
+  "id": "nap-on-arrival",
+  "q": "should I take a nap when I get to the hut",
+  "a": "Better not. Doctors at Japanese mountain clinics often see people lie down on arrival and [[p:yamakei-clinics-2023b|wake with the headache]]. You breathe less when asleep. Stroll, eat something, chat, and go to bed at a normal time. It is experience, not a trial, and it costs nothing.",
+  "sources": [
+    "yamakei-clinics-2023b"
+  ],
+  "place": "#night"
+}

@@ -1,0 +1,12 @@
+{
+ "id": "hut",
+ "order": 3.5,
+ "clock": "The same hour, down the room",
+ "light": "night",
+ "title": "Nine in the hut tonight",
+ "lead": "Down the room, nine people sleep in the same bunks at the same height: a child, a grandfather, a pregnant traveller, a mountain racer, a woman who was born up here, a man with a breathing machine. All were well enough to come. Watch the thin air treat them differently, and touch anyone to meet them.",
+ "part": "hut",
+ "after": [
+  "The same clean bill of health, the same bed, and nine different nights. Take them higher and the breath of each one starts to come in runs and fall quiet, some much sooner than others. That spread between healthy people is the whole difficulty: nobody in this room could have been told beforehand which they would be."
+ ]
+}

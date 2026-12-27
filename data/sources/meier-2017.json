@@ -1,0 +1,12 @@
+{
+ "id": "meier-2017",
+ "cite": "Meier 2017, JAMA",
+ "title": "Does This Patient Have Acute Mountain Sickness?: The Rational Clinical Examination Systematic Review",
+ "year": 2017,
+ "link": "https://doi.org/10.1001/jama.2017.16192",
+ "design": "pooled analysis of studies",
+ "n": 66944,
+ "who": "91 studies; 14 of them compared two scales in 1,858 people",
+ "found": "illness rose 13 people per 100 for each 1,000 m above 2,500 m; set against the Lake Louise score at 5 or more, the other scales caught 67 to 82 in 100 of the ill and wrongly named 8 to 33 in 100 of the well",
+ "read": "abstract"
+}

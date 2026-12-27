@@ -1,0 +1,37 @@
+{
+ "id": "panic-anxiety",
+ "name": "Panic and anxiety",
+ "asked": "I get panic attacks. How will I tell one from mountain sickness?",
+ "short": "The feelings are almost the same, so do not try to sort them by feel. Check what you can see: can you walk heel to toe, does your breathing settle when you sit, is there a headache? If in doubt, act on the height.",
+ "known": [
+  "Breathlessness, a pounding heart, dizziness, poor sleep: thin air causes them all, and [[p:roth-2002|most match a panic attack]]. The evidence that height itself triggers panic attacks is thin.",
+  "Waking with a gasp is common and has a cause. Above about 2,700 m nearly everyone's breathing [[p:cdc-yellow-book-altitude|stops and starts in sleep]]. It is frightening and it is not suffocation.",
+  "At a clinic at 4,240 m, [[p:fagenholz-2007|6 of 76]] foreign patients came with anxiety they had never had before. In some it began with that night breathing.",
+  "Whether an anxious nature brings more mountain sickness is unsettled. It went with severe sickness in [[p:boos-2018|80]] trekkers and not at all in [[p:niedermeier-2017|29]] people in a chamber.",
+  "No test proves panic. If sitting down and breathing slowly settles it in a few minutes, panic or the night breathing is more likely. If it does not, act as if it is your lungs. That is common sense, not a studied rule."
+ ],
+ "unknown": [
+  "How people with panic disorder do on a mountain. PubMed on 24 December 2026 held four papers with both terms, and none followed such people up.",
+  "Whether treating the night breathing prevents night panic."
+ ],
+ "ask": [
+  "Which of my medicines slow my breathing at night, and what could I take instead?",
+  "Can we practise a plan at home for an attack in a tent or a cable car?",
+  "Could my medicine be stopped by a lost bag or a frozen bottle, and what happens then?"
+ ],
+ "go_down": [
+  "Still breathless after sitting quietly, or a wet cough. Do not call this panic. Lung swelling can be [[p:bmj-2026-prevention|mistaken for an anxiety attack]]. Go down.",
+  "Stumbling, odd behaviour, or fear with confusion. Somebody else should make the decision now, and it is down.",
+  "Seeing or hearing things that are not there. It is reported [[p:hufner-2018|above 3,500 m]], sometimes with no other sign of illness, and it leads to accidents. Go down with somebody."
+ ],
+ "left_out": "People with a diagnosis. The studies measured how anxious healthy trekkers were.",
+ "sources": [
+  "roth-2002",
+  "cdc-yellow-book-altitude",
+  "fagenholz-2007",
+  "boos-2018",
+  "niedermeier-2017",
+  "bmj-2026-prevention",
+  "hufner-2018"
+ ]
+}

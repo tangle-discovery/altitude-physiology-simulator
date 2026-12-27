@@ -1,0 +1,12 @@
+{
+  "id": "bloch-2010",
+  "cite": "Bloch 2010, Am J Respir Crit Care Med",
+  "title": "Nocturnal periodic breathing during acclimatization at very high altitude at Mount Muztagh Ata (7,546 m)",
+  "year": 2010,
+  "link": "https://doi.org/10.1164/rccm.200911-1694oc",
+  "design": "repeated night recordings on a climb",
+  "n": 34,
+  "who": "mountaineers climbing from 3,750 to 7,546 m in 19 to 20 days",
+  "found": "pauses became more frequent over two weeks above 3,730 m although oxygen improved, and did not go with feeling ill",
+  "read": "abstract"
+}

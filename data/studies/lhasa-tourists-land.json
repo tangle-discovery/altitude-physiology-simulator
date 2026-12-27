@@ -1,0 +1,26 @@
+{
+ "id": "lhasa-tourists-land",
+ "source": "gonggalanzi-2016",
+ "place": "Lhasa, 3,658 m, first three days",
+ "arrive_from": 100,
+ "nights_before": [
+  2800
+ ],
+ "plan": "typical",
+ "sleep_alt": 3658,
+ "day_alt": 3658,
+ "n": 1138,
+ "ill": 409,
+ "rate": 35.9,
+ "score": "Lake Louise score with the sleep question",
+ "cutoff": "4 or more, with a headache",
+ "scale": "lls4",
+ "asked": "stay",
+ "night_number": 1,
+ "who": "adults",
+ "how_up": "train or road",
+ "metres_per_night": 858,
+ "medicine": "some",
+ "use": "fit",
+ "notes": "The train sleeps passengers one night between 2,800 and 5,070 m; we enter that night at the height of Golmud."
+}

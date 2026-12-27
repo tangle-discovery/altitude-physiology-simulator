@@ -1,0 +1,14 @@
+{
+ "id": "garlic",
+ "name": "Garlic",
+ "kind": "remedy",
+ "short": "In a count of 491 trekkers and pilgrims in Nepal, those who took garlic were ill more often, not less.",
+ "compared_with": "people who did not take garlic",
+ "effect": null,
+ "harms": "Smell. Stomach upset.",
+ "who_left_out": "No trial. People who felt unwell may have reached for garlic.",
+ "belief": "Garlic soup keeps you well. In the only count we could open, garlic went with 1.69 times the illness (1.26 to 2.28), which may be backwards cause.",
+ "sources": [
+  "macinnis-2013"
+ ]
+}

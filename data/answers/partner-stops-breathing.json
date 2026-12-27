@@ -1,0 +1,10 @@
+{
+  "id": "partner-stops-breathing",
+  "q": "my partner stops breathing in their sleep in the mountains",
+  "a": "That is usually ordinary at height: breaths swell, fade, stop for some seconds and start again. It sounds worse than it is. Worry about other things: someone who cannot be woken properly, is confused, or is breathless while awake and resting. Those need help now.",
+  "sources": [
+    "cdc-yellow-book-altitude",
+    "luks-2024"
+  ],
+  "place": "#night"
+}

@@ -1,0 +1,12 @@
+{
+ "id": "sartori-2002",
+ "cite": "Sartori 2002, N Engl J Med",
+ "title": "Salmeterol for the prevention of high-altitude pulmonary edema",
+ "year": 2002,
+ "link": "https://doi.org/10.1056/NEJMoa013183",
+ "design": "randomised, blinded trial",
+ "n": 37,
+ "who": "climbers who had lung swelling before, taken to 4,559 m in under 22 hours",
+ "found": "14 of 19 on a dummy inhaler got lung swelling, 6 of 18 on salmeterol",
+ "read": "full text"
+}

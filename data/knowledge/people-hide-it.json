@@ -1,0 +1,15 @@
+{
+  "id": "people-hide-it",
+  "say": "People hide it, most of all near the top, because [[p:muthomi-2023|they may be sent down]]. \"Are you OK?\" gets a yes. Ask what they ate, how they slept, and where the headache is.",
+  "why": "Told by guides on Mount Kenya. On Kilimanjaro [[p:croughs-2022|most of 1,237 hikers climbed on]] with symptoms. We looked, mostly in English, and found nobody who had counted how many hide it from their guide. The way of asking is craft, not research.",
+  "when": {
+    "place": "people",
+    "min_alt": 3000,
+    "night": null
+  },
+  "kind": "mistake",
+  "sources": [
+    "muthomi-2023",
+    "croughs-2022"
+  ]
+}

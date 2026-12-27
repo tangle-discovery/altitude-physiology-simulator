@@ -1,0 +1,12 @@
+{
+ "id": "carried",
+ "order": 9.4,
+ "clock": "At the clinic, before you book",
+ "light": "dawn",
+ "title": "If you carry something up with you",
+ "part": "carried",
+ "lead": "Most people with a long-term condition can go up, with a plan. What is actually known varies wildly from one condition to the next, and for some the honest answer is that nobody has looked. Find yours.",
+ "after": [],
+ "deeper": [],
+ "sources": []
+}

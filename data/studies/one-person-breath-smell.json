@@ -1,0 +1,16 @@
+{
+ "id": "one-person-breath-smell",
+ "source": "lacey-2018",
+ "use": "one-person",
+ "test": "electronic nose",
+ "when": "on the way, 3,500 m",
+ "place": "higher up in Nepal",
+ "n": 37,
+ "ill": null,
+ "what_counted": "mountain sickness, any",
+ "caught_of_100_ill": null,
+ "cleared_of_100_well": null,
+ "area_under_curve": 0.76,
+ "checked_on_new_people": false,
+ "notes": "A second team could not repeat it with people already ill (Berendsen 2018)."
+}

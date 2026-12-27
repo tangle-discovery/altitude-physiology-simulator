@@ -1,0 +1,37 @@
+{
+ "id": "anaemia",
+ "name": "Anaemia and low iron",
+ "asked": "I am anaemic, or low on iron. Does that make height harder?",
+ "short": "It makes hard climbing harder; that has been measured. Whether it brings more mountain sickness nobody has studied. No blood count rules out a trip by itself. Have the cause found and treated first, and start early, because blood takes weeks to rebuild.",
+ "known": [
+  "Among [[p:beard-1988|37 men]] living at about 3,600 to 4,100 m in Bolivia, the eight with clear anaemia managed [[p:beard-1988|28% less]] at full effort. Men with mildly low blood counts did as well as the rest.",
+  "A finger probe will not show anaemia. It shows how full each red cell is, not how many you have. In that study the anaemic men had [[p:beard-1988|higher]] readings than the others.",
+  "The main review for doctors says [[p:luks-2022|no blood count by itself]] rules out going high. It advises getting the count up first.",
+  "Iron as a shield against mountain sickness is not proven. Four small trials gave iron by drip to healthy people. One saw [[p:talbot-2011|smaller rises in symptoms]], two saw [[p:ren-2015|no clear]] [[p:bradbury-2025|difference]], and one looked only at the lungs, where pressure [[p:smith-2009|fell by 6 mmHg]]. None tested tablets."
+ ],
+ "unknown": [
+  "We found no study of anaemic visitors and mountain sickness. PubMed on 24 December 2026 gave one paper with anaemia in its title and mountain sickness in its text, a review of iron treatment.",
+  "Whether people who are short of iron, but not anaemic, feel worse up high. Specialists [[p:deloughery-2021|suspect it]]. Nobody has counted.",
+  "Whether iron tablets before a trip change anything on the mountain."
+ ],
+ "ask": [
+  "What is causing it? Heavy periods, bleeding from the gut and a gut that does not absorb iron all need their own answer.",
+  "Is my iron store low as well as my blood count, and is there time to refill it before I go?",
+  "Could it be an inherited condition such as sickle cell or thalassaemia? That changes the advice."
+ ],
+ "go_down": [
+  "Chest pain, a heart that races at rest, or fainting. With fewer red cells your heart has to pump more for the same oxygen.",
+  "Black or bloody stools. Railway workers in Tibet had [[p:wu-2007|more bleeding from the stomach]] up high, above all with alcohol or aspirin."
+ ],
+ "left_out": "Women. They are short of iron far more often than men, yet the two studies here that measured work and lung pressure were done in men.",
+ "sources": [
+  "beard-1988",
+  "luks-2022",
+  "talbot-2011",
+  "ren-2015",
+  "bradbury-2025",
+  "smith-2009",
+  "deloughery-2021",
+  "wu-2007"
+ ]
+}

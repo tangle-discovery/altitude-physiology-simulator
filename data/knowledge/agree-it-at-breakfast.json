@@ -1,0 +1,15 @@
+{
+  "id": "agree-it-at-breakfast",
+  "say": "Agree at the start who turns round, and at what. When 130 trekkers were asked, those who said they would climb on with clear symptoms [[p:vardy-2005|were more likely to be ill already]].",
+  "why": "Vardy asked them on the Everest trail; 28% would go on. Those people had also climbed faster, so ambition may explain both. Or a sick head plans badly. Either way the rule should be older than the headache. Guides on Mount Kenya [[p:muthomi-2023|ask for the same thing]] before setting off.",
+  "when": {
+    "place": "people",
+    "min_alt": 2500,
+    "night": null
+  },
+  "kind": "craft",
+  "sources": [
+    "vardy-2005",
+    "muthomi-2023"
+  ]
+}

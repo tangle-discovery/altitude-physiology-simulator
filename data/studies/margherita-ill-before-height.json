@@ -1,0 +1,27 @@
+{
+ "id": "margherita-ill-before-height",
+ "source": "schneider-2002",
+ "place": "Margherita hut, 4,559 m: fast climb after recent height",
+ "arrive_from": 500,
+ "nights_before": [
+  3647
+ ],
+ "plan": "not on file",
+ "sleep_alt": 4559,
+ "day_alt": 4559,
+ "n": null,
+ "ill": null,
+ "rate": 29,
+ "score": "Environmental Symptoms Questionnaire, brain part (AMS-C)",
+ "cutoff": "not on file",
+ "scale": "esqc",
+ "asked": "morning",
+ "night_number": 1,
+ "who": "mountaineers who had been ill at height before",
+ "how_up": "on foot",
+ "metres_per_night": 912,
+ "medicine": "none",
+ "use": "not-used",
+ "notes": "",
+ "why_not": "the number of people in each group is not on file; used only as an outside comparison of fast with slow"
+}

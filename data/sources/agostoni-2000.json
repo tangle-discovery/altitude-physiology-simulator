@@ -1,0 +1,12 @@
+{
+ "id": "agostoni-2000",
+ "cite": "Agostoni 2000, Am J Med",
+ "title": "Effects of simulated altitude-induced hypoxia on exercise capacity in patients with chronic heart failure",
+ "year": 2000,
+ "link": "https://doi.org/10.1016/s0002-9343(00)00532-5",
+ "design": "exercise tests in thin air",
+ "n": 52,
+ "who": "38 people with stable heart failure and 14 healthy people, simulated heights up to 3,000 m",
+ "found": "each 1,000 m cost healthy people about 3% of their peak work and the most limited patients about 11%",
+ "read": "abstract"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "the-welcome-drink",
+  "say": "The welcome drink does more up here. The same alcohol that left ten men's oxygen alone near sea level [[p:roeggla-1995|lowered it at 3,000 metres]]. It also blurs the very signs your friends are watching for.",
+  "why": "Ten healthy men aged 22 to 24, a little over a litre of beer's worth. It slowed the extra breathing that thin air should bring. Whether it makes people ill is less clear: on Mount Fuji it went with illness [[p:horiuchi-2024|in people in their fifties, not in their twenties]].",
+  "when": {
+    "place": "lung",
+    "min_alt": 2500,
+    "night": 1
+  },
+  "kind": "mistake",
+  "sources": [
+    "roeggla-1995",
+    "horiuchi-2024"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "walk-the-line-while-well",
+  "say": "Every evening, everybody walks ten steps heel to toe along a line. Do it while all are well, so you know what each person's normal looks like. The day one of you cannot, it will be plain.",
+  "why": "Unsteady walking is [[p:luks-2024|often the earliest sign]] of brain swelling, and doctors on the railway to Lhasa [[p:wu-2006|asked for it to be watched]]. The nightly round is craft. We found no study of doing it every evening. Cold feet, ice and wine spoil the test.",
+  "when": {
+    "place": "check",
+    "min_alt": 2500,
+    "night": null
+  },
+  "kind": "craft",
+  "sources": [
+    "luks-2024",
+    "wu-2006"
+  ]
+}

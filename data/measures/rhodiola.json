@@ -1,0 +1,14 @@
+{
+ "id": "rhodiola",
+ "name": "Rhodiola",
+ "kind": "remedy",
+ "short": "A root sold in Tibet and western China for altitude. In a trial of 125 people it did nothing.",
+ "compared_with": "a dummy pill",
+ "effect": null,
+ "harms": "Few reported.",
+ "who_left_out": "Mostly young adults.",
+ "belief": "Sold at every airport shop on the plateau. The Cochrane review puts the risk at 1.00 times (0.78 to 1.29).",
+ "sources": [
+  "molano-franco-2019"
+ ]
+}

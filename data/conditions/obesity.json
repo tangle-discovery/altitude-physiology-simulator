@@ -1,0 +1,36 @@
+{
+ "id": "obesity",
+ "name": "Obesity",
+ "asked": "I am a big person. Will I have a harder time up high?",
+ "short": "Perhaps somewhat. Most studies find more mountain sickness at higher body weights, but they disagree on how much. Low oxygen at night may be part of it, so sleep apnoea is worth checking for before you go. A slow climb helps every size.",
+ "known": [
+  "A 2026 review found that [[p:dhanjal-2026|nine of 15]] studies saw clearly more mountain sickness in people with obesity. Where it could be put in numbers, the clear results ran from [[p:dhanjal-2026|1.2 to 3.8 times]] the odds.",
+  "In one careful small study, men spent 24 hours in a chamber at about 3,660 m. [[p:ri-li-2003|Seven of nine]] obese men were ill and [[p:ri-li-2003|four of ten]] others. Oxygen fell further in the heavier men, above all at night.",
+  "One study in Peru gives a far bigger figure, [[p:caravedo-2022|14 times]] the odds, but it could be anything from 2 to 90. That means too few people, not a giant risk.",
+  "Being lean and fit is no shield. On day one at 3,450 m, [[p:sareban-2020|42%]] of endurance athletes were ill and [[p:sareban-2020|11%]] of untrained men.",
+  "US advice asks for [[p:cdc-yellow-book-altitude|special care]] with the highest class of obesity."
+ ],
+ "unknown": [
+  "Whether losing weight before a trip lowers the risk. A PubMed search on 24 December 2026 found no study.",
+  "Whether it is the weight, the shallow breathing at night or undiagnosed sleep apnoea.",
+  "Women: the chamber study had none."
+ ],
+ "ask": [
+  "I snore, or I wake tired. Should I be tested for sleep apnoea first?",
+  "Is my blood oxygen normal here at home, awake and asleep?",
+  "Is my heart ready for steep walking with a pack?"
+ ],
+ "go_down": [
+  "Hard to wake, or drowsy and muddled in the day.",
+  "A reading at rest far below that of others who came up with you.",
+  "Breathless at rest. Do not put it down to being unfit."
+ ],
+ "left_out": "Women, and people with the highest weights. Many surveys only asked people what they weighed.",
+ "sources": [
+  "dhanjal-2026",
+  "ri-li-2003",
+  "caravedo-2022",
+  "sareban-2020",
+  "cdc-yellow-book-altitude"
+ ]
+}

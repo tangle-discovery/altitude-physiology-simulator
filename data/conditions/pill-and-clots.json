@@ -1,0 +1,38 @@
+{
+ "id": "pill-and-clots",
+ "name": "The contraceptive pill, and blood clots",
+ "asked": "I take the pill, or I have had a clot. Does height make clots more likely?",
+ "short": "For an ordinary trip, doctors see no clear evidence of more clots. Months of living very high are another matter. The pill does not seem to change mountain sickness. If you have had a clot before, talk to your doctor before you book.",
+ "known": [
+  "For travellers, the main review finds [[p:luks-2022|no clear evidence]] of more clots, and advises against starting blood thinners for the trip.",
+  "Months at extreme height are different. Of 750 healthy soldiers living above 4,500 m, [[p:nair-2022|12]] had a clot in a vein and [[p:nair-2022|3]] in an artery.",
+  "Clots in the veins of the brain are rare and easy to miss. A review found [[p:kharel-2023|75]] published cases above 3,000 m. Smoking, heavy drinking and [[p:kharel-2023|the pill]] were the risks named most often.",
+  "The pill does not change mountain sickness. Among 1,161 women trekking in Nepal, [[p:gardner-2024|23%]] of those using hormones and [[p:gardner-2024|26%]] of the others were ill. The time of the month and menopause made no difference either.",
+  "Many women use the pill to skip bleeding on a trek. A 2024 review calls that [[p:horakova-2024|common and safe]]."
+ ],
+ "unknown": [
+  "Whether the pill prevents pregnancy as well up high as at home. A 2024 review found [[p:horakova-2024|no study]].",
+  "Whether pills with oestrogen add to the clot risk on long, very high stays. It makes sense in theory. Nobody has counted."
+ ],
+ "ask": [
+  "I have had a clot, or clots run in my family. Does that change my pill, or this trip?",
+  "I am going very high for weeks. Is a kind without oestrogen better for me?",
+  "I take warfarin. Up there [[p:luks-2022|food changes can shift my level]]. How do I check it?",
+  "What do I do about the pill if I vomit, or cross time zones?"
+ ],
+ "go_down": [
+  "[[p:nhs-dvt|One leg]] that throbs and swells, usually at the calf.",
+  "[[p:nhs-pulmonary-embolism|Sudden trouble breathing, chest pain that is worse when you breathe in, or coughing blood]]. It can look like lung swelling. Both need help now.",
+  "A headache that stays after you have gone down, or comes with a fit, weakness or blurred sight. Tell the doctor that you take the pill."
+ ],
+ "left_out": "Women, in the studies of clots: the soldiers were all men, and so were 66 of the 75 brain vein cases.",
+ "sources": [
+  "luks-2022",
+  "nair-2022",
+  "kharel-2023",
+  "gardner-2024",
+  "horakova-2024",
+  "nhs-dvt",
+  "nhs-pulmonary-embolism"
+ ]
+}

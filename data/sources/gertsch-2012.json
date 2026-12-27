@@ -1,0 +1,12 @@
+{
+ "id": "gertsch-2012",
+ "cite": "Gertsch 2012, Wilderness Environ Med",
+ "title": "Altitude Sickness in Climbers and Efficacy of NSAIDs Trial (ASCENT): randomized, controlled trial of ibuprofen versus placebo for prevention of altitude illness",
+ "year": 2012,
+ "link": "https://doi.org/10.1016/j.wem.2012.08.001",
+ "design": "randomised, blinded trial",
+ "n": 232,
+ "who": "trekkers from 4,280 or 4,358 m to 4,928 m",
+ "found": "40.4% ill on placebo, 24.4% on ibuprofen",
+ "read": "abstract"
+}

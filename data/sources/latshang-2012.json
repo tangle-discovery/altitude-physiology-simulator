@@ -1,0 +1,12 @@
+{
+ "id": "latshang-2012",
+ "cite": "Latshang 2012, JAMA",
+ "title": "Effect of acetazolamide and autoCPAP therapy on breathing disturbances among patients with obstructive sleep apnea syndrome who travel to altitude: a randomized controlled trial",
+ "year": 2012,
+ "link": "https://doi.org/10.1001/jama.2012.94847",
+ "design": "randomised crossover trial",
+ "n": 51,
+ "who": "adults with sleep apnoea using an automatic breathing machine at 1,630 m and 2,590 m",
+ "found": "adding acetazolamide to the machine cut breathing stops from 19.3 to 6.8 an hour at 2,590 m",
+ "read": "abstract"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "marrow",
+ "order": 7,
+ "clock": "Three weeks later",
+ "light": "stone",
+ "title": "The blood thickens, then rebuilds",
+ "part": "marrow",
+ "knows": "blood",
+ "lead": "In the first days your blood thickens, but not by making more of it. You lose water from the plasma, so the same red cells crowd closer. New red cells take weeks, and start later than people think.",
+ "after": [
+  "In nine lowlanders at 3,454 m, the extra haemoglobin [[p:siebenmann-2015|began up to 12 days late]] and built slowly from there. The quick thickening of the first days is water lost, not cells gained.",
+  "People born high have solved the same problem in more than one way, and not always by carrying more red cells. Carrying too many is its own illness, called chronic mountain sickness, seen in long-term residents."
+ ],
+ "deeper": [
+  "Loss of plasma thickens the blood during the first days. An increase in red cells takes weeks."
+ ],
+ "sources": [
+  "siebenmann-2015"
+ ]
+}

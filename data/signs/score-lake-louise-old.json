@@ -1,0 +1,18 @@
+{
+ "id": "score-lake-louise-old",
+ "name": "The score used before 2018",
+ "of": "ams",
+ "plain": "It had a fifth question about sleep. That went in 2018, because bad sleep comes from thin air itself and did not go along with the other symptoms. Rates from before and after cannot be compared head to head: the same 3,700 m group was [[p:zhang-2021|68]] in 100 ill by the old score and [[p:zhang-2021|56]] by the new one.",
+ "test": null,
+ "first_hours": [
+  6,
+  72
+ ],
+ "do_now": "When someone quotes a rate, ask which score, which cut off, and which morning.",
+ "sources": [
+  "roach-2018",
+  "zhang-2021",
+  "macinnis-2013b",
+  "hall-2014"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "one-hour-right-next-hour-wrong",
+  "say": "It can come fast, after a good arrival. On Chimborazo, 1880: [[p:whymper-1892|\"in one hour we were all right, and that in the next we were all wrong.\"]] Fine at six promises nothing about eight.",
+  "why": "Whymper, pages 51 and 52. At 6 pm the party could eat, talk and move about; at 8 pm they could only gasp a few words. That was at 5,079 m; lower down it is slower, usually [[p:cdc-yellow-book-altitude|2 to 12 hours]] after arrival.",
+  "when": {
+    "place": "sick",
+    "min_alt": 2500,
+    "night": 1
+  },
+  "kind": "feel",
+  "sources": [
+    "whymper-1892",
+    "cdc-yellow-book-altitude"
+  ]
+}

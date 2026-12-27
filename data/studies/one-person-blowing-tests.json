@@ -1,0 +1,16 @@
+{
+ "id": "one-person-blowing-tests",
+ "source": "small-2021",
+ "use": "one-person",
+ "test": "blowing hard into a tube",
+ "when": "at 1,250 m",
+ "place": "White Mountain, 3,810 m",
+ "n": 103,
+ "ill": 75,
+ "what_counted": "mountain sickness, any",
+ "caught_of_100_ill": null,
+ "cleared_of_100_well": null,
+ "area_under_curve": 0.65,
+ "checked_on_new_people": false,
+ "notes": "The best of several; the worst was 0.51."
+}

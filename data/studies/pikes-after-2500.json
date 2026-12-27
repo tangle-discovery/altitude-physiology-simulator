@@ -1,0 +1,27 @@
+{
+ "id": "pikes-after-2500",
+ "source": "beidleman-2018",
+ "place": "Pikes Peak, 4,300 m, after two days at 2,500 m",
+ "arrive_from": 50,
+ "nights_before": [
+  2500,
+  2500
+ ],
+ "plan": "reported",
+ "sleep_alt": 4300,
+ "day_alt": 4300,
+ "n": 18,
+ "ill": 12,
+ "rate": 66.7,
+ "score": "Environmental Symptoms Questionnaire, brain part (AMS-C)",
+ "cutoff": "0.7 or more",
+ "scale": "esqc",
+ "asked": "stay",
+ "night_number": 1,
+ "who": "adults",
+ "how_up": "car",
+ "metres_per_night": 1800,
+ "medicine": "none",
+ "use": "held-out",
+ "notes": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "do-not-wait-for-the-helicopter",
+  "say": "Do not let a helicopter on its way become the reason to stay put. Hospital doctors near Everest saw [[p:ismm-newsletter-2000-10-2|sick trekkers told to wait]] for one that might not come for days. Walking down starts working now.",
+  "why": "Written in 2000 by two doctors, who also describe commissions paid to those who call the flight. It is a report, not a count. The guideline is plain that [[p:luks-2024|descent is the best single treatment]], and that nobody should go down alone.",
+  "when": {
+    "place": "sick",
+    "min_alt": 3500,
+    "night": null
+  },
+  "kind": "mistake",
+  "sources": [
+    "ismm-newsletter-2000-10-2",
+    "luks-2024"
+  ]
+}

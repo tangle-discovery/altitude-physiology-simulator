@@ -1,0 +1,12 @@
+{
+ "id": "kohler-2008",
+ "cite": "Kohler 2008, Eur Respir J",
+ "title": "Children at high altitude have less nocturnal periodic breathing than adults",
+ "year": 2008,
+ "link": "https://doi.org/10.1183/09031936.00119807",
+ "design": "sleep recordings",
+ "n": 40,
+ "who": "20 children aged 9 to 12 and their fathers at 3,450 m",
+ "found": "the same low oxygen, but uneven breathing filled 8% of the children's first night and 34% of the fathers'",
+ "read": "abstract"
+}

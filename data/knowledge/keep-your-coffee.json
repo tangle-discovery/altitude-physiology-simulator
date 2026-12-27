@@ -1,0 +1,14 @@
+{
+  "id": "keep-your-coffee",
+  "say": "If you drink coffee every day, [[p:cdc-yellow-book-altitude|keep drinking it]]. Stop on the day you go up and you may meet a coffee headache dressed as mountain sickness.",
+  "why": "The advice comes from the travel handbook of the US public health service, and is about not muddling two headaches. We found no trial of stopping coffee on a mountain.",
+  "when": {
+    "place": "trip",
+    "min_alt": 2500,
+    "night": 1
+  },
+  "kind": "craft",
+  "sources": [
+    "cdc-yellow-book-altitude"
+  ]
+}

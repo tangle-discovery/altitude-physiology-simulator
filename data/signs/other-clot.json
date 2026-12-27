@@ -1,0 +1,14 @@
+{
+ "id": "other-clot",
+ "name": "A clot in the leg or lung",
+ "of": "other",
+ "plain": "One calf swollen and sore, or sudden breathlessness with a chest pain that is sharper when you breathe in. Long flights, long days in a tent and the pill add to it.",
+ "test": "Compare the calves. Did the breathlessness come in minutes? Fluid in the lungs comes over a day or two.",
+ "first_hours": null,
+ "do_now": "Get to a hospital. Do not massage the leg. Go down if the way is safe.",
+ "sources": [
+  "nhs-pulmonary-embolism",
+  "nhs-dvt",
+  "cdc-yellow-book-altitude"
+ ]
+}

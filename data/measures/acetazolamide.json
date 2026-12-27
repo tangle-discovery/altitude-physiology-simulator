@@ -1,0 +1,26 @@
+{
+ "id": "acetazolamide",
+ "name": "Acetazolamide",
+ "kind": "medicine",
+ "short": "The best tested medicine for preventing mountain sickness. It roughly halves the number who fall ill, and it helps most when people go up fast.",
+ "compared_with": "a dummy pill",
+ "effect": {
+  "per100_without": 24,
+  "per100_with": 11,
+  "lo": 9,
+  "hi": 14,
+  "n": 2301,
+  "trials": 16,
+  "lasted": "the first day or so at height, in most trials",
+  "interval": "95% interval",
+  "note": "when people walked up, 34 in 100 fell ill without it; when a car, plane or lift carried them, 60 in 100"
+ },
+ "harms": "Tingling fingers and lips in about 50 of 100 (9 of 100 on the dummy). More peeing. Fizzy drinks taste flat.",
+ "who_left_out": "Pregnant women, children in nearly all trials, people with kidney disease.",
+ "belief": "That it hides the illness. It speeds up getting used to height; it does not mask the signs.",
+ "sources": [
+  "nieto-estrada-2017",
+  "kayser-2012",
+  "luks-2024"
+ ]
+}

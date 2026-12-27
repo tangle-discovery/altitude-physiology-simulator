@@ -1,0 +1,23 @@
+{
+ "id": "water",
+ "order": 6,
+ "clock": "The second night, or the third",
+ "light": "night",
+ "title": "A cough that does not belong",
+ "part": "water",
+ "knows": "lung",
+ "lead": "Two things on this mountain can kill within a day. Water filling the lungs, and swelling of the brain. Both are uncommon, both show early signs, and both get better with the one treatment that always works, which is losing height.",
+ "after": [
+  "Water in the lungs shows as breathlessness that stays when you lie still and rest, a dry cough turning wet, and no strength for a slope you could manage yesterday. Brain swelling shows as a drunk walk and a mind gone foggy or wild. Either one means go down now, with company, not in the morning.",
+  "Going down [[p:luks-2024|300 to 1,000 m]] usually turns things around within hours. Do not wait for a helicopter that may not come, and do not let anyone walk down alone."
+ ],
+ "deeper": [
+  "A stove or lamp burning in a closed tent or hut makes carbon monoxide, which brings the same headache and sickness at the same hour as the mountain. It is missed exactly because it looks like altitude. Air out the space; the marked danger signs below come first, whatever the clock says.",
+  "Of 278 trekkers followed to 4,243 m in 1976, [[p:hackett-1976|seven had water in the lungs and five had brain swelling]]. Uncommon is not never, and these two are why anyone bothers to learn the signs."
+ ],
+ "sources": [
+  "luks-2024",
+  "hackett-1976",
+  "leigh-smith-2004"
+ ]
+}

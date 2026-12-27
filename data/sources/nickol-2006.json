@@ -1,0 +1,12 @@
+{
+  "id": "nickol-2006",
+  "cite": "Nickol 2006, J Sleep Res",
+  "title": "Temazepam at high altitude reduces periodic breathing without impairing next-day performance",
+  "year": 2006,
+  "link": "https://doi.org/10.1111/j.1365-2869.2006.00558.x",
+  "design": "randomised crossover trial with a dummy pill",
+  "n": 33,
+  "who": "healthy trekkers at 5,000 m",
+  "found": "fewer breathing pauses, oxygen in the night 76 against 78%, no measurable harm the next day",
+  "read": "abstract"
+}

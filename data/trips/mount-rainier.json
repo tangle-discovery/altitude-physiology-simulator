@@ -1,0 +1,21 @@
+{
+ "id": "mount-rainier",
+ "name": "Mount Rainier by Camp Muir",
+ "home": 50,
+ "nights": [
+  {
+   "name": "Paradise",
+   "alt": 1650
+  },
+  {
+   "name": "Camp Muir",
+   "alt": 3105,
+   "day": 4392
+  }
+ ],
+ "hoursUp": 3,
+ "note": "Home height is our assumption: a lowland city. Paradise at about 1,650 m and the 4,392 m summit are from general knowledge.",
+ "sources": [
+  "wikipedia-camp-muir"
+ ]
+}

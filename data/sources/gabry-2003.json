@@ -1,0 +1,12 @@
+{
+  "id": "gabry-2003",
+  "cite": "Gabry 2003, Chest",
+  "title": "High-altitude pulmonary edema at moderate altitude (< 2,400 m): a series of 52 patients",
+  "year": 2003,
+  "link": "https://doi.org/10.1378/chest.123.1.49",
+  "design": "hospital records",
+  "n": 52,
+  "who": "holiday skiers treated at one hospital in the French Alps over eight years",
+  "found": "all had fluid on the lungs brought on between 1,400 and 2,400 m; mostly young men with no earlier disease; all recovered",
+  "read": "abstract"
+}

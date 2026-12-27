@@ -1,0 +1,67 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "conditions",
+ "type": "object",
+ "required": [
+  "id",
+  "name",
+  "asked",
+  "short",
+  "known",
+  "unknown",
+  "sources"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+  },
+  "name": {
+   "type": "string"
+  },
+  "asked": {
+   "type": "string"
+  },
+  "short": {
+   "type": "string",
+   "maxWords": 45
+  },
+  "known": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "unknown": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "ask": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "go_down": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "left_out": {
+   "type": [
+    "string",
+    "array"
+   ]
+  },
+  "sources": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "uses": "sources"
+  }
+ }
+}

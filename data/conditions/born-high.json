@@ -1,0 +1,38 @@
+{
+ "id": "born-high",
+ "name": "People who live high, go down and come back",
+ "asked": "We live high and went down for a holiday. Can coming home make us ill?",
+ "short": "Yes, and it surprises families. Lung swelling can strike people who live high when they come home from lower down, children and teenagers most of all. Being born there does not protect you. Take the first two days gently.",
+ "known": [
+  "In a mining town at 3,750 m in Peru, 97 people described 1,157 returns home after more than two weeks at sea level. Lung swelling followed [[p:hultgren-1978|17%]] of returns at ages 13 to 20, and [[p:hultgren-1978|3%]] in adults. There was none under two.",
+  "In children this is the commonest kind of lung swelling: [[p:ucros-2023|58%]] of 210 published cases. It starts about [[p:ucros-2023|16 hours]] after arriving, on average.",
+  "The time away can be short. In 77 of those children it averaged [[p:munive-gnecco-2026|under 12 days]], and in one it was less than two.",
+  "It is easily taken for pneumonia. A healthy boy of 13 came home to 2,600 m from the coast with an oxygen reading of [[p:munive-gnecco-2026|80%]], and was better within a day on oxygen.",
+  "Where your family comes from matters too. Among 1,400 railway workers at about 4,500 m, [[p:wu-2009|no Tibetan]] was ill, while newcomers from lower down were ill every year.",
+  "What looks alarming in a visitor may be ordinary for you. Healthy people living at 3,600 m slept at about [[p:rexhaj-2016|87%]] oxygen saturation, with [[p:rexhaj-2016|14]] breathing stops an hour."
+ ],
+ "unknown": [
+  "How long away is long enough to lose your protection. Nobody has measured it.",
+  "Whether coming home in stages, or a medicine, prevents it. We found no trial.",
+  "How often it happens today outside a few towns in Peru and Colorado."
+ ],
+ "ask": [
+  "One of us had lung swelling on coming home. Should somebody look at the heart?",
+  "Should we keep oxygen or a finger probe at home for the first days back?",
+  "I have headaches, a ruddy face and very thick blood. Could I have chronic mountain sickness?"
+ ],
+ "go_down": [
+  "In the first two or three days home: a cough, breathlessness, a tight chest, or a child who lies down and will not play. Tell the doctor when you came back and from what height.",
+  "A child with a cold, already home, who suddenly breathes fast. [[p:mi-2023|Seven children]] living at about 3,000 m got lung swelling with covid without having gone anywhere.",
+  "Blue lips or a reading far below your own usual one. Oxygen first, then lower."
+ ],
+ "left_out": "Adults outside the Andes, and families who never reached a hospital. Published cases are the bad ones.",
+ "sources": [
+  "hultgren-1978",
+  "ucros-2023",
+  "munive-gnecco-2026",
+  "wu-2009",
+  "rexhaj-2016",
+  "mi-2023"
+ ]
+}

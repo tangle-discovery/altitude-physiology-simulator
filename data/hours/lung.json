@@ -1,0 +1,21 @@
+{
+ "id": "lung",
+ "order": 1,
+ "clock": "Four in the afternoon",
+ "light": "dusk",
+ "title": "You arrive, and you feel fine",
+ "part": "stairs",
+ "knows": "lung",
+ "lead": "Almost everybody does. The air up here holds the same one part in five of oxygen as the air at home. There is just less of all of it, and oxygen leaks away a little at every step from the sky into your blood.",
+ "after": [
+  "Feeling well on the first evening tells you little. Of the visitors who fell ill in Colorado ski towns, [[p:honigman-1993|about two in three]] did so within twelve hours of arriving, so most of the trouble starts after the bags are unpacked.",
+  "This is the oxygen cascade: the fall from the pressure of oxygen in the sky to the pressure in the air sacs of your lung, worked out from the barometric pressure at this height and the gas your own breathing leaves behind."
+ ],
+ "deeper": [
+  "Pressure comes from the model West fitted to balloon and mountain measurements (added to our sources by the scientist), which sits a little above the tidy halving-every-5,500-m rule near the equator and matters most high up.",
+  "The share of oxygen in dry air, 20.9 in every 100, holds from the sea to the top of Everest. Only the pressure falls. That is why a tank of pure oxygen is worth so much up there."
+ ],
+ "sources": [
+  "honigman-1993"
+ ]
+}

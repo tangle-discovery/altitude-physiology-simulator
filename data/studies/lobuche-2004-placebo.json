@@ -1,0 +1,30 @@
+{
+ "id": "lobuche-2004-placebo",
+ "source": "gertsch-2004",
+ "place": "Lobuche, Nepal, 4,928 m",
+ "arrive_from": 1300,
+ "nights_before": [
+  2800,
+  3440,
+  3440,
+  3860,
+  4243
+ ],
+ "plan": "typical",
+ "sleep_alt": 4928,
+ "day_alt": 4928,
+ "n": 119,
+ "ill": 40,
+ "rate": 33.6,
+ "score": "Lake Louise score with the sleep question",
+ "cutoff": "3 or more, with a headache",
+ "scale": "lls3",
+ "asked": "morning",
+ "night_number": 1,
+ "who": "adults",
+ "how_up": "on foot",
+ "metres_per_night": 685,
+ "medicine": "none",
+ "use": "held-out",
+ "notes": "Placebo group. 34% of 119, a number taken from a later review."
+}

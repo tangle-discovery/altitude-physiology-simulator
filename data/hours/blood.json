@@ -1,0 +1,15 @@
+{
+ "id": "blood",
+ "order": 2,
+ "clock": "Dinner",
+ "light": "dusk",
+ "title": "Your blood changes colour",
+ "part": "blood",
+ "knows": "blood",
+ "lead": "Blood that carries all the oxygen it can hold is bright red. Take some away and it darkens towards plum. These are the colours your own blood would have on this trip, worked out from how haemoglobin swallows light.",
+ "after": [
+  "Notice how little the colour moves. From home to the highest camp your blood barely darkens, far less than the oxygen in it falls, because haemoglobin stays stubbornly red long after it is half empty. That is part of why thin air is a quiet danger: there is almost nothing to see, in your blood or in the face of the person beside you. A finger probe reads the number your eyes cannot."
+ ],
+ "deeper": [],
+ "sources": []
+}

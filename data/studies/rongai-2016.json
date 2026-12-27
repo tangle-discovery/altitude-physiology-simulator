@@ -1,0 +1,29 @@
+{
+ "id": "rongai-2016",
+ "source": "lawrence-2016",
+ "place": "Rongai route, Kilimanjaro, whole climb",
+ "arrive_from": 1400,
+ "nights_before": [
+  2650,
+  3600,
+  4330
+ ],
+ "plan": "typical",
+ "sleep_alt": 4730,
+ "day_alt": 4730,
+ "n": 175,
+ "ill": 92,
+ "rate": 52.6,
+ "score": "Lake Louise score with the sleep question",
+ "cutoff": "3 or more, with a headache",
+ "scale": "lls3",
+ "asked": "stay",
+ "night_number": 1,
+ "who": "adults",
+ "how_up": "on foot",
+ "metres_per_night": 400,
+ "medicine": "most on acetazolamide",
+ "use": "not-used",
+ "notes": "52.6% of 175, count worked out from the percentage. Camp heights are from a published itinerary.",
+ "why_not": "most of the group took acetazolamide"
+}

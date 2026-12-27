@@ -1,0 +1,39 @@
+{
+ "id": "sickle-cell",
+ "name": "Sickle cell trait and sickle cell disease",
+ "asked": "I have sickle cell trait, or sickle cell disease. Can I go up?",
+ "short": "They are different. With the disease, doctors advise staying below 2,500 m, and crises have come lower than that. With the trait most people notice nothing, but pain under the left ribs up high is an emergency.",
+ "known": [
+  "With the disease: among 45 people in the American West, the risk of a pain crisis in the mountains was [[p:claster-1981|38%]] with the SS type and [[p:claster-1981|57%]] with the SC and S-beta thalassaemia types. For flights it was [[p:claster-1981|11%]] and [[p:claster-1981|14%]].",
+  "It does not take a high mountain. In the second group the risk was [[p:claster-1981|66%]] at 1,926 m and [[p:claster-1981|20%]] at 1,341 m.",
+  "Air like that in a plane cabin was enough to drop oxygen to a level needing treatment in [[p:obadina-2026|18 of 31]] adults with the disease, most of them within four minutes.",
+  "With the trait, the danger is the spleen. In Colorado health records the odds of a damaged spleen were [[p:stafford-2025|56 times]] as high as in people without it. That figure is pushed up, because [[p:stafford-2025|33 of the 41]] people hurt found out they had the trait only then. It stayed uncommon, and an older study of [[p:mahony-1979|103 people]] with the trait saw no clear extra risk.",
+  "This is not only a condition of Black people. In a review of 85 published cases of spleen damage with the trait, [[p:jefferson-2021|26%]] were African American; others had roots in Europe, South Asia, the Middle East and Latin America.",
+  "Of the cases that gave a height, [[p:jefferson-2021|39%]] happened below 3,000 m."
+ ],
+ "unknown": [
+  "How often this happens to visitors with the trait. Nobody has counted those who went up and were fine.",
+  "Whether a slow climb or drinking enough prevents it. Both are advised. Neither has been tested.",
+  "What present-day treatment has changed for people with the disease. The two studies of mountain trips are more than 40 years old."
+ ],
+ "ask": [
+  "Which type do I have? A simple blood test tells trait from disease and one type from another.",
+  "Is my spleen still working, and what would trouble in it feel like?",
+  "Should I have oxygen on the plane, or beside my bed?",
+  "If a crisis starts on the trip, what do I take and where do I go?"
+ ],
+ "go_down": [
+  "Pain high in the belly that moves under the left ribs, often with nausea and vomiting. Go down and get to a hospital. Say both words out loud: sickle cell and spleen.",
+  "With the disease: [[p:nhs-sickle-cell|severe pain, trouble breathing, vomiting or a high temperature]]. It can be lung swelling or a sickle crisis. Both need oxygen, a lower place and a hospital now.",
+  "Weakness on one side, or trouble speaking."
+ ],
+ "left_out": "Women are 12% of the published trait cases. Children, and people treated with today's medicines, are missing from the mountain studies.",
+ "sources": [
+  "claster-1981",
+  "obadina-2026",
+  "stafford-2025",
+  "mahony-1979",
+  "jefferson-2021",
+  "nhs-sickle-cell"
+ ]
+}

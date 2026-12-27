@@ -1,0 +1,16 @@
+{
+  "id": "good-number-clears-nobody",
+  "say": "A good number on the finger clears nobody. People read well for the height and are ill; people read badly and feel fine. Headache, vomiting and stumbling outrank the screen.",
+  "why": "Across studies, [[p:goves-2024|finger readings disagree]] about who will fall ill. In one published event with fourteen doctors present, [[p:richalet-2022|a comforting reading]] helped delay the right decision. A whole night of readings may do better than one: it beat chance in [[p:abbott-2026|139 trekkers]], but not by enough to trust.",
+  "when": {
+    "place": "blood",
+    "min_alt": 2500,
+    "night": null
+  },
+  "kind": "mistake",
+  "sources": [
+    "goves-2024",
+    "richalet-2022",
+    "abbott-2026"
+  ]
+}

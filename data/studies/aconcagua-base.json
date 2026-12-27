@@ -1,0 +1,27 @@
+{
+ "id": "aconcagua-base",
+ "source": "van-roo-2011",
+ "place": "Plaza de Mulas, Aconcagua, 4,365 m",
+ "arrive_from": 800,
+ "nights_before": [
+  2700,
+  3400
+ ],
+ "plan": "typical",
+ "sleep_alt": 4365,
+ "day_alt": 4365,
+ "n": 66,
+ "ill": 51,
+ "rate": 77.3,
+ "score": "Lake Louise score with the sleep question",
+ "cutoff": "3 or more, with a headache",
+ "scale": "lls3",
+ "asked": "stay",
+ "night_number": 1,
+ "who": "adults",
+ "how_up": "on foot",
+ "metres_per_night": 965,
+ "medicine": "none",
+ "use": "fit",
+ "notes": "66 of the 127 who agreed sent an answer; people who felt ill may have been keener to."
+}

@@ -1,0 +1,77 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "hours",
+ "type": "object",
+ "required": [
+  "id",
+  "order",
+  "clock",
+  "light",
+  "title",
+  "lead",
+  "part"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+  },
+  "order": {
+   "type": "number"
+  },
+  "clock": {
+   "type": "string"
+  },
+  "light": {
+   "enum": [
+    "dusk",
+    "night",
+    "dawn",
+    "day",
+    "stone"
+   ]
+  },
+  "title": {
+   "type": "string"
+  },
+  "lead": {
+   "type": "string",
+   "maxWords": 60
+  },
+  "part": {
+   "type": "string"
+  },
+  "knows": {
+   "enum": [
+    "night",
+    "trip",
+    "sick",
+    "lung",
+    "blood",
+    "brain",
+    "kidney",
+    "people",
+    "check"
+   ]
+  },
+  "after": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "deeper": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "sources": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "uses": "sources"
+  }
+ }
+}

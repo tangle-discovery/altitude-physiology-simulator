@@ -1,0 +1,52 @@
+{
+ "id": "vomiting-attacks",
+ "name": "Attacks of vomiting that height seems to set off",
+ "asked": "I get bouts of violent vomiting, and going up seems to set them off. Is that a known thing?",
+ "short": "Your pattern may well be real, but nobody has studied it. We found one case report and no study. With your doctor, first rule out the dangerous causes of vomiting, then plan how to stop a bout early.",
+ "known": [
+  "Cyclic vomiting syndrome means bouts of hard vomiting with healthy stretches between them. Abdominal migraine means bouts of belly pain, often with nausea and a pale face. Both are thought of as relatives of migraine: [[p:li-1999|82% of 214]] children with cyclic vomiting had migraine in the family or grew into it.",
+  "Thin air can start a migraine ([[p:frank-2020|19 of 30]] people in a chamber), so it could plausibly start a bout of these too. That is reasoning, not evidence.",
+  "The closest published case is a boy not yet two, from a town at 320 m. About [[p:daza-2017|20 minutes]] after each landing in a city above 2,000 m his belly hurt, he went pale, sweated and vomited, and it eased when he went lower. His doctors blamed gas swelling in the gut. They did not test that.",
+  "The usual triggers named in children are stress ([[p:waisfeld-2026|26%]]), infection ([[p:waisfeld-2026|22%]]) and motion sickness ([[p:waisfeld-2026|19%]]). A trip to the mountains can bring all three, along with a winding road, a short night and missed meals. Height may be taking the blame for its travelling companions.",
+  "One cause is easy to miss: heavy cannabis use. Emergency visits for repeated vomiting [[p:kim-2015|nearly doubled]] in a Colorado study after cannabis became easier to get.",
+  "Vomiting can be [[p:cdc-yellow-book-altitude|part of plain mountain sickness]], which anyone can get. It can also come from swelling of the brain or from a diabetic emergency. Those come first."
+ ],
+ "unknown": [
+  "Nobody has studied this. On 24 December 2026 PubMed held no paper that mentions both \"cyclic vomiting\" and altitude, and none that mentions both \"abdominal migraine\" and altitude. Searches of Europe PMC, and of the web in English, Spanish and German, turned up the one case report above.",
+  "The [[p:venkatesan-2019|treatment guideline for adults]], a [[p:waisfeld-2026|review of about 1,375 children]] and [[p:karrento-2025|interviews with patients]] never mention height at all, not even to say that nobody knows.",
+  "One [[p:cleveland-abdominal-migraine|hospital web page]] tells families to avoid high altitudes and gives no source. We could not find one either.",
+  "Whether a slow climb, acetazolamide or a migraine medicine prevents these bouts: nobody has tried it in a study."
+ ],
+ "ask": [
+  "Has everything else been ruled out: the gut, the kidneys, the adrenal glands, diabetes, pregnancy, pressure in the head?",
+  "If this is linked to migraine, can we agree how to stop a bout early, and what do I use if I cannot keep a tablet down?",
+  "When do I need fluid by drip, and where on my route could I get it?",
+  "Could one of my medicines, or cannabis, be part of it?",
+  "Would a diary help? Note the height, the hours since arriving, the road, sleep and food. Three trips on paper may teach your doctor more than anything in print."
+ ],
+ "go_down": [
+  "Vomiting with a headache that keeps growing, stumbling, confusion or someone hard to wake. Do not call that a bout. Treat it as [[p:luks-2024|brain swelling]] and go down now.",
+  "Nothing stays down and you have almost stopped passing water, or you faint when you stand. You need fluid by drip.",
+  "[[p:nhs-ketoacidosis|Deep breathing, great thirst, breath that smells of fruit]]. That can be diabetes showing itself for the first time, and it [[p:ahmad-2006|has happened at height]]. It needs a hospital.",
+  "Pain high on the left, under the ribs. In people with sickle cell trait, many of whom do not know they have it, this can be [[p:franklin-1999|damage to the spleen]].",
+  "Several people in one hut, tent or car feeling sick together. Think of [[p:nhs-carbon-monoxide|carbon monoxide]] from a stove or heater: get everybody outside first.",
+  "Green or bloody vomit, or a belly that is hard to the touch."
+ ],
+ "left_out": "Everyone. There is no study to have been left out of, and the one case with vomiting is a toddler.",
+ "sources": [
+  "li-1999",
+  "frank-2020",
+  "daza-2017",
+  "waisfeld-2026",
+  "kim-2015",
+  "cdc-yellow-book-altitude",
+  "venkatesan-2019",
+  "karrento-2025",
+  "cleveland-abdominal-migraine",
+  "luks-2024",
+  "nhs-ketoacidosis",
+  "ahmad-2006",
+  "franklin-1999",
+  "nhs-carbon-monoxide"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "runny-nose-is-not-it",
+  "say": "Mountain sickness gives [[p:cdc-yellow-book-altitude|no runny nose, no fever and no aching muscles]]. If you have those you have brought a bug. But having one does not rule out the other.",
+  "why": "The two travel together. Of 283 people walking to Everest base camp, 87% had some sign of a cold or stomach bug, and [[p:murdoch-1995b|those with more of them had more mountain sickness]]. The study cannot say which led to which. Fever with breathlessness at rest is another matter: see the lungs.",
+  "when": {
+    "place": "sick",
+    "min_alt": 2500,
+    "night": 1
+  },
+  "kind": "cue",
+  "sources": [
+    "cdc-yellow-book-altitude",
+    "murdoch-1995b"
+  ]
+}

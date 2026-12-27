@@ -1,0 +1,14 @@
+{
+  "id": "the-hut-dog-does-it-too",
+  "say": "If you think you are worrying yourself into it: the dog does it too. In a hut at 4,560 metres in the 1890s, [[p:mosso-1898|a dozing dog]] had the same pauses and deep sighs as the men around it.",
+  "why": "Mosso, pages 48 and 50. The hut keeper, a very strong man long used to the place, had the pauses as well. One dog is one dog, but nobody had told it what to expect.",
+  "when": {
+    "place": "night",
+    "min_alt": 4000,
+    "night": 1
+  },
+  "kind": "feel",
+  "sources": [
+    "mosso-1898"
+  ]
+}

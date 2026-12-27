@@ -1,0 +1,14 @@
+{
+ "id": "other-stroke",
+ "name": "A stroke",
+ "of": "other",
+ "plain": "Sudden: half the face drops, one arm will not lift, speech slurs. Brain swelling builds over hours and hits both sides. In rare cases it does look like a stroke.",
+ "test": "Smile. Lift both arms. Say a whole sentence. Is one side different?",
+ "first_hours": null,
+ "do_now": "Call an ambulance or a rescue at once and note the time it began. Go down with them. Do not guess which it is.",
+ "sources": [
+  "nhs-stroke",
+  "yanamandra-2014",
+  "cdc-yellow-book-altitude"
+ ]
+}

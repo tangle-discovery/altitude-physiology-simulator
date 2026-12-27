@@ -1,0 +1,16 @@
+{
+ "id": "hape-breathless-at-rest",
+ "name": "Out of breath while sitting still",
+ "of": "hape",
+ "plain": "Everyone puffs uphill. Nobody should puff in a chair. Often with a cough, a tight chest, and grey or blue lips.",
+ "test": "Ten minutes of rest, then count breaths for a minute and compare with a well person beside you.",
+ "first_hours": [
+  24,
+  96
+ ],
+ "do_now": "Go down now and keep effort and cold to a minimum: be carried if you can. Oxygen if there is any. Call for help.",
+ "sources": [
+  "cdc-yellow-book-altitude",
+  "luks-2024"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "id": "talbot-2011",
+ "cite": "Talbot 2011, High Alt Med Biol",
+ "title": "Intravenous iron supplementation may protect against acute mountain sickness: a randomized, double-blinded, placebo-controlled trial",
+ "year": 2011,
+ "link": "https://doi.org/10.1089/ham.2011.1005",
+ "design": "randomised trial",
+ "n": 24,
+ "who": "healthy adults given iron or salt water by drip, then taken to 4,340 m",
+ "found": "sickness scores rose less with iron, but the scores themselves were not clearly different",
+ "read": "abstract"
+}

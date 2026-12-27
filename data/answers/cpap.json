@@ -1,0 +1,9 @@
+{
+  "id": "cpap",
+  "q": "do I need my CPAP machine at altitude",
+  "a": "Yes, if you can. Without it, people with sleep apnoea went from [[p:nussbaumer-ochsner-2012b|51 breathing stops an hour to 86]] at 2,590 m. Height adds a second kind of pause that some machines do not catch. Ask your clinic about pressure settings, batteries and what to do if the power fails.",
+  "sources": [
+    "nussbaumer-ochsner-2012b"
+  ],
+  "place": "#night"
+}

@@ -1,0 +1,10 @@
+source,where,n,altitude_m,day,phase,variable,unit,mean,spread,use,note
+nussbaumer-2012,Table 1,16,4559,1,night,AHI,per_h,60.9,29,tuned,anchor; spread approx half IQR 21.4-79.2
+nussbaumer-2012,Table 1,16,4559,1,night,nightSpO2,percent,67,4,tuned,median nocturnal SpO2 first night
+nussbaumer-2012,Table 1,16,4559,3,night,AHI,per_h,86.5,38,tuned,third night; index rose further despite acclimatisation
+nussbaumer-2012,Table 1,16,4559,3,night,nightSpO2,percent,71,4,tuned,third night median nocturnal SpO2
+bloch-2010,abstract,34,6850,1,night,nightSpO2,percent,64,5,held-out,median at highest camp; beyond 5500 extrapolation
+bloch-2010,abstract,34,6850,1,night,cyclesPerHour,per_h,132.3,20,held-out,periodic breathing cycles; beyond 5500 extrapolation
+bloch-2010,abstract,34,6850,1,night,cycleLength,s,27.2,5,held-out,derived 3600/132.3; beyond 5500 extrapolation
+salvaggio-1998,Results,5,5050,5,night,cycleLength,s,19.5,2,held-out,pause 10.2 s plus ventilatory phase 9.3 s in week 1
+waggener-1984,abstract,12,3350,1,night,cycleLength,s,23,11,held-out,range 12-34 s across 2438-4267 m; midpoint and half-range at representative altitude

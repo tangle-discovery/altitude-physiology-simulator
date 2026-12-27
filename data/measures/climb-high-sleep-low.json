@@ -1,0 +1,15 @@
+{
+ "id": "climb-high-sleep-low",
+ "name": "Climb high, sleep low",
+ "kind": "habit",
+ "short": "The height of your bed counts for more than the height of your lunch. As a trick to speed up getting used to height, the walk up and back has hardly been tested on its own.",
+ "compared_with": "walking no higher than the bed",
+ "effect": null,
+ "harms": "A hard walk on the first day can bring on symptoms of its own.",
+ "who_left_out": "No trial compared the same beds with and without the walk up.",
+ "belief": "That the walk up is what protects you. What we can show is that the low bed does.",
+ "sources": [
+  "luks-2024",
+  "figueiredo-2026"
+ ]
+}

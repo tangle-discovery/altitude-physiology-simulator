@@ -1,0 +1,17 @@
+{
+  "id": "cheap-climbs-are-fast-climbs",
+  "say": "Big climbs like Kilimanjaro are [[p:medex-2008|priced by the day]], so the cheap one is the fast one. More days went with [[p:croughs-2022|more people reaching the top]]. Extra nights are the best thing on the price list.",
+  "why": "A Finnish study of 112 trekkers, 75% of them ill, [[p:karinen-2008|blamed the fixed, commercial timetable]]. One day is not enough to buy: in 181 others, 4 or 5 days up [[p:davies-2009|gave the same result]]. The longer climbs in the bigger count were chosen by people who may differ in other ways.",
+  "when": {
+    "place": "trip",
+    "min_alt": 3000,
+    "night": null
+  },
+  "kind": "mistake",
+  "sources": [
+    "medex-2008",
+    "croughs-2022",
+    "karinen-2008",
+    "davies-2009"
+  ]
+}

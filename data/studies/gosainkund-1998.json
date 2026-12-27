@@ -1,0 +1,27 @@
+{
+ "id": "gosainkund-1998",
+ "source": "basnyat-2000",
+ "place": "Gosainkund, Nepal, 4,300 m",
+ "arrive_from": 1300,
+ "nights_before": [
+  1950,
+  3400
+ ],
+ "plan": "typical",
+ "sleep_alt": 4300,
+ "day_alt": 4300,
+ "n": 228,
+ "ill": 155,
+ "rate": 68.0,
+ "score": "Lake Louise score with the sleep question",
+ "cutoff": "3 or more, with a headache",
+ "scale": "lls3",
+ "asked": "stay",
+ "night_number": 1,
+ "who": "Nepalese pilgrims",
+ "how_up": "bus, then on foot",
+ "metres_per_night": 900,
+ "medicine": "none",
+ "use": "fit",
+ "notes": "68% of 228 gives 155."
+}

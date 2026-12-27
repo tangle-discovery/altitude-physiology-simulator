@@ -1,0 +1,15 @@
+{
+  "id": "darker-skin-reads-high",
+  "say": "On darker skin a finger probe can read too high, and most when oxygen is lowest. At true values of 60 to 70 it showed [[p:bickler-2005|3.6 points too much]]. A comforting number may be less comforting than it looks.",
+  "why": "Bickler, 11 people with dark and 10 with light skin, three hospital probes, in a laboratory. On light skin the error was 0.4. Below 70 even [[p:vikne-2025|four approved modern probes]] missed the true value. We looked for the same test done on a mountain and found none.",
+  "when": {
+    "place": "blood",
+    "min_alt": 3500,
+    "night": null
+  },
+  "kind": "mistake",
+  "sources": [
+    "bickler-2005",
+    "vikne-2025"
+  ]
+}

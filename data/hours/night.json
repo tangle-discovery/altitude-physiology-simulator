@@ -1,0 +1,22 @@
+{
+ "id": "night",
+ "order": 3,
+ "clock": "Ten past three in the morning",
+ "light": "night",
+ "title": "The breathing stops, and starts again",
+ "part": "loop",
+ "knows": "night",
+ "lead": "Few things frighten a tent partner more, and up here it is ordinary. Thin air makes you breathe hard; hard breathing washes out carbon dioxide; and in sleep, carbon dioxide is most of what tells you to breathe. So you breathe, then you do not, then you wake with a gasp.",
+ "after": [
+  "On a first night at 4,559 m, one group's pauses and shallow spells went from almost none to [[p:nussbaumer-ochsner-2012|about 61 an hour]]. By the third night the sleep felt better even though the ragged breathing stayed. The gasp is the body correcting itself, not failing.",
+  "Drag a bed up the mountain and the weave of that night comes apart. Each thread is a few minutes of real breathing; a gap is a pause. Low down the cloth is smooth. High up it is mostly holes."
+ ],
+ "deeper": [
+  "The pattern is called periodic or Cheyne-Stokes breathing. It comes out of a loop with a delay: the lungs empty of oxygen faster than the blood can carry the news to the sensor in the neck, so the control overshoots both ways. We compute it from that loop rather than drawing a wave.",
+  "In 1860 Tyndall was woken by a companion who [[p:tyndall-1860|could hear no breathing for some minutes]]; Tyndall thought he had been breathing deeply all along. People almost never notice their own pauses. The person next to them does."
+ ],
+ "sources": [
+  "nussbaumer-ochsner-2012",
+  "tyndall-1860"
+ ]
+}

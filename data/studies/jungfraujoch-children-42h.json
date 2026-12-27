@@ -1,0 +1,26 @@
+{
+ "id": "jungfraujoch-children-42h",
+ "source": "bloch-j-2009",
+ "place": "Jungfraujoch, 3,450 m, second morning",
+ "arrive_from": 500,
+ "nights_before": [
+  3450
+ ],
+ "plan": "reported",
+ "sleep_alt": 3450,
+ "day_alt": 3450,
+ "n": 48,
+ "ill": 4,
+ "rate": 8.3,
+ "score": "Lake Louise score with the sleep question",
+ "cutoff": "3 or more, with a headache",
+ "scale": "lls3",
+ "asked": "morning",
+ "night_number": 2,
+ "who": "children and teenagers, average 13.7 years",
+ "how_up": "railway",
+ "metres_per_night": 0,
+ "medicine": "none",
+ "use": "fit",
+ "notes": ""
+}

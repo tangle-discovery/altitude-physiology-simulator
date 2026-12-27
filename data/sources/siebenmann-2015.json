@@ -1,0 +1,12 @@
+{
+  "id": "siebenmann-2015",
+  "cite": "Siebenmann 2015, J Appl Physiol",
+  "title": "Hemoglobin mass and intravascular volume kinetics during and after exposure to 3,454-m altitude",
+  "year": 2015,
+  "link": "https://doi.org/10.1152/japplphysiol.01121.2014",
+  "design": "repeated measurements over four weeks",
+  "n": 9,
+  "who": "healthy lowlanders, eight men and one woman, 28 days at 3,454 m",
+  "found": "the watery part of the blood shrank early; extra haemoglobin began up to 12 days later, reached 5.3% after four weeks (2.5 to 11.1) and was gone about two weeks after going home",
+  "read": "abstract"
+}

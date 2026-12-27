@@ -1,0 +1,10 @@
+{
+  "id": "how-long-does-it-last",
+  "q": "how long does altitude sickness last",
+  "a": "Usually [[p:cdc-yellow-book-altitude|12 to 48 hours]], if you do not sleep higher. It should be easing by the second day. If it is getting worse instead, that is the signal to go down: 300 to 1,000 m lower is often enough.",
+  "sources": [
+    "cdc-yellow-book-altitude",
+    "luks-2024"
+  ],
+  "place": "#sick"
+}

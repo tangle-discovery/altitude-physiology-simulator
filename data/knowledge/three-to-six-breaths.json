@@ -1,0 +1,15 @@
+{
+  "id": "three-to-six-breaths",
+  "say": "Listen to a tent at night: [[p:haldane-1922|three to six breaths]], then nothing for some seconds, then again. That rhythm belongs to thin air. It does not tell you who is ill.",
+  "why": "Haldane, pages 117 and 118: it \"has no pathological significance, and occurs during perfect health.\" He watched four men on Pikes Peak. A century later, recordings of 34 climbers agreed: the pauses [[p:bloch-2010|did not go with feeling ill]].",
+  "when": {
+    "place": "night",
+    "min_alt": 2500,
+    "night": 1
+  },
+  "kind": "cue",
+  "sources": [
+    "haldane-1922",
+    "bloch-2010"
+  ]
+}

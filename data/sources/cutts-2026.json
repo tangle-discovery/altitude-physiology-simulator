@@ -1,0 +1,12 @@
+{
+ "id": "cutts-2026",
+ "cite": "Cutts 2026, Exp Physiol",
+ "title": "Prediction of acute mountain sickness occurring at 4554 m using overnight pulse oximetry from lower altitude: A pilot study",
+ "year": 2026,
+ "link": "https://doi.org/10.1113/ep093777",
+ "design": "pilot study with machine learning",
+ "n": 20,
+ "who": "lowlanders on a four day climb to 4,554 m",
+ "found": "a computer sorted all 20 rightly from the night at 2,600 m, though no single reading differed between ill and well; the authors ask for a larger group",
+ "read": "abstract"
+}

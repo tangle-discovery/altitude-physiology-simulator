@@ -1,0 +1,17 @@
+{
+ "id": "hape-slow-uphill",
+ "name": "Suddenly the slowest in the group",
+ "of": "hape",
+ "plain": "Someone who kept up yesterday now stops every few steps and takes long to get their breath back. This is how fluid in the lungs begins, often on the second or third day, sometimes with no headache at all.",
+ "test": "Walk slowly side by side on the flat. Can they talk in whole sentences?",
+ "first_hours": [
+  24,
+  96
+ ],
+ "do_now": "Go down now and keep effort and cold to a minimum: be carried if you can. Oxygen if there is any. Call for help.",
+ "sources": [
+  "cdc-yellow-book-altitude",
+  "hultgren-1996",
+  "luks-2024"
+ ]
+}

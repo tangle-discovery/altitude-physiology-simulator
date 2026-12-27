@@ -1,0 +1,10 @@
+{
+  "id": "kids-at-3000",
+  "q": "can kids go to 3000m",
+  "a": "Many do. Children fall ill [[p:cdc-yellow-book-altitude|about as often as adults]], but small ones cannot tell you. Go up slowly, sleep low the first nights, and be ready to turn round. Think twice with a chesty cold: among children with lung trouble at height, [[p:durmowicz-1997|most visitors had been ill just before]].",
+  "sources": [
+    "cdc-yellow-book-altitude",
+    "durmowicz-1997"
+  ],
+  "place": "#plan"
+}

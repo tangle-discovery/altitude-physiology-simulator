@@ -1,0 +1,16 @@
+{
+  "id": "guides-get-it-too",
+  "say": "Your guide can have the headache too. One who had climbed Mont Blanc more than 150 times [[p:regnier-1911|admitted to it]]. Ask how they slept. It makes it easier for everybody else to say so.",
+  "why": "Regnier, page 82. On Mount Kenya instructors and guides said [[p:muthomi-2023|even they feel it]]. On Kilimanjaro [[p:croughs-2022|1.5% of staff]] had severe symptoms against 8.6% of hikers: fewer, not none.",
+  "when": {
+    "place": "people",
+    "min_alt": 3000,
+    "night": null
+  },
+  "kind": "feel",
+  "sources": [
+    "regnier-1911",
+    "muthomi-2023",
+    "croughs-2022"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "tadalafil-lungs",
+ "name": "Tadalafil, to keep the lungs dry",
+ "kind": "medicine",
+ "short": "One small trial in people who had lung swelling before. Fewer got it again, but two on the medicine had to leave with bad mountain sickness.",
+ "compared_with": "a dummy pill",
+ "effect": {
+  "per100_without": 78,
+  "per100_with": 13,
+  "lo": 3,
+  "hi": 41,
+  "n": 17,
+  "trials": 1,
+  "lasted": "two nights at 4,559 m",
+  "interval": "90% interval worked out by us from the counts",
+  "of": "hape",
+  "who": "only climbers who had lung swelling before",
+  "note": "7 of 9 against 1 of 8 who stayed"
+ },
+ "harms": "Headache, which is also the main sign of mountain sickness. Dangerous with nitrate heart medicines.",
+ "who_left_out": "Two people who left early are not in the count.",
+ "belief": "That a sex pill is a climbing aid. One trial of 29 people is all there is for preventing this illness.",
+ "sources": [
+  "maggiorini-2006",
+  "luks-2024"
+ ]
+}

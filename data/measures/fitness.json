@@ -1,0 +1,17 @@
+{
+ "id": "fitness",
+ "name": "Being fit",
+ "kind": "habit",
+ "short": "Fitness makes the walk easier. It does not keep you well. Fit people may even go up faster than their body can follow.",
+ "compared_with": "being less fit",
+ "effect": null,
+ "harms": "None.",
+ "who_left_out": "Very unfit people rarely join these studies. At Colorado resorts, those who called themselves in poor shape were ill more often.",
+ "belief": "I run marathons, so I will be fine. In 17 and 44 people measured before a trek, fitness and illness had no link.",
+ "sources": [
+  "milledge-1991",
+  "rossetti-2017",
+  "schneider-2002",
+  "honigman-1993"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "nobody-tested-butter-tea",
+  "say": "Onions, ginger, butter tea: we looked for one fair test of any of them against mountain sickness and found none. [[p:whymper-1892|Hot spiced wine]] had its day too. Drink what warms you, and keep to the slow climb.",
+  "why": "We searched Europe PMC for each of them together with mountain sickness. Bert, pages 34 and 35, has travellers of 1819 trusting [[p:bert-1878|a great many onions]]. Whymper's guide swore by the wine (page 50). An untested thing is not a useless thing. It is an open question that a lodge and a coin could settle.",
+  "when": {
+    "place": "people",
+    "min_alt": 2500,
+    "night": null
+  },
+  "kind": "wish",
+  "sources": [
+    "whymper-1892",
+    "bert-1878"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+ "id": "other-cold",
+ "name": "Dangerous cold",
+ "of": "other",
+ "plain": "Shivering, then mumbling, stumbling and fumbling. When the shivering stops and they are still cold, it is serious. Stumbling looks like brain swelling.",
+ "test": "Feel the skin of the belly. If it is cold, think of this, and warm them while you also think of the brain.",
+ "first_hours": null,
+ "do_now": "Shelter, dry clothes, a sleeping bag, warm sweet drinks if fully awake. No alcohol, no rubbing. If they stay unsteady once warm, treat it as brain swelling.",
+ "sources": [
+  "nhs-hypothermia",
+  "cdc-yellow-book-altitude"
+ ]
+}

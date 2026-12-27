@@ -1,0 +1,9 @@
+{
+  "id": "oxygen-cans",
+  "q": "do those little cans of oxygen work",
+  "a": "Nobody has tested them. A can holds [[p:luks-2024|2 to 10 litres]], which is gone in minutes, and the effect leaves with it. The guideline gives them no role. Never use one as a reason to stay high with someone who is getting worse.",
+  "sources": [
+    "luks-2024"
+  ],
+  "place": "#blood"
+}

@@ -1,0 +1,12 @@
+{
+ "id": "beidleman-2013",
+ "cite": "Beidleman 2013, Med Sci Sports Exerc",
+ "title": "Predictive models of acute mountain sickness after rapid ascent to various altitudes",
+ "year": 2013,
+ "link": "https://doi.org/10.1249/mss.0b013e31827989ec",
+ "design": "statistical model of chamber and field studies",
+ "n": 308,
+ "who": "unacclimatised adults 4 to 48 hours at 1,659 to 4,501 m",
+ "found": "severity rose about twofold for each 1,000 m (179%), peaked at 18 to 22 hours and was back at the start by 48 hours; hard exercise raised the odds 1.7 times",
+ "read": "abstract"
+}

@@ -1,0 +1,64 @@
+{
+ "id": "everest-base-camp",
+ "name": "Everest base camp, 12 days",
+ "home": 50,
+ "nights": [
+  {
+   "name": "Kathmandu",
+   "alt": 1324
+  },
+  {
+   "name": "Phakding",
+   "alt": 2610
+  },
+  {
+   "name": "Namche Bazaar",
+   "alt": 3440
+  },
+  {
+   "name": "Namche Bazaar",
+   "alt": 3440,
+   "day": 3880
+  },
+  {
+   "name": "Tengboche",
+   "alt": 3860
+  },
+  {
+   "name": "Dingboche",
+   "alt": 4410
+  },
+  {
+   "name": "Dingboche",
+   "alt": 4410,
+   "day": 5000
+  },
+  {
+   "name": "Lobuche",
+   "alt": 4940
+  },
+  {
+   "name": "Gorak Shep",
+   "alt": 5164,
+   "day": 5545
+  },
+  {
+   "name": "Pheriche",
+   "alt": 4250,
+   "day": 5364
+  },
+  {
+   "name": "Namche Bazaar",
+   "alt": 3440
+  },
+  {
+   "name": "Lukla",
+   "alt": 2845
+  }
+ ],
+ "hoursUp": 4,
+ "note": "Home height is our assumption: a lowland city. The classic plan with two rest days. The walks up on rest days are typical, not taken from the page.",
+ "sources": [
+  "itinerary-ebc-12-days"
+ ]
+}

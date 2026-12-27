@@ -1,0 +1,15 @@
+{
+  "id": "peeing-more-is-good-news",
+  "say": "Getting up to pee on the first night is a nuisance and a good sign. People who stay well tend to shed water early. People who fall ill tend to [[p:loeppky-2005|hold on to it within the first three hours]].",
+  "why": "Shown in 99 chamber sessions at a pressure like 4,880 m, and again in [[p:gatterer-2013|43 people at 4,500 m]]. These are averages in groups. Passing little water does not mean you will be ill, and drinking more to force it does not copy the effect.",
+  "when": {
+    "place": "kidney",
+    "min_alt": 2500,
+    "night": 1
+  },
+  "kind": "cue",
+  "sources": [
+    "loeppky-2005",
+    "gatterer-2013"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "hape-pink-spit",
+ "name": "Pink, frothy spit",
+ "of": "hape",
+ "plain": "Blood and fluid from the lungs. A late sign. Most people with fluid in the lungs never have it, so do not wait for it.",
+ "test": null,
+ "first_hours": [
+  36,
+  120
+ ],
+ "do_now": "Go down now and keep effort and cold to a minimum: be carried if you can. Oxygen if there is any. Call for help.",
+ "sources": [
+  "cdc-yellow-book-altitude",
+  "hultgren-1996"
+ ]
+}

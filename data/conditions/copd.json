@@ -1,0 +1,43 @@
+{
+ "id": "copd",
+ "name": "COPD and other long-term lung disease",
+ "asked": "I have COPD. Can I still go to the mountains?",
+ "short": "Take it seriously even if you feel well. Three in four people with moderate to severe COPD ran into trouble within two days at 3,100 m, and very low oxygen may not feel like anything. Plan lower, and sort out oxygen first.",
+ "known": [
+  "In a trial of 176 people with COPD taken to 3,100 m, [[p:furian-2022|76 in 100]] on a dummy pill had a bad effect of the height within two days: mountain sickness, very low oxygen or another illness. With acetazolamide it was [[p:furian-2022|49 in 100]].",
+  "Lower down it is milder, but real. At 1,650 m people walked [[p:furian-2018|22 m]] less in six minutes than at home, and at 2,590 m [[p:furian-2018|41 m]] less. During those stays about [[p:furian-2018|one in four]] needed oxygen or had to go down.",
+  "Feeling fine proves little. Very low oxygen in COPD [[p:bloch-2023|may cause no symptoms]]. When people checked themselves for symptoms and low readings, a worrying check was right [[p:furian-2026|91%]] of the time. An all-clear was right only [[p:furian-2026|33%]] of the time.",
+  "The thin-air test some clinics offer misses many people. It caught [[p:bauer-2023|46%]] of those who later had trouble.",
+  "Nights are the low point. At 2,048 m oxygen saturation in sleep fell from [[p:tan-2020|92% to 86%]], and extra oxygen at night brought it back.",
+  "Dexamethasone, used by some climbers, [[p:furian-2018b|did not help]] people with COPD.",
+  "Doctors advise people with [[p:luks-2022|very severe COPD]], or who use oxygen all day, not to go above 2,500 m."
+ ],
+ "unknown": [
+  "What happens after the third day. The trials stopped there.",
+  "How people with the worst lungs do. The trials turned them away, for safety.",
+  "Scarred lungs and other lung diseases have been studied far less than COPD."
+ ],
+ "ask": [
+  "What is my oxygen at rest, on a walk and asleep, here at home?",
+  "Would oxygen at night be sensible where I am going, and who rents it out there?",
+  "Is acetazolamide right for my lungs, or is it risky for me?",
+  "Am I well past my last flare-up?"
+ ],
+ "go_down": [
+  "A reading clearly lower than yesterday's at the same place and hour, even if you feel well. Rest, use oxygen if you have it, and go lower.",
+  "Breathless at rest, blue lips, or unable to finish a sentence. On brown or black skin, look for the change of colour on the [[p:nhs-seizure|gums and inside the eyelids]].",
+  "Sleepy in the day, muddled, or a headache each morning. You may be keeping in carbon dioxide."
+ ],
+ "left_out": "Everyone with low oxygen at home already, and people with a recent flare-up. Nearly all of these trials come from one research team.",
+ "sources": [
+  "furian-2022",
+  "furian-2018",
+  "bloch-2023",
+  "furian-2026",
+  "bauer-2023",
+  "tan-2020",
+  "furian-2018b",
+  "luks-2022",
+  "nhs-seizure"
+ ]
+}

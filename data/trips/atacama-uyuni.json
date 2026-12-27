@@ -1,0 +1,30 @@
+{
+ "id": "atacama-uyuni",
+ "name": "San Pedro de Atacama to the Uyuni salt flat",
+ "home": 50,
+ "nights": [
+  {
+   "name": "San Pedro de Atacama",
+   "alt": 2407
+  },
+  {
+   "name": "San Pedro de Atacama",
+   "alt": 2407
+  },
+  {
+   "name": "Huayllajara",
+   "alt": 4300,
+   "day": 4900
+  },
+  {
+   "name": "Atullcha",
+   "alt": 3700
+  }
+ ],
+ "hoursUp": 3,
+ "note": "Home height is our assumption: a lowland city. The published tour runs from Uyuni; this is the same road driven the other way.",
+ "sources": [
+  "itinerary-uyuni-3-days",
+  "wikipedia-san-pedro-de-atacama"
+ ]
+}

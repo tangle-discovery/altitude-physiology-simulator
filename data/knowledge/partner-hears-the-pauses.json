@@ -1,0 +1,15 @@
+{
+  "id": "partner-hears-the-pauses",
+  "say": "The one who suffers from the pauses is often the one lying awake beside them. In 1857 a companion shook a dozing climber: [[p:tyndall-1860|\"I have listened for some minutes, and have not heard you breathe once.\"]]",
+  "why": "Tyndall, page 80, written near the top of Mont Blanc. The sleeper himself thought he had been breathing deeply. Above about 2,700 m uneven breathing in sleep is [[p:cdc-yellow-book-altitude|nearly universal]], and it is not a sign of illness on its own.",
+  "when": {
+    "place": "night",
+    "min_alt": 2700,
+    "night": 1
+  },
+  "kind": "feel",
+  "sources": [
+    "tyndall-1860",
+    "cdc-yellow-book-altitude"
+  ]
+}

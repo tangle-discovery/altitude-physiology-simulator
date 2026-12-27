@@ -1,0 +1,13 @@
+{
+ "id": "other-migraine",
+ "name": "A migraine",
+ "of": "other",
+ "plain": "A throbbing headache, often on one side, with a dislike of light and noise. If you get migraines at home, height can set one off.",
+ "test": "Is this exactly your usual one? If anything about it is new, treat it as the height.",
+ "first_hours": null,
+ "do_now": "Your own migraine treatment. Do not go higher until it is gone.",
+ "sources": [
+  "nhs-migraine",
+  "cdc-yellow-book-altitude"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "pheriche-1976",
+ "source": "hackett-1976",
+ "place": "Pheriche, Nepal, 4,243 m",
+ "arrive_from": 1300,
+ "nights_before": [
+  2800,
+  3440,
+  3440,
+  3860
+ ],
+ "plan": "typical",
+ "sleep_alt": 4243,
+ "day_alt": 4243,
+ "n": 278,
+ "ill": 147,
+ "rate": 52.9,
+ "score": "list of symptoms, before the Lake Louise score existed",
+ "cutoff": "three or more symptoms",
+ "scale": "symptoms",
+ "asked": "morning",
+ "night_number": 1,
+ "who": "adults",
+ "how_up": "plane or on foot, then on foot",
+ "metres_per_night": 383,
+ "medicine": "none",
+ "use": "held-out",
+ "notes": "A mix of people who flew to 2,800 m and people who walked from 1,300 m. 53% of 278 gives 147."
+}

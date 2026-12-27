@@ -1,0 +1,608 @@
+{
+ "written": "validation/leave-one-out.mjs",
+ "arms": 60,
+ "inside_90_interval": 52,
+ "mean_error_per_100": 11.6,
+ "rows": [
+  {
+   "arm": "aconcagua-base",
+   "source": "van-roo-2011",
+   "n": 66,
+   "seen": 77.3,
+   "predicted": 60.6,
+   "lo": 35.7,
+   "hi": 82.6,
+   "hit": true
+  },
+  {
+   "arm": "annapurna-1986",
+   "source": "gaillard-2004",
+   "n": 353,
+   "seen": 43.1,
+   "predicted": 51.4,
+   "lo": 28.4,
+   "hi": 74.3,
+   "hit": true
+  },
+  {
+   "arm": "annapurna-1998",
+   "source": "gaillard-2004",
+   "n": 266,
+   "seen": 28.9,
+   "predicted": 49.8,
+   "lo": 26.3,
+   "hi": 72.7,
+   "hit": true
+  },
+  {
+   "arm": "austria-2200-2800",
+   "source": "mairer-2009",
+   "n": 352,
+   "seen": 11.4,
+   "predicted": 5.6,
+   "lo": 1.5,
+   "hi": 15.7,
+   "hit": true
+  },
+  {
+   "arm": "austria-3500",
+   "source": "mairer-2009",
+   "n": 79,
+   "seen": 38,
+   "predicted": 20,
+   "lo": 6,
+   "hi": 43.3,
+   "hit": true
+  },
+  {
+   "arm": "barcroft-adults",
+   "source": "rieger-2022",
+   "n": 10,
+   "seen": 40,
+   "predicted": 60.3,
+   "lo": 25.5,
+   "hi": 90.2,
+   "hit": true
+  },
+  {
+   "arm": "barcroft-children",
+   "source": "rieger-2022",
+   "n": 10,
+   "seen": 70,
+   "predicted": 65.5,
+   "lo": 30.7,
+   "hi": 94.8,
+   "hit": true
+  },
+  {
+   "arm": "base-camp-xtreme",
+   "source": "cobb-2021",
+   "n": 319,
+   "seen": 32,
+   "predicted": 33,
+   "lo": 14.3,
+   "hi": 58.5,
+   "hit": true
+  },
+  {
+   "arm": "namche-xtreme",
+   "source": "cobb-2021",
+   "n": 329,
+   "seen": 26.7,
+   "predicted": 19.9,
+   "lo": 8,
+   "hi": 40.4,
+   "hit": true
+  },
+  {
+   "arm": "bolivia-5200-placebo",
+   "source": "baillie-2009",
+   "n": 35,
+   "seen": 65.7,
+   "predicted": 55.5,
+   "lo": 27.9,
+   "hi": 81,
+   "hit": true
+  },
+  {
+   "arm": "cabin-20-hours",
+   "source": "muhm-2007",
+   "n": 502,
+   "seen": 7.4,
+   "predicted": 4.1,
+   "lo": 1.1,
+   "hi": 11.8,
+   "hit": true
+  },
+  {
+   "arm": "children-2835",
+   "source": "theis-1993",
+   "n": 558,
+   "seen": 28,
+   "predicted": 15.4,
+   "lo": 4.6,
+   "hi": 37.6,
+   "hit": true
+  },
+  {
+   "arm": "children-sea-level",
+   "source": "theis-1993",
+   "n": 405,
+   "seen": 21.2,
+   "predicted": 3.6,
+   "lo": 0.8,
+   "hi": 13,
+   "hit": false
+  },
+  {
+   "arm": "china-3200-night-1-to-3",
+   "source": "chen-2013",
+   "n": 339,
+   "seen": 17.1,
+   "predicted": 18.7,
+   "lo": 7.6,
+   "hi": 39.1,
+   "hit": true
+  },
+  {
+   "arm": "colorado-resorts",
+   "source": "honigman-1993",
+   "n": 3158,
+   "seen": 25,
+   "predicted": 21.8,
+   "lo": 8.3,
+   "hi": 44.5,
+   "hit": true
+  },
+  {
+   "arm": "cusco-students",
+   "source": "caravedo-2022",
+   "n": 142,
+   "seen": 38.7,
+   "predicted": 36.5,
+   "lo": 13,
+   "hi": 65.2,
+   "hit": true
+  },
+  {
+   "arm": "fuji-2016",
+   "source": "horiuchi-2016",
+   "n": 345,
+   "seen": 29.6,
+   "predicted": 43.1,
+   "lo": 22.8,
+   "hi": 67.1,
+   "hit": true
+  },
+  {
+   "arm": "fuji-2024",
+   "source": "horiuchi-2024",
+   "n": 887,
+   "seen": 45,
+   "predicted": 41,
+   "lo": 21.1,
+   "hi": 64.8,
+   "hit": true
+  },
+  {
+   "arm": "gosainkund-1998",
+   "source": "basnyat-2000",
+   "n": 228,
+   "seen": 68,
+   "predicted": 57.6,
+   "lo": 33.2,
+   "hi": 78.1,
+   "hit": true
+  },
+  {
+   "arm": "gosainkund-2012",
+   "source": "macinnis-2013",
+   "n": 491,
+   "seen": 34,
+   "predicted": 38.5,
+   "lo": 18,
+   "hi": 62.8,
+   "hit": true
+  },
+  {
+   "arm": "hemkund-day",
+   "source": "sahota-2013",
+   "n": 25,
+   "seen": 28,
+   "predicted": 44.7,
+   "lo": 18.1,
+   "hi": 73.5,
+   "hit": true
+  },
+  {
+   "arm": "jungfraujoch-children-18h",
+   "source": "bloch-j-2009",
+   "n": 48,
+   "seen": 20.8,
+   "predicted": 47.1,
+   "lo": 21.2,
+   "hi": 73.3,
+   "hit": false
+  },
+  {
+   "arm": "jungfraujoch-children-42h",
+   "source": "bloch-j-2009",
+   "n": 48,
+   "seen": 8.3,
+   "predicted": 33.2,
+   "lo": 12.3,
+   "hi": 59.9,
+   "hit": false
+  },
+  {
+   "arm": "jungfraujoch-children-6h",
+   "source": "bloch-j-2009",
+   "n": 48,
+   "seen": 25,
+   "predicted": 39.2,
+   "lo": 16.8,
+   "hi": 67.1,
+   "hit": true
+  },
+  {
+   "arm": "kilimanjaro-2743",
+   "source": "jackson-2010",
+   "n": 177,
+   "seen": 2.8,
+   "predicted": 9.8,
+   "lo": 3,
+   "hi": 24,
+   "hit": false
+  },
+  {
+   "arm": "kilimanjaro-marangu-no-rest",
+   "source": "jackson-2010",
+   "n": 67,
+   "seen": 41.8,
+   "predicted": 44.2,
+   "lo": 20.1,
+   "hi": 70.6,
+   "hit": true
+  },
+  {
+   "arm": "kilimanjaro-marangu-rest",
+   "source": "jackson-2010",
+   "n": 82,
+   "seen": 46.3,
+   "predicted": 37.9,
+   "lo": 16.2,
+   "hi": 63.4,
+   "hit": true
+  },
+  {
+   "arm": "kilimanjaro-rongai",
+   "source": "jackson-2010",
+   "n": 40,
+   "seen": 47.5,
+   "predicted": 35.9,
+   "lo": 12.9,
+   "hi": 63.2,
+   "hit": true
+  },
+  {
+   "arm": "kinabalu-day-1",
+   "source": "yang-2020",
+   "n": 345,
+   "seen": 23.8,
+   "predicted": 16.5,
+   "lo": 4.8,
+   "hi": 42,
+   "hit": true
+  },
+  {
+   "arm": "kinabalu-day-2",
+   "source": "yang-2020",
+   "n": 345,
+   "seen": 21.7,
+   "predicted": 23.6,
+   "lo": 7.9,
+   "hi": 53.3,
+   "hit": true
+  },
+  {
+   "arm": "lhasa-air-soldiers-2010",
+   "source": "ren-2010",
+   "n": 3628,
+   "seen": 56.9,
+   "predicted": 52.5,
+   "lo": 29.5,
+   "hi": 73.6,
+   "hit": true
+  },
+  {
+   "arm": "lhasa-students-air",
+   "source": "gonggalanzi-2017",
+   "n": 406,
+   "seen": 42.9,
+   "predicted": 51.7,
+   "lo": 26.7,
+   "hi": 74.9,
+   "hit": true
+  },
+  {
+   "arm": "lhasa-students-train",
+   "source": "gonggalanzi-2017",
+   "n": 395,
+   "seen": 32.7,
+   "predicted": 41.7,
+   "lo": 19.7,
+   "hi": 66.6,
+   "hit": true
+  },
+  {
+   "arm": "lhasa-tourists-air",
+   "source": "gonggalanzi-2016",
+   "n": 1022,
+   "seen": 42.6,
+   "predicted": 49.1,
+   "lo": 24.6,
+   "hi": 74.9,
+   "hit": true
+  },
+  {
+   "arm": "lhasa-tourists-land",
+   "source": "gonggalanzi-2016",
+   "n": 1138,
+   "seen": 35.9,
+   "predicted": 40,
+   "lo": 18.8,
+   "hi": 66.2,
+   "hit": true
+  },
+  {
+   "arm": "lobuche-2003-placebo",
+   "source": "basnyat-2003",
+   "n": 81,
+   "seen": 24.7,
+   "predicted": 41.5,
+   "lo": 19.6,
+   "hi": 66,
+   "hit": true
+  },
+  {
+   "arm": "lobuche-2006-placebo",
+   "source": "basnyat-2006",
+   "n": 41,
+   "seen": 51.2,
+   "predicted": 39.7,
+   "lo": 17.2,
+   "hi": 67.8,
+   "hit": true
+  },
+  {
+   "arm": "lobuche-2010-placebo",
+   "source": "gertsch-2010",
+   "n": 65,
+   "seen": 29.2,
+   "predicted": 40.2,
+   "lo": 18,
+   "hi": 65.7,
+   "hit": true
+  },
+  {
+   "arm": "marangu-davies",
+   "source": "davies-2009",
+   "n": 181,
+   "seen": 76.8,
+   "predicted": 73.2,
+   "lo": 49.9,
+   "hi": 89.4,
+   "hit": true
+  },
+  {
+   "arm": "marangu-finns",
+   "source": "karinen-2008",
+   "n": 112,
+   "seen": 75,
+   "predicted": 74.3,
+   "lo": 49.6,
+   "hi": 89.9,
+   "hit": true
+  },
+  {
+   "arm": "namche-2015",
+   "source": "duke-2020",
+   "n": 529,
+   "seen": 11,
+   "predicted": 20.1,
+   "lo": 8.7,
+   "hi": 39,
+   "hit": true
+  },
+  {
+   "arm": "pheriche-2015",
+   "source": "duke-2020",
+   "n": 363,
+   "seen": 12.9,
+   "predicted": 34,
+   "lo": 16.8,
+   "hi": 55.7,
+   "hit": false
+  },
+  {
+   "arm": "pheriche-1996",
+   "source": "basnyat-1999",
+   "n": 534,
+   "seen": 29.8,
+   "predicted": 23.2,
+   "lo": 10,
+   "hi": 43.8,
+   "hit": true
+  },
+  {
+   "arm": "pikes-2000-residents-day-2",
+   "source": "staab-2013",
+   "n": 9,
+   "seen": 0,
+   "predicted": 34.4,
+   "lo": 4.7,
+   "hi": 72.8,
+   "hit": false
+  },
+  {
+   "arm": "pikes-2000-residents",
+   "source": "staab-2013",
+   "n": 9,
+   "seen": 22.2,
+   "predicted": 50.3,
+   "lo": 14.2,
+   "hi": 87,
+   "hit": true
+  },
+  {
+   "arm": "pikes-sea-level-men-day-2",
+   "source": "staab-2013",
+   "n": 18,
+   "seen": 55.6,
+   "predicted": 42.5,
+   "lo": 14.3,
+   "hi": 76.5,
+   "hit": true
+  },
+  {
+   "arm": "pikes-sea-level-men-day-3",
+   "source": "staab-2013",
+   "n": 18,
+   "seen": 44.4,
+   "predicted": 31,
+   "lo": 7,
+   "hi": 65.8,
+   "hit": true
+  },
+  {
+   "arm": "pikes-sea-level-men",
+   "source": "staab-2013",
+   "n": 18,
+   "seen": 72.2,
+   "predicted": 62.6,
+   "lo": 29.4,
+   "hi": 90.9,
+   "hit": true
+  },
+  {
+   "arm": "pikes-peak-placebo",
+   "source": "van-patot-2008",
+   "n": 22,
+   "seen": 45.5,
+   "predicted": 54.2,
+   "lo": 23.3,
+   "hi": 82.9,
+   "hit": true
+  },
+  {
+   "arm": "south-pole",
+   "source": "anderson-2011",
+   "n": 140,
+   "seen": 52.1,
+   "predicted": 44.6,
+   "lo": 22.7,
+   "hi": 68.5,
+   "hit": true
+  },
+  {
+   "arm": "swiss-hut-1990-2850",
+   "source": "maggiorini-1990",
+   "n": 47,
+   "seen": 8.5,
+   "predicted": 24.6,
+   "lo": 6.7,
+   "hi": 53.8,
+   "hit": true
+  },
+  {
+   "arm": "swiss-hut-1990-3050",
+   "source": "maggiorini-1990",
+   "n": 128,
+   "seen": 13.3,
+   "predicted": 29.9,
+   "lo": 11.2,
+   "hi": 58.9,
+   "hit": true
+  },
+  {
+   "arm": "swiss-hut-1990-3650",
+   "source": "maggiorini-1990",
+   "n": 82,
+   "seen": 34.1,
+   "predicted": 50,
+   "lo": 22.5,
+   "hi": 79.7,
+   "hit": true
+  },
+  {
+   "arm": "swiss-hut-1990-4559",
+   "source": "maggiorini-1990",
+   "n": 209,
+   "seen": 53.1,
+   "predicted": 67.9,
+   "lo": 37.5,
+   "hi": 89.4,
+   "hit": true
+  },
+  {
+   "arm": "white-mountain-2012-placebo",
+   "source": "lipman-2012",
+   "n": 42,
+   "seen": 69,
+   "predicted": 33.3,
+   "lo": 13.5,
+   "hi": 58.9,
+   "hit": false
+  },
+  {
+   "arm": "white-mountain-2018-placebo",
+   "source": "lipman-2018",
+   "n": 35,
+   "seen": 62.9,
+   "predicted": 33.3,
+   "lo": 11.9,
+   "hi": 60.9,
+   "hit": false
+  },
+  {
+   "arm": "whitney",
+   "source": "wagner-2008",
+   "n": 886,
+   "seen": 43,
+   "predicted": 53.2,
+   "lo": 30.9,
+   "hi": 74.7,
+   "hit": true
+  },
+  {
+   "arm": "xue-children-1",
+   "source": "cheng-2017",
+   "n": 197,
+   "seen": 5.6,
+   "predicted": 9.8,
+   "lo": 2.7,
+   "hi": 26.2,
+   "hit": true
+  },
+  {
+   "arm": "xue-children-2",
+   "source": "cheng-2017",
+   "n": 197,
+   "seen": 29.4,
+   "predicted": 16.8,
+   "lo": 5.6,
+   "hi": 38.3,
+   "hit": true
+  },
+  {
+   "arm": "xue-children-3",
+   "source": "cheng-2017",
+   "n": 197,
+   "seen": 23.4,
+   "predicted": 14.6,
+   "lo": 5.1,
+   "hi": 36.4,
+   "hit": true
+  }
+ ]
+}

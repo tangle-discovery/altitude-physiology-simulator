@@ -1,0 +1,24 @@
+{
+ "id": "been-high-lately",
+ "name": "Having slept high in the last two months",
+ "kind": "habit",
+ "short": "Climbers who had spent more than four days above 3,000 m in the two months before were ill about half as often.",
+ "compared_with": "climbers with no recent nights at height",
+ "effect": {
+  "per100_without": 31,
+  "per100_with": 16,
+  "lo": null,
+  "hi": null,
+  "n": 827,
+  "trials": 0,
+  "lasted": "one night at 4,559 m",
+  "who": "climbers who had never been ill before and climbed fast",
+  "note": "a survey; those who had been ill before went from 58 to 29 in 100"
+ },
+ "harms": "None from the nights themselves.",
+ "who_left_out": "How fast the gain fades has not been counted well.",
+ "belief": "That once you have been high you are safe for good. It fades, and nobody has timed the fading well.",
+ "sources": [
+  "schneider-2002"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "id": "lipman-2012",
+ "cite": "Lipman 2012, Ann Emerg Med",
+ "title": "Ibuprofen prevents altitude illness: a randomized controlled trial for prevention of altitude illness with nonsteroidal anti-inflammatories",
+ "year": 2012,
+ "link": "https://doi.org/10.1016/j.annemergmed.2012.01.019",
+ "design": "randomised, blinded trial",
+ "n": 86,
+ "who": "volunteers in the White Mountains, 1,240 to 3,810 m",
+ "found": "69% ill on placebo, 43% on ibuprofen",
+ "read": "abstract"
+}

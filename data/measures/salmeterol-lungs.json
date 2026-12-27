@@ -1,0 +1,27 @@
+{
+ "id": "salmeterol-lungs",
+ "name": "Salmeterol inhaler, to keep the lungs dry",
+ "kind": "medicine",
+ "short": "Helped in one trial of people who had lung swelling before, at a dose well above the usual one.",
+ "compared_with": "a dummy inhaler",
+ "effect": {
+  "per100_without": 74,
+  "per100_with": 33,
+  "lo": 18,
+  "hi": 53,
+  "n": 37,
+  "trials": 1,
+  "lasted": "two nights at 4,559 m, reached in under 22 hours",
+  "interval": "90% interval worked out by us from the counts",
+  "of": "hape",
+  "who": "only climbers who had lung swelling before",
+  "note": "14 of 19 against 6 of 18"
+ },
+ "harms": "Shaking, fast heartbeat.",
+ "who_left_out": "People who had never been ill.",
+ "belief": "None we know of.",
+ "sources": [
+  "sartori-2002",
+  "luks-2024"
+ ]
+}

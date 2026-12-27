@@ -1,0 +1,12 @@
+{
+  "id": "fischer-2026",
+  "cite": "Fischer 2026, Sci Rep",
+  "title": "Acclimatization effects on partial pressure of arterial oxygen at high altitude: a systematic review and meta-analysis",
+  "year": 2026,
+  "link": "https://doi.org/10.1038/s41598-026-71843-1",
+  "design": "systematic review and random-effects meta-analysis",
+  "n": 490,
+  "who": "490 initially unacclimatized healthy lowlanders pooled from 39 studies, 1,109 measurements, mean altitude 4,140 m (1,600-5,334 m)",
+  "found": "after the initial drop, PaO2 rose about 0.06-0.1 kPa per day of acclimatization (not statistically significant); SaO2 rose and PaCO2 fell, while pH showed no clear trend",
+  "read": "full text"
+}

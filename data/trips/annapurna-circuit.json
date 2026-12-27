@@ -1,0 +1,58 @@
+{
+ "id": "annapurna-circuit",
+ "name": "Annapurna circuit",
+ "home": 50,
+ "nights": [
+  {
+   "name": "Kathmandu",
+   "alt": 1324
+  },
+  {
+   "name": "Besisahar",
+   "alt": 820
+  },
+  {
+   "name": "Chamje",
+   "alt": 1385
+  },
+  {
+   "name": "Bagarchhap",
+   "alt": 2160
+  },
+  {
+   "name": "Chame",
+   "alt": 2710
+  },
+  {
+   "name": "Pisang",
+   "alt": 3250
+  },
+  {
+   "name": "Manang",
+   "alt": 3540
+  },
+  {
+   "name": "Manang",
+   "alt": 3540
+  },
+  {
+   "name": "Yak Kharka",
+   "alt": 4050
+  },
+  {
+   "name": "Thorong Phedi",
+   "alt": 4450
+  },
+  {
+   "name": "Muktinath",
+   "alt": 3800,
+   "day": 5416
+  }
+ ],
+ "hoursUp": 8,
+ "note": "Home height is our assumption: a lowland city. The slow start through the valley is part of why this route is kinder than its pass.",
+ "sources": [
+  "itinerary-annapurna-circuit",
+  "itinerary-ebc-12-days"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "id": "frank-2020",
+ "cite": "Frank 2020, Cephalalgia",
+ "title": "Migraine and aura triggered by normobaric hypoxia",
+ "year": 2020,
+ "link": "https://doi.org/10.1177/0333102420949202",
+ "design": "chamber experiment without a comparison session",
+ "n": 30,
+ "who": "30 people with migraine breathing thin air (12.6% oxygen) for 6 hours",
+ "found": "24 had a headache, 19 a migraine and 5 an aura, 2 of them for the first time in their lives",
+ "read": "abstract"
+}

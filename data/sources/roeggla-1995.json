@@ -1,0 +1,12 @@
+{
+  "id": "roeggla-1995",
+  "cite": "Roeggla 1995, Ann Intern Med",
+  "title": "Effect of alcohol on acute ventilatory adaptation to mild hypoxia at moderate altitude",
+  "year": 1995,
+  "link": "https://doi.org/10.7326/0003-4819-122-12-199506150-00006",
+  "design": "randomised crossover trial with a dummy drink",
+  "n": 10,
+  "who": "healthy male climbers aged 22 to 24, at 171 m and 3,000 m",
+  "found": "50 g of alcohol, a little over a litre of beer, did nothing clear at 171 m, but at 3,000 m lowered blood oxygen from 69 to 64 mmHg",
+  "read": "abstract"
+}

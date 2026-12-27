@@ -1,0 +1,36 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "answers",
+ "type": "object",
+ "required": [
+  "id",
+  "q",
+  "a",
+  "sources",
+  "place"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+  },
+  "q": {
+   "type": "string"
+  },
+  "a": {
+   "type": "string",
+   "maxWords": 60
+  },
+  "sources": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "uses": "sources"
+  },
+  "place": {
+   "type": "string",
+   "pattern": "^#[a-z-]+$"
+  }
+ }
+}

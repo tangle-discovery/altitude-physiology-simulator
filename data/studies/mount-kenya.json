@@ -1,0 +1,26 @@
+{
+ "id": "mount-kenya",
+ "source": "hazlerigg-2016",
+ "place": "Mount Kenya, whole climb to 4,985 m",
+ "arrive_from": 1900,
+ "nights_before": [
+  3300
+ ],
+ "plan": "typical",
+ "sleep_alt": 4200,
+ "day_alt": 4985,
+ "n": 47,
+ "ill": 29,
+ "rate": 61.7,
+ "score": "Lake Louise score with the sleep question",
+ "cutoff": "3 or more, with a headache",
+ "scale": "lls3",
+ "asked": "stay",
+ "night_number": 1,
+ "who": "British soldiers, some long in the country",
+ "how_up": "on foot",
+ "metres_per_night": 900,
+ "medicine": "none",
+ "use": "held-out",
+ "notes": ""
+}

@@ -1,0 +1,14 @@
+{
+  "id": "thick-blood-is-missing-water",
+  "say": "Your blood gets thicker in the first week by losing water, not by making red cells. New cells came [[p:siebenmann-2015|up to 12 days late]] at 3,454 metres, added 5% in a month, and went within two weeks of home.",
+  "why": "Nine people measured every fourth day for four weeks. So on a normal trek you live off breathing more and off blood with less water in it, not off extra cells. The losing of water is part of adapting. It is one reason why drinking litres to undo it makes little sense.",
+  "when": {
+    "place": "blood",
+    "min_alt": 2500,
+    "night": 7
+  },
+  "kind": "mistake",
+  "sources": [
+    "siebenmann-2015"
+  ]
+}

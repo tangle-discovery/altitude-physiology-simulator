@@ -1,0 +1,30 @@
+{
+ "id": "plateau-flown-4400",
+ "source": "zhang-2021",
+ "place": "Tibetan plateau, 4,400 m, by bus after 3,700 m",
+ "arrive_from": 500,
+ "nights_before": [
+  3700,
+  3700,
+  3700,
+  3700
+ ],
+ "plan": "not on file",
+ "sleep_alt": 4400,
+ "day_alt": 4400,
+ "n": 1283,
+ "ill": 275,
+ "rate": 21.4,
+ "score": "Lake Louise score with the sleep question",
+ "cutoff": "3 or more, with a headache",
+ "scale": "lls3",
+ "asked": "morning",
+ "night_number": 1,
+ "who": "men aged 16 to 45",
+ "how_up": "bus",
+ "metres_per_night": 700,
+ "medicine": "none",
+ "use": "not-used",
+ "notes": "",
+ "why_not": "how many days they spent at 3,700 m is not on file"
+}

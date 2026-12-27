@@ -1,0 +1,16 @@
+{
+  "id": "everyones-brain-swells-a-little",
+  "say": "After 16 hours in thin air the brain has grown by [[p:kallenberg-2007|about 7 ml]], a teaspoon and a half. It does so in people who feel fine too. So a little swelling cannot be the whole story of the headache.",
+  "why": "Twenty-two people scanned at a pressure like 4,500 m; [[p:mairer-2012|twenty more]] showed the same. What may matter is room: people with [[p:wilson-2013|narrower veins out of the skull]] or less spare space had more headache. That was 24 people and fewer, so it is a good idea waiting for a big study.",
+  "when": {
+    "place": "brain",
+    "min_alt": 4000,
+    "night": 1
+  },
+  "kind": "dispute",
+  "sources": [
+    "kallenberg-2007",
+    "mairer-2012",
+    "wilson-2013"
+  ]
+}

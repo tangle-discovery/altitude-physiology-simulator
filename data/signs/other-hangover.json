@@ -1,0 +1,15 @@
+{
+ "id": "other-hangover",
+ "name": "A hangover",
+ "of": "other",
+ "plain": "The same headache, sickness and tiredness. That is the trouble: after drinking you cannot tell the two apart.",
+ "test": "Did you drink last night? A hangover is better by the afternoon. Mountain sickness often is not.",
+ "first_hours": [
+  6,
+  24
+ ],
+ "do_now": "Treat it as the height until it is gone: do not go higher today.",
+ "sources": [
+  "cdc-yellow-book-altitude"
+ ]
+}

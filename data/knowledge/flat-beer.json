@@ -1,0 +1,15 @@
+{
+  "id": "flat-beer",
+  "say": "Fizzy drinks taste flat and odd on the altitude tablet, and fingers and face [[p:medex-2008|may tingle]]. The tablet [[p:cdc-yellow-book-altitude|blocks the bit of your tongue]] that tastes the bubbles. Nothing is wrong with the beer.",
+  "why": "The same enzyme that acetazolamide blocks in the kidney also turns the gas in a drink into the prickle you taste. Harmless, and it stops when the tablets stop. Worth knowing before you send back the third bottle.",
+  "when": {
+    "place": "check",
+    "min_alt": 2500,
+    "night": null
+  },
+  "kind": "feel",
+  "sources": [
+    "medex-2008",
+    "cdc-yellow-book-altitude"
+  ]
+}

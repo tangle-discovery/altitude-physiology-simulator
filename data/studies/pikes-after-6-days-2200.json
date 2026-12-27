@@ -1,0 +1,31 @@
+{
+ "id": "pikes-after-6-days-2200",
+ "source": "beidleman-2009",
+ "place": "Pikes Peak, 4,300 m, after six days at 2,200 m",
+ "arrive_from": 50,
+ "nights_before": [
+  2200,
+  2200,
+  2200,
+  2200,
+  2200,
+  2200
+ ],
+ "plan": "reported",
+ "sleep_alt": 4300,
+ "day_alt": 4300,
+ "n": 11,
+ "ill": 5,
+ "rate": 45.5,
+ "score": "Environmental Symptoms Questionnaire, brain part (AMS-C)",
+ "cutoff": "0.7 or more",
+ "scale": "esqc",
+ "asked": "arrival",
+ "night_number": 1,
+ "who": "the same 11 men",
+ "how_up": "car, with hard exercise",
+ "metres_per_night": 2100,
+ "medicine": "none",
+ "use": "held-out",
+ "notes": ""
+}

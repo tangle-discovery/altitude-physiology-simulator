@@ -1,0 +1,24 @@
+{
+ "id": "iron",
+ "name": "Iron by drip",
+ "kind": "medicine",
+ "short": "Two small trials. Scores rose less with iron, but the number who fell ill could be chance.",
+ "compared_with": "salt water by drip",
+ "effect": {
+  "per100_without": 56,
+  "per100_with": 37,
+  "lo": 21,
+  "hi": 62,
+  "n": 65,
+  "trials": 2,
+  "lasted": "the first day at height",
+  "interval": "95% interval"
+ },
+ "harms": "Allergic reactions; needs a clinic.",
+ "who_left_out": "People with too much iron.",
+ "belief": "Few people have heard of it.",
+ "sources": [
+  "talbot-2011",
+  "molano-franco-2019"
+ ]
+}

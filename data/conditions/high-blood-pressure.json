@@ -1,0 +1,35 @@
+{
+ "id": "high-blood-pressure",
+ "name": "High blood pressure",
+ "asked": "I have high blood pressure. What will height do to it?",
+ "short": "Expect it to run a bit higher at first, by about 11 points on average in one trial. In some people it falls. High readings alone are not mountain sickness. Keep taking your tablets, and agree beforehand which reading should worry you.",
+ "known": [
+  "In a trial at 3,260 m, the top number over 24 hours rose by about [[p:bilo-2015|11 points]] in people on a dummy pill and [[p:bilo-2015|8]] in people on treatment. The treated group stayed lower throughout, so that pair of medicines still worked up high.",
+  "It varies a great deal. Among trekkers in Nepal the average did not change between 2,860 and 3,400 m, and it fell in [[p:keyes-2017|36%]] of those with high blood pressure.",
+  "Very high readings did turn up in that group, and [[p:keyes-2017|caused no symptoms]].",
+  "In one group of trekkers, people with a history of high blood pressure had [[p:duke-2020|less mountain sickness]], not more. That rests on a handful of people. Do not build a plan on it.",
+  "If your pressure is well controlled, the main US review [[p:luks-2022|sees no need]] to measure it every day up there. European heart societies say people whose pressure is badly controlled [[p:parati-2018|should not go high]] until that is sorted out."
+ ],
+ "unknown": [
+  "Which reading is dangerous up high. Nobody has tested a cut-off. Doctors borrow the one from home.",
+  "How people with badly controlled pressure do. They were kept out of the trial.",
+  "Which tablets work best up there. One pair has been tested against a dummy pill, not against others."
+ ],
+ "ask": [
+  "What reading should make me act, and what do I do then?",
+  "Does one of my tablets slow my heart so much that climbing gets harder, or dry me out?",
+  "Can I measure at home for a week first, so that I know what is normal for me?"
+ ],
+ "go_down": [
+  "Chest pain, breathlessness at rest, weakness on one side, trouble speaking or losing sight. Get help, whatever the cuff says.",
+  "Faintness on standing. Your tablets, a bad stomach and thirst may be adding up."
+ ],
+ "left_out": "People with severe or untreated high blood pressure. The trial took mild cases only, for days, not weeks.",
+ "sources": [
+  "bilo-2015",
+  "keyes-2017",
+  "duke-2020",
+  "luks-2022",
+  "parati-2018"
+ ]
+}

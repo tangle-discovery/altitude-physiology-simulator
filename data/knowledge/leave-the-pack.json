@@ -1,0 +1,14 @@
+{
+  "id": "leave-the-pack",
+  "say": "If the lungs are filling, the way down is slow and [[p:luks-2024|without a pack]]. Effort itself makes it worse. Somebody else carries the bag, even if it means leaving things behind.",
+  "why": "From the 2024 guideline: go down at least 1,000 m or until better, with as little effort as possible. Being carried, driven or flown is better than walking. No trial has weighed walking against being carried; it follows from how effort raises the pressure in the lungs' vessels.",
+  "when": {
+    "place": "lung",
+    "min_alt": 2500,
+    "night": null
+  },
+  "kind": "craft",
+  "sources": [
+    "luks-2024"
+  ]
+}

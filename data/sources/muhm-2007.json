@@ -1,0 +1,12 @@
+{
+ "id": "muhm-2007",
+ "cite": "Muhm 2007, N Engl J Med",
+ "title": "Effect of aircraft-cabin altitude on passenger discomfort",
+ "year": 2007,
+ "link": "https://doi.org/10.1056/nejmoa062770",
+ "design": "single-blind chamber experiment",
+ "n": 502,
+ "who": "adults spending 20 hours in a chamber at 198 to 2,438 m, a simulated flight",
+ "found": "7.4% met the definition of acute mountain sickness, with no clear difference between heights; discomfort rose above 2,100 m",
+ "read": "abstract"
+}

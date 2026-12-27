@@ -1,0 +1,25 @@
+{
+ "id": "inhaled-budesonide",
+ "name": "Budesonide inhaler",
+ "kind": "medicine",
+ "short": "Two early trials looked excellent. Later ones found nothing. Put together, it could be chance.",
+ "compared_with": "a dummy inhaler",
+ "effect": {
+  "per100_without": 63,
+  "per100_with": 73,
+  "lo": null,
+  "hi": null,
+  "n": 68,
+  "trials": 1,
+  "lasted": "one night at 3,810 m",
+  "note": "22 of 35 ill on the dummy, 24 of 33 on budesonide in the 2018 trial; pooled over 304 people the risk was 0.68 times (0.41 to 1.13)"
+ },
+ "harms": "Few reported.",
+ "who_left_out": "Mostly fit young adults.",
+ "belief": "A story worth knowing: a cheap inhaler that worked, until others tried it again.",
+ "sources": [
+  "lipman-2018",
+  "zhu-2020",
+  "nieto-estrada-2017"
+ ]
+}

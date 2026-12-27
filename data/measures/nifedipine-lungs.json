@@ -1,0 +1,27 @@
+{
+ "id": "nifedipine-lungs",
+ "name": "Nifedipine, to keep the lungs dry",
+ "kind": "medicine",
+ "short": "For people who have had fluid in the lungs at height before. It relaxes the blood vessels of the lungs.",
+ "compared_with": "a dummy pill",
+ "effect": {
+  "per100_without": 64,
+  "per100_with": 10,
+  "lo": 2,
+  "hi": 35,
+  "n": 21,
+  "trials": 1,
+  "lasted": "three days at 4,559 m",
+  "interval": "90% interval worked out by us from the counts",
+  "of": "hape",
+  "who": "only climbers who had lung swelling before",
+  "note": "7 of 11 against 1 of 10"
+ },
+ "harms": "Low blood pressure, ankle swelling, headache.",
+ "who_left_out": "Everyone who has never had it: for them nobody has shown a gain.",
+ "belief": "That it helps against ordinary mountain sickness. It was not shown to.",
+ "sources": [
+  "bartsch-1991",
+  "luks-2024"
+ ]
+}

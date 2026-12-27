@@ -1,0 +1,14 @@
+{
+  "id": "voices-near-the-top",
+  "say": "Very high up some people hear voices or feel a companion who is not there. In old and new climbing books [[p:hufner-2018|23 of 83 strange episodes]] came with no other sign of brain swelling. All passed.",
+  "why": "Hüfner sorted accounts from above 3,500 m. Books are not a count: nobody writes about the climb where nothing odd happened. Such episodes went with more accidents, so whoever has the visitor should not be the one tying the knots.",
+  "when": {
+    "place": "brain",
+    "min_alt": 6000,
+    "night": null
+  },
+  "kind": "feel",
+  "sources": [
+    "hufner-2018"
+  ]
+}

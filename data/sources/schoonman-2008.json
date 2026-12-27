@@ -1,0 +1,12 @@
+{
+  "id": "schoonman-2008",
+  "cite": "Schoonman 2008, J Cereb Blood Flow Metab",
+  "title": "Hypoxia-induced acute mountain sickness is associated with intracellular cerebral edema: a 3 T magnetic resonance imaging study",
+  "year": 2008,
+  "link": "https://doi.org/10.1038/sj.jcbfm.9600513",
+  "design": "brain scans before and after thin air",
+  "n": 9,
+  "who": "nine healthy male students, 6 hours in thin air",
+  "found": "no swelling visible to the eye; one finer scan measure tracked how ill people felt",
+  "read": "abstract"
+}

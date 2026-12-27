@@ -1,0 +1,28 @@
+{
+ "id": "kilimanjaro-rongai",
+ "source": "jackson-2010",
+ "place": "Kibo hut, Kilimanjaro, 4,730 m, Rongai route",
+ "arrive_from": 1400,
+ "nights_before": [
+  2650,
+  3600,
+  4330
+ ],
+ "plan": "typical",
+ "sleep_alt": 4730,
+ "day_alt": 4730,
+ "n": 40,
+ "ill": 19,
+ "rate": 47.5,
+ "score": "Lake Louise score with the sleep question",
+ "cutoff": "3 or more, with a headache",
+ "scale": "lls3",
+ "asked": "arrival",
+ "night_number": 1,
+ "who": "adults",
+ "how_up": "on foot",
+ "metres_per_night": 400,
+ "medicine": "not on file",
+ "use": "fit",
+ "notes": "Asked in the late afternoon and evening. Camp heights are from a published itinerary, not from the paper. The table of the paper adds up to 85 ill of 189, its text says 89."
+}

@@ -1,0 +1,14 @@
+{
+ "id": "other-infection",
+ "name": "An infection",
+ "of": "other",
+ "plain": "Fever, chills, aching muscles, a runny nose. Mountain sickness brings none of these.",
+ "test": "Take the temperature. Ask about aches and a runny nose.",
+ "first_hours": null,
+ "do_now": "Rest, do not go higher. With breathlessness at rest, treat it as fluid in the lungs until a doctor says otherwise.",
+ "sources": [
+  "cdc-yellow-book-altitude",
+  "nhs-flu",
+  "hultgren-1996"
+ ]
+}

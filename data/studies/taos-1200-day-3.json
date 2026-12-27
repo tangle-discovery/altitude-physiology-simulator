@@ -1,0 +1,26 @@
+{
+ "id": "taos-1200-day-3",
+ "source": "figueiredo-2026",
+ "place": "Taos, New Mexico, 3,600 m, day 3",
+ "arrive_from": 1200,
+ "nights_before": [
+  3600
+ ],
+ "plan": "reported",
+ "sleep_alt": 3600,
+ "day_alt": 3600,
+ "n": 37,
+ "ill": 5,
+ "rate": 13.5,
+ "score": "Environmental Symptoms Questionnaire, brain part (AMS-C)",
+ "cutoff": "0.7 or more",
+ "scale": "esqc",
+ "asked": "morning",
+ "night_number": 2,
+ "who": "soldiers living at 1,200 m",
+ "how_up": "bus, then on foot or by car",
+ "metres_per_night": 0,
+ "medicine": "none",
+ "use": "held-out",
+ "notes": ""
+}

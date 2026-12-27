@@ -1,0 +1,15 @@
+{
+  "id": "fine-by-day-ill-by-night",
+  "say": "A good day settles nothing. In Peru in 1882 a botanist was well all day at 3,720 metres, ill the first night, [[p:ball-1882|worse the second]], and slept perfectly the third.",
+  "why": "Ball in Nature, pages 477 and 478. He had met the warnings, he says, \"with some derision\". Between the bad night and the good one he had gone up to 4,360 m and come back to sleep, and thought that had cured him. Time alone may have done it. In studies illness usually [[p:beidleman-2023|peaks after the first night]] and fades over two or three days.",
+  "when": {
+    "place": "sick",
+    "min_alt": 3000,
+    "night": 2
+  },
+  "kind": "mistake",
+  "sources": [
+    "ball-1882",
+    "beidleman-2023"
+  ]
+}

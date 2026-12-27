@@ -1,0 +1,10 @@
+{
+  "id": "alcohol-first-night",
+  "q": "can I drink alcohol the first night at altitude",
+  "a": "Better to wait. The advice is [[p:cdc-yellow-book-altitude|none for the first 48 hours]]. In ten men alcohol [[p:roeggla-1995|lowered blood oxygen at 3,000 m]] though not near sea level. And a hangover feels just like mountain sickness, so nobody will know which one you have.",
+  "sources": [
+    "cdc-yellow-book-altitude",
+    "roeggla-1995"
+  ],
+  "place": "#night"
+}

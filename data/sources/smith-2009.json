@@ -1,0 +1,12 @@
+{
+ "id": "smith-2009",
+ "cite": "Smith 2009, JAMA",
+ "title": "Effects of iron supplementation and depletion on hypoxic pulmonary hypertension: two randomized controlled trials",
+ "year": 2009,
+ "link": "https://doi.org/10.1001/jama.2009.1404",
+ "design": "randomised trial",
+ "n": 22,
+ "who": "healthy sea-level men taken to 4,340 m, and 11 men with chronic mountain sickness",
+ "found": "an iron infusion lowered the pressure in the lung arteries by 6 mmHg (4 to 8); it did not test tablets or people short of iron",
+ "read": "abstract"
+}

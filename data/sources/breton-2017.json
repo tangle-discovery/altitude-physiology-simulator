@@ -1,0 +1,12 @@
+{
+ "id": "breton-2017",
+ "cite": "Breton 2017, Diabetes Care",
+ "title": "Closed-Loop Control During Intense Prolonged Outdoor Exercise in Adolescents With Type 1 Diabetes: The Artificial Pancreas Ski Study",
+ "year": 2017,
+ "link": "https://doi.org/10.2337/dc17-0883",
+ "design": "randomised trial",
+ "n": 32,
+ "who": "young people aged 10 to 16 with type 1 diabetes at 5-day ski camps in Virginia and Colorado",
+ "found": "a pump that adjusts itself kept sugar in range 71.3% of the time against 64.7%, with no bad events",
+ "read": "abstract"
+}

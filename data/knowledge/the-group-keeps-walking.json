@@ -1,0 +1,14 @@
+{
+  "id": "the-group-keeps-walking",
+  "say": "Trekkers in organised groups died of altitude more, not less: [[p:shlim-gallie-1992|8 of 10 deaths]], though only 4 in 10 trekkers were in groups. A group has a timetable. Ask before booking who will turn back with one sick person.",
+  "why": "Nepal, 1987 to 1991, only ten deaths, so the size of the gap is uncertain. The authors counted deaths and did not study why. The timetable is the usual explanation, and it is an explanation, not a finding.",
+  "when": {
+    "place": "trip",
+    "min_alt": 3500,
+    "night": null
+  },
+  "kind": "wish",
+  "sources": [
+    "shlim-gallie-1992"
+  ]
+}

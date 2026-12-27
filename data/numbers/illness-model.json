@@ -1,0 +1,153 @@
+{
+ "id": "illness-model",
+ "kind": "computed",
+ "value": {
+  "centre": {
+   "base": -3.47,
+   "height": 0.638,
+   "gap": 0.828,
+   "day": 0.219,
+   "k": 0.263,
+   "h0": 1020,
+   "arrival": -0.153,
+   "stay": 0.778,
+   "lls4": -0.268,
+   "lls2018": -0.176,
+   "esqc": 0.14,
+   "symptoms": 0.172,
+   "child": 0.264,
+   "tauSource": 0.359,
+   "tauArm": 0.391
+  },
+  "range90": {
+   "base": [
+    -4.1,
+    -2.83
+   ],
+   "height": [
+    0.311,
+    0.929
+   ],
+   "gap": [
+    0.528,
+    1.11
+   ],
+   "day": [
+    0.0243,
+    0.514
+   ],
+   "k": [
+    0.131,
+    0.419
+   ],
+   "h0": [
+    484,
+    1580
+   ],
+   "arrival": [
+    -0.544,
+    0.253
+   ],
+   "stay": [
+    0.474,
+    1.09
+   ],
+   "lls4": [
+    -0.708,
+    0.149
+   ],
+   "lls2018": [
+    -0.757,
+    0.361
+   ],
+   "esqc": [
+    -0.311,
+    0.648
+   ],
+   "symptoms": [
+    -0.392,
+    0.706
+   ],
+   "child": [
+    -0.199,
+    0.749
+   ],
+   "tauSource": [
+    0.129,
+    0.556
+   ],
+   "tauArm": [
+    0.273,
+    0.539
+   ]
+  },
+  "walks_agree": {
+   "base": 1,
+   "height": 1.02,
+   "gap": 1.01,
+   "day": 1.01,
+   "k": 1,
+   "h0": 1,
+   "arrival": 1,
+   "stay": 1.01,
+   "lls4": 1.01,
+   "lls2018": 1.01,
+   "esqc": 1.01,
+   "symptoms": 1.02,
+   "child": 1.02,
+   "tauSource": 1.01,
+   "tauArm": 1.01
+  },
+  "arms": 60,
+  "people": 20848,
+  "sources": 37,
+  "studied": {
+   "topBed": 5300,
+   "topHome": 2000,
+   "topLeap": 4280,
+   "mostNights": 14
+  },
+  "basis": [
+   "anderson-2011",
+   "baillie-2009",
+   "basnyat-1999",
+   "basnyat-2000",
+   "basnyat-2003",
+   "basnyat-2006",
+   "bloch-j-2009",
+   "caravedo-2022",
+   "chen-2013",
+   "cheng-2017",
+   "cobb-2021",
+   "davies-2009",
+   "duke-2020",
+   "gaillard-2004",
+   "gertsch-2010",
+   "gonggalanzi-2016",
+   "gonggalanzi-2017",
+   "honigman-1993",
+   "horiuchi-2016",
+   "horiuchi-2024",
+   "jackson-2010",
+   "karinen-2008",
+   "lipman-2012",
+   "lipman-2018",
+   "macinnis-2013",
+   "maggiorini-1990",
+   "mairer-2009",
+   "muhm-2007",
+   "ren-2010",
+   "rieger-2022",
+   "sahota-2013",
+   "staab-2013",
+   "theis-1993",
+   "van-patot-2008",
+   "van-roo-2011",
+   "wagner-2008",
+   "yang-2020"
+  ]
+ },
+ "unit": "log odds; per km for height, gap and day; share per night for k; metres for h0",
+ "say": "a curve fitted to 60 study groups from 37 sources",
+ "script": "validation/fit-illness.mjs"
+}

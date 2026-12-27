@@ -1,0 +1,40 @@
+{
+ "id": "leh-fly-in",
+ "name": "Fly into Leh, then Nubra and Pangong",
+ "home": 216,
+ "nights": [
+  {
+   "name": "Leh",
+   "alt": 3500
+  },
+  {
+   "name": "Leh",
+   "alt": 3500
+  },
+  {
+   "name": "Nubra",
+   "alt": 3050,
+   "day": 5359
+  },
+  {
+   "name": "Nubra",
+   "alt": 3050
+  },
+  {
+   "name": "Pangong lake",
+   "alt": 4350,
+   "day": 4350
+  },
+  {
+   "name": "Leh",
+   "alt": 3500,
+   "day": 5391
+  }
+ ],
+ "hoursUp": 1,
+ "note": "Home is Delhi, 216 m, from general knowledge. The page and Wikipedia give Nubra only as about 3,000 m.",
+ "sources": [
+  "itinerary-ladakh-7-days",
+  "wikipedia-nubra"
+ ]
+}

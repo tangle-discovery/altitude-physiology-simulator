@@ -1,0 +1,12 @@
+{
+ "id": "aiko",
+ "name": "Aiko",
+ "invented": true,
+ "line": "Aiko, 45, a teacher who gets migraines. Headache since supper, scarf over her eyes, lying still.",
+ "condition": "migraine",
+ "engine": {},
+ "learn": "Migraine or mountain sickness? She [[p:luks-2022|cannot tell]], so she does what suits both: rests, takes her own medicine, and goes no higher until it has gone.",
+ "sources": [
+  "luks-2022"
+ ]
+}

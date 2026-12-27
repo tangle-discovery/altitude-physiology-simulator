@@ -1,0 +1,15 @@
+{
+ "id": "hace-cannot-care",
+ "name": "Stops looking after themselves",
+ "of": "hace",
+ "plain": "Lies in the tent, does not drink, does not lace boots, does not go out to pee. People take it for laziness or a bad mood. It is a sign.",
+ "test": "Ask them to put on their boots and come out. If they cannot or do not care to, do the straight line test.",
+ "first_hours": [
+  24,
+  72
+ ],
+ "do_now": "Go down now, with someone who carries the load. Do not wait for morning. Give oxygen or use a pressure bag if there is one, and call for help.",
+ "sources": [
+  "luks-2024"
+ ]
+}

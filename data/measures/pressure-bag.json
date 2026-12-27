@@ -1,0 +1,16 @@
+{
+ "id": "pressure-bag",
+ "name": "A portable pressure bag",
+ "kind": "device",
+ "short": "Zipped in and pumped up, you are carried 2,000 m down without moving. An hour helps at once. Twelve hours later it made no difference.",
+ "compared_with": "a sham bag or lying in bed",
+ "effect": null,
+ "harms": "Somebody has to pump the whole time. Hard on the ears, on people who vomit, on anyone who fears tight places.",
+ "who_left_out": "64 climbers with mountain sickness, not the gravely ill, who could not be drawn by lot.",
+ "belief": "That it cures. It buys time to get down.",
+ "sources": [
+  "bartsch-1993",
+  "keller-1995",
+  "luks-2024"
+ ]
+}

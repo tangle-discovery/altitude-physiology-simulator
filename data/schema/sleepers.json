@@ -1,0 +1,52 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "sleepers",
+ "type": "object",
+ "required": [
+  "id",
+  "name",
+  "invented",
+  "line",
+  "learn",
+  "sources"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+  },
+  "name": {
+   "type": "string"
+  },
+  "invented": {
+   "enum": [
+    true
+   ]
+  },
+  "line": {
+   "type": "string",
+   "maxWords": 25
+  },
+  "condition": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "uses": "conditions"
+  },
+  "engine": {
+   "type": "object"
+  },
+  "learn": {
+   "type": "string",
+   "maxWords": 35
+  },
+  "sources": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "uses": "sources"
+  }
+ }
+}

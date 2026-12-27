@@ -1,0 +1,12 @@
+{
+ "id": "ertl-2019",
+ "cite": "Ertl 2019, Pediatr Res",
+ "title": "Moderate altitude impacts birth weight: 30 years retrospective sibling analyses using record linkage data",
+ "year": 2019,
+ "link": "https://doi.org/10.1038/s41390-019-0434-4",
+ "design": "birth records of siblings",
+ "n": 544624,
+ "who": "pairs of pregnancies of the same mother in Austria",
+ "found": "moving up between pregnancies went with a lighter second baby, even at moderate height",
+ "read": "abstract"
+}

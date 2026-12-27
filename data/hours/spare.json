@@ -1,0 +1,16 @@
+{
+ "id": "spare",
+ "order": 8.5,
+ "clock": "Planning the climb",
+ "light": "night",
+ "part": "spare",
+ "title": "Where does one spare night help most?",
+ "lead": "We wrote a guess down before we ran it: the spare night does most good just before the biggest jump. Then we put one extra night at every stop of 117 real routes. We were mostly wrong, and that is the finding.",
+ "after": [],
+ "deeper": [],
+ "sources": [
+  "beidleman-2018",
+  "jackson-2010",
+  "luks-2024"
+ ]
+}

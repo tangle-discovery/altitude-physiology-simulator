@@ -1,0 +1,29 @@
+{
+ "id": "aconcagua-worst-day",
+ "source": "pesce-2005",
+ "place": "Aconcagua, 6,962 m, worst day of the climb",
+ "arrive_from": 800,
+ "nights_before": [
+  2700,
+  3400,
+  4365
+ ],
+ "plan": "not on file",
+ "sleep_alt": 5500,
+ "day_alt": 6962,
+ "n": 919,
+ "ill": 358,
+ "rate": 39.0,
+ "score": "Lake Louise score with the sleep question",
+ "cutoff": "4 or more, with a headache",
+ "scale": "lls4",
+ "asked": "stay",
+ "night_number": 1,
+ "who": "adults",
+ "how_up": "on foot",
+ "metres_per_night": 1135,
+ "medicine": "none",
+ "use": "not-used",
+ "notes": "",
+ "why_not": "remembered worst day at an unknown height"
+}

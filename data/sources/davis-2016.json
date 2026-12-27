@@ -1,0 +1,12 @@
+{
+ "id": "davis-2016",
+ "cite": "Davis 2016, High Alt Med Biol",
+ "title": "History of Migraine Predicts Headache at High Altitude",
+ "year": 2016,
+ "link": "https://doi.org/10.1089/ham.2016.0043",
+ "design": "survey of hikers",
+ "n": 667,
+ "who": "hikers coming down from a 4,349 m peak in Colorado",
+ "found": "a history of migraine went with 2.5 times the odds of any headache (1.6 to 3.7) and 14 times the odds of a migraine-type headache (5.5 to 35.9)",
+ "read": "abstract"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "bartsch-1993",
+  "cite": "Bärtsch 1993, BMJ",
+  "title": "Treatment of acute mountain sickness by simulated descent: a randomised controlled trial",
+  "year": 1993,
+  "link": "https://doi.org/10.1136/bmj.306.6885.1098",
+  "design": "randomised trial",
+  "n": 64,
+  "who": "climbers ill at 4,559 m",
+  "found": "an hour in a pressure bag worth 2,250 m of descent helped at once; 12 hours later there was no difference from bed rest",
+  "read": "abstract"
+}

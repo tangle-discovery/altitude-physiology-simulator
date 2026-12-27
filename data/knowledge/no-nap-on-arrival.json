@@ -1,0 +1,15 @@
+{
+  "id": "no-nap-on-arrival",
+  "say": "Do not lie down for a nap when you reach the hut. Clinic doctors in Japan see it often: people [[p:yamakei-clinics-2023b|wake from it with the headache]]. Stroll round the hut, talk, and keep sleep for the night.",
+  "why": "Their reason: asleep you breathe less, so an afternoon nap starts the night early. A Mount Fuji guide gives the same rule, [[p:yamakei-guide-2022|30 to 60 minutes of gentle moving]] before lying down. This is what doctors and guides see, not a trial. We looked for a study of napping on arrival and found none.",
+  "when": {
+    "place": "night",
+    "min_alt": 2400,
+    "night": 1
+  },
+  "kind": "craft",
+  "sources": [
+    "yamakei-clinics-2023b",
+    "yamakei-guide-2022"
+  ]
+}

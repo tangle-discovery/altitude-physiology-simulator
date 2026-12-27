@@ -1,0 +1,17 @@
+{
+ "id": "extra-water",
+ "name": "Drinking extra water",
+ "kind": "habit",
+ "short": "Drink to thirst. Being dried out feels like mountain sickness, but forcing down more than you want has never been shown to prevent it.",
+ "compared_with": "drinking normally",
+ "effect": null,
+ "harms": "Too much water thins the salt in the blood. That can look like brain swelling and can kill.",
+ "who_left_out": "No good trial of drinking more.",
+ "belief": "Three or four litres a day keeps you well. Nobody has shown that. A survey found that people who drank little were ill more often, but the ill also drink less.",
+ "sources": [
+  "luks-2024",
+  "basnyat-1999",
+  "castellani-2010",
+  "nerin-2006"
+ ]
+}

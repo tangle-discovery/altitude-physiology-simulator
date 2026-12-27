@@ -1,0 +1,16 @@
+{
+ "id": "one-person-same-climb-children",
+ "source": "rexhaj-2011",
+ "use": "one-person",
+ "test": "the same fast climb a year earlier",
+ "when": "a year before",
+ "place": "Jungfraujoch, 3,450 m, children",
+ "n": 27,
+ "ill": 4,
+ "what_counted": "mountain sickness, any",
+ "caught_of_100_ill": 0,
+ "cleared_of_100_well": 74,
+ "area_under_curve": null,
+ "checked_on_new_people": true,
+ "notes": "None of the 6 who had been ill was ill again; 4 of the other 21 were."
+}

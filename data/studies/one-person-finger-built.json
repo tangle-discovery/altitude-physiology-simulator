@@ -1,0 +1,16 @@
+{
+ "id": "one-person-finger-built",
+ "source": "goves-2024",
+ "use": "one-person",
+ "test": "fall in finger reading by 7.3 points",
+ "when": "on the way",
+ "place": "Taiwan, group used to find the cut off",
+ "n": null,
+ "ill": null,
+ "what_counted": "4 or more on the old score",
+ "caught_of_100_ill": 57,
+ "cleared_of_100_well": 63,
+ "area_under_curve": 0.59,
+ "checked_on_new_people": false,
+ "notes": "Chen 2012 as reported in the review; 787 people in both groups together."
+}

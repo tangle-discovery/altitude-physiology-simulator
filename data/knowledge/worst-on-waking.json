@@ -1,0 +1,16 @@
+{
+  "id": "worst-on-waking",
+  "say": "The headache can be at its worst the moment you wake, and ease once you are up. If your head is clear and you walk straight, sit up, drink something, and judge it again after breakfast.",
+  "why": "A Paris doctor ill on Mont Blanc wrote in 1911 that it was [[p:regnier-1911|stronger on waking than at any other time of day]] (page 84, our translation). In 1882 Ball lost his [[p:ball-1882|soon after getting up]]. In a modern diary study a [[p:silber-2003|quarter of headaches]] woke people or were there on waking. Muddle or stumbling is never something to sleep off.",
+  "when": {
+    "place": "sick",
+    "min_alt": 2500,
+    "night": 1
+  },
+  "kind": "cue",
+  "sources": [
+    "regnier-1911",
+    "ball-1882",
+    "silber-2003"
+  ]
+}

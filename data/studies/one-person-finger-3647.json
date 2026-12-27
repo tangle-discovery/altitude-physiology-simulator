@@ -1,0 +1,16 @@
+{
+ "id": "one-person-finger-3647",
+ "source": "goves-2024",
+ "use": "one-person",
+ "test": "finger reading, 84% or less",
+ "when": "on the way, 3,647 m",
+ "place": "Capanna Margherita, 4,559 m",
+ "n": 60,
+ "ill": 15,
+ "what_counted": "5 or more on the old score",
+ "caught_of_100_ill": 87,
+ "cleared_of_100_well": 82,
+ "area_under_curve": 0.87,
+ "checked_on_new_people": false,
+ "notes": "Mandolesi 2014 as reported in the review."
+}

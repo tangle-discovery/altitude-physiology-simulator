@@ -1,0 +1,10 @@
+{
+  "id": "rest-or-walk-day-one",
+  "q": "should I rest or walk on the first day at altitude",
+  "a": "Easy walking is fine; hard effort is not worth it. The usual advice is [[p:cdc-yellow-book-altitude|only mild exercise for 48 hours]]. The studies disagree: among 78 soldiers, those who walked up were [[p:beidleman-2023|ill sooner, but better sooner]]. If a headache starts, sit down.",
+  "sources": [
+    "cdc-yellow-book-altitude",
+    "beidleman-2023"
+  ],
+  "place": "#plan"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "bouzat-2018",
+  "cite": "Bouzat 2018, Sleep",
+  "title": "The effect of zolpidem on cognitive function and postural control at high altitude",
+  "year": 2018,
+  "link": "https://doi.org/10.1093/sleep/zsy153",
+  "design": "randomised crossover trial with a dummy pill",
+  "n": 22,
+  "who": "adults woken at 1:30 am, at sea level and at 3,800 m",
+  "found": "people slept better on the sleeping pill, but reacted more slowly and balanced worse when woken after four hours",
+  "read": "abstract"
+}

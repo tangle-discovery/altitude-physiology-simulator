@@ -1,0 +1,9 @@
+{
+  "id": "oximeter-dark-skin",
+  "q": "are oximeters accurate on black skin at altitude",
+  "a": "Less so, in the wrong direction. When true oxygen was 60 to 70%, probes read [[p:bickler-2005|3.6 points too high]] on dark skin and 0.4 on light. Only 21 people, in a laboratory, and we found no such test on a mountain. Take a low reading seriously, and do not let a good one overrule how you feel.",
+  "sources": [
+    "bickler-2005"
+  ],
+  "place": "#check"
+}

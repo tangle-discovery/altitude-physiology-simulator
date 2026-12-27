@@ -1,0 +1,12 @@
+{
+  "id": "kallenberg-2007",
+  "cite": "Kallenberg 2007, J Cereb Blood Flow Metab",
+  "title": "Magnetic resonance imaging evidence of cytotoxic cerebral edema in acute mountain sickness",
+  "year": 2007,
+  "link": "https://doi.org/10.1038/sj.jcbfm.9600404",
+  "design": "brain scans before and after thin air",
+  "n": 22,
+  "who": "22 adults, 16 hours in air like 4,500 m",
+  "found": "brains grew by about 7 ml in the ill and the well alike; one finer scan measure did differ in those who were ill",
+  "read": "abstract"
+}

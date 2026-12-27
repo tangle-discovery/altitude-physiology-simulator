@@ -1,0 +1,15 @@
+{
+  "id": "water-does-not-prevent",
+  "say": "Litres of water do not keep the illness away. The guideline says forced drinking has [[p:luks-2024|never been shown to prevent it]] and may do harm. Drink to thirst. The dry throat is real; washing the altitude out is not.",
+  "why": "In a 12-hour chamber study of 43 people, those who fell ill had [[p:gatterer-2013|passed less water and kept more]]. Two very small studies found that being badly dried out made people feel worse too, so both extremes are poor bets.",
+  "when": {
+    "place": "kidney",
+    "min_alt": 2500,
+    "night": 1
+  },
+  "kind": "mistake",
+  "sources": [
+    "luks-2024",
+    "gatterer-2013"
+  ]
+}

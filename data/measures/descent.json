@@ -1,0 +1,15 @@
+{
+ "id": "descent",
+ "name": "Going down",
+ "kind": "habit",
+ "short": "The best treatment there is, and it needs no trial to see it. Symptoms usually ease after 300 to 1,000 m.",
+ "compared_with": "staying put",
+ "effect": null,
+ "harms": "Going down alone, or at night on bad ground, can be worse than the illness. The guideline says never alone.",
+ "who_left_out": "Nobody has ever drawn lots for this, and nobody should.",
+ "belief": "That you must reach the valley. A few hundred metres is often enough.",
+ "sources": [
+  "luks-2024",
+  "cdc-yellow-book-altitude"
+ ]
+}

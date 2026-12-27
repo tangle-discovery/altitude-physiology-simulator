@@ -1,0 +1,15 @@
+{
+  "id": "the-flood-that-ends-it",
+  "say": "Old Alpine doctors waited for the flood. While the illness lasted there was hardly any urine; then a great deal came at once, and [[p:regnier-1911|the sick person was on the mend]].",
+  "why": "Regnier, page 85, describes the \"crise urinaire\" that announces the decline of the illness. He had passed water twice in a day before it. Modern chamber studies saw the front half of this: people who fall ill [[p:gatterer-2013|hold on to water]]. We found no study that followed the flood itself.",
+  "when": {
+    "place": "kidney",
+    "min_alt": 2500,
+    "night": 3
+  },
+  "kind": "cue",
+  "sources": [
+    "regnier-1911",
+    "gatterer-2013"
+  ]
+}

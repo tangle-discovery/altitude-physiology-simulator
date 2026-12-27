@@ -1,0 +1,9 @@
+{
+  "id": "hangover-or-altitude",
+  "q": "is it a hangover or altitude sickness",
+  "a": "They [[p:cdc-yellow-book-altitude|feel the same]], so do not try to tell. Act as if it is the altitude: no more drink, no higher tonight, rest, eat and drink a little. A hangover fades by afternoon. If it has not, or walking gets wobbly, it was not the wine.",
+  "sources": [
+    "cdc-yellow-book-altitude"
+  ],
+  "place": "#sick"
+}

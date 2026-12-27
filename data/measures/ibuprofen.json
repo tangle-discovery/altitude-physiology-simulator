@@ -1,0 +1,26 @@
+{
+ "id": "ibuprofen",
+ "name": "Ibuprofen",
+ "kind": "medicine",
+ "short": "Fewer people ill than on a dummy pill, in six trials. Part of the gain may only be that it stops the headache, and a headache is needed to count as ill.",
+ "compared_with": "a dummy pill",
+ "effect": {
+  "per100_without": 40,
+  "per100_with": 24,
+  "lo": null,
+  "hi": null,
+  "n": 232,
+  "trials": 1,
+  "lasted": "a few days near 4,900 m",
+  "note": "numbers from one trial near Everest; pooled over six trials and 739 people the risk was 0.61 times (0.50 to 0.75)"
+ },
+ "harms": "Upset stomach, bleeding, harm to kidneys when dried out.",
+ "who_left_out": "People with stomach, kidney or heart trouble, and pregnant women.",
+ "belief": "That it is as good as acetazolamide. Trials that compared them found no clear difference, which is not the same as equal.",
+ "sources": [
+  "gertsch-2012",
+  "turpo-peqquena-2026",
+  "lipman-2012",
+  "luks-2024"
+ ]
+}

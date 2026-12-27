@@ -1,0 +1,17 @@
+{
+ "id": "ams-dizzy",
+ "name": "Dizzy or light in the head",
+ "of": "ams",
+ "plain": "A light head when you stand or walk, with a headache. If you cannot walk straight, that is no longer mountain sickness: read the signs of brain swelling.",
+ "test": "Walk heel to toe along a line. Mountain sickness alone does not make you miss it.",
+ "first_hours": [
+  2,
+  24
+ ],
+ "do_now": "If it does not pass with rest, or gets worse, go down 300 to 1,000 m, with someone. Do not sleep higher until it has gone.",
+ "sources": [
+  "cdc-yellow-book-altitude",
+  "roach-2018",
+  "luks-2024"
+ ]
+}

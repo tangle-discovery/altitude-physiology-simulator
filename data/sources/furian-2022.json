@@ -1,0 +1,12 @@
+{
+ "id": "furian-2022",
+ "cite": "Furian 2022, NEJM Evid",
+ "title": "Acetazolamide to Prevent Adverse Altitude Effects in COPD and Healthy Adults",
+ "year": 2022,
+ "link": "https://doi.org/10.1056/evidoa2100006",
+ "design": "randomised trial",
+ "n": 521,
+ "who": "176 adults with moderate to severe COPD and 345 healthy adults aged 40 or more, two nights at 3,100 m",
+ "found": "with a dummy pill 76% of those with COPD had a bad effect of the height, with acetazolamide 49%",
+ "read": "abstract"
+}

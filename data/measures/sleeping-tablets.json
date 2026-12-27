@@ -1,0 +1,16 @@
+{
+ "id": "sleeping-tablets",
+ "name": "Sleeping tablets",
+ "kind": "medicine",
+ "short": "In small trials the short acting ones improved sleep at 3,500 m or so without lowering oxygen. People woken in the night were slower and less steady.",
+ "compared_with": "a dummy pill",
+ "effect": null,
+ "harms": "Slower reactions and worse balance if you must get up at two in the morning to climb. Never with alcohol.",
+ "who_left_out": "People with sleep apnoea, lung disease or altitude illness were not in the trials.",
+ "belief": "That any sleeping tablet stops your breathing up here. In the trials we could open, these did not, but they were 12, 22 and 34 people.",
+ "sources": [
+  "beaumont-2007",
+  "bouzat-2018",
+  "tanner-2013"
+ ]
+}

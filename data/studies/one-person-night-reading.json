@@ -1,0 +1,16 @@
+{
+ "id": "one-person-night-reading",
+ "source": "abbott-2026",
+ "use": "one-person",
+ "test": "a whole night of finger readings and a computer",
+ "when": "on the way, 3,440 m",
+ "place": "Lobuche, about 4,940 m",
+ "n": 139,
+ "ill": null,
+ "what_counted": "mountain sickness, any",
+ "caught_of_100_ill": null,
+ "cleared_of_100_well": null,
+ "area_under_curve": 0.74,
+ "checked_on_new_people": false,
+ "notes": "Checked by splitting the same people again and again."
+}

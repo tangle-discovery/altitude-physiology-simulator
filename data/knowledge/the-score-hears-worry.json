@@ -1,0 +1,16 @@
+{
+  "id": "the-score-hears-worry",
+  "say": "The illness score also hears worry. People who were [[p:boos-2018|more anxious at home]] scored higher on the mountain. Their pain is no less real, but a high score is not a measure of oxygen.",
+  "why": "Seen in 80 trekkers and again in [[p:talks-2022|a group of 18]]. As far back as 1977 an expedition found that personality [[p:olive-1979|shaped how people scored themselves]]. It could also run the other way: people who are ill get anxious. Walking a straight line does not depend on mood, which is why it is the better test.",
+  "when": {
+    "place": "check",
+    "min_alt": 2500,
+    "night": 1
+  },
+  "kind": "dispute",
+  "sources": [
+    "boos-2018",
+    "talks-2022",
+    "olive-1979"
+  ]
+}

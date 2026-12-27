@@ -1,0 +1,10 @@
+{
+  "id": "train-or-fly-lhasa",
+  "q": "train or fly to Lhasa which is better for altitude",
+  "a": "The train is a little kinder, not safe. Of tourists, [[p:gonggalanzi-2016|36 in 100]] were ill after coming by road or rail and 43 in 100 after flying. The way in crosses higher ground than the city. Two days at a middle height first may do more than either ticket: in one study of 61 people it [[p:beidleman-2018|halved illness higher up]].",
+  "sources": [
+    "gonggalanzi-2016",
+    "beidleman-2018"
+  ],
+  "place": "#plan"
+}

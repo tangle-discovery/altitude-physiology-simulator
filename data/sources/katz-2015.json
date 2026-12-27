@@ -1,0 +1,12 @@
+{
+ "id": "katz-2015",
+ "cite": "Katz 2015, Pediatrics",
+ "title": "Sudden infant death syndrome and residential altitude",
+ "year": 2015,
+ "link": "https://doi.org/10.1542/peds.2014-2697",
+ "design": "birth and death records",
+ "n": 393216,
+ "who": "babies born in Colorado, 2007 to 2012",
+ "found": "living above 2,440 m went with 2.3 times the odds of sudden infant death (1.01 to 5.24)",
+ "read": "abstract"
+}

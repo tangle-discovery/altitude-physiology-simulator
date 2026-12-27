@@ -1,0 +1,15 @@
+{
+  "id": "ask-each-other",
+  "say": "Do not score yourself. Clinic doctors in Japan want the questions [[p:yamakei-clinics-2023b|asked aloud by somebody else]]: head, stomach, strength, balance. You will play it down in your own head. It is harder to do to a face.",
+  "why": "The four questions are the 2018 Lake Louise score. It was made for research and not for deciding what to do. The last two sentences are ours. That people play it down is what [[p:muthomi-2023|guides on Mount Kenya]] describe; the difference between asking and ticking a form has hardly been measured.",
+  "when": {
+    "place": "check",
+    "min_alt": 2500,
+    "night": 1
+  },
+  "kind": "craft",
+  "sources": [
+    "yamakei-clinics-2023b",
+    "muthomi-2023"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "pheriche-2015",
+ "source": "duke-2020",
+ "place": "Pheriche or Dingboche, Nepal, 4,300 m",
+ "arrive_from": 1300,
+ "nights_before": [
+  2800,
+  3440,
+  3440
+ ],
+ "plan": "reported",
+ "sleep_alt": 4300,
+ "day_alt": 4300,
+ "n": 363,
+ "ill": 47,
+ "rate": 12.9,
+ "score": "Lake Louise score with the sleep question",
+ "cutoff": "3 or more, with a headache",
+ "scale": "lls3",
+ "asked": "morning",
+ "night_number": 1,
+ "who": "adults",
+ "how_up": "plane, then on foot",
+ "metres_per_night": 860,
+ "medicine": "16% on acetazolamide",
+ "use": "fit",
+ "notes": "13% of 363 gives 47. Three nights between Lukla and here on average, range 1 to 5."
+}

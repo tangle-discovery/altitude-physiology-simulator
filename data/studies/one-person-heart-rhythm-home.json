@@ -1,0 +1,16 @@
+{
+ "id": "one-person-heart-rhythm-home",
+ "source": "sutherland-2017",
+ "use": "one-person",
+ "test": "heart rhythm, slow against fast waves",
+ "when": "at home",
+ "place": "above 5,000 m in Nepal",
+ "n": 44,
+ "ill": null,
+ "what_counted": "mountain sickness, any",
+ "caught_of_100_ill": 85,
+ "cleared_of_100_well": 88,
+ "area_under_curve": 0.8,
+ "checked_on_new_people": false,
+ "notes": "One cut off chosen from many measures."
+}

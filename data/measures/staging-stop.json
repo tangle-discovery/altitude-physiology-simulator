@@ -1,0 +1,26 @@
+{
+ "id": "staging-stop",
+ "name": "A stop of two days on the way",
+ "kind": "habit",
+ "short": "Two days at 3,000 m before going to 4,300 m cut illness by about half in a United States army trial. A stop at 2,500 m did less.",
+ "compared_with": "going straight up to 4,300 m",
+ "effect": {
+  "per100_without": 83,
+  "per100_with": 44,
+  "lo": 26,
+  "hi": 64,
+  "n": 28,
+  "trials": 1,
+  "lasted": "counted during the first days at 4,300 m",
+  "interval": "90% interval worked out by us from the counts",
+  "note": "10 of 12 ill going straight; 12 of 18 after 2,500 m; 7 of 16 after 3,000 m; 6 of 15 after 3,500 m, but there 6 of 15 were already ill at the stop"
+ },
+ "harms": "A stop that is itself high makes some people ill at the stop.",
+ "who_left_out": "Fit, young, mostly men from low ground.",
+ "belief": "That any stop will do. In this trial the lowest stop helped least.",
+ "sources": [
+  "beidleman-2018",
+  "beidleman-2009",
+  "luks-2024"
+ ]
+}

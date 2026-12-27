@@ -1,0 +1,14 @@
+{
+  "id": "probe-cannot-see-the-stove",
+  "say": "A finger probe cannot see stove gas. After two hours with a stove in a small tent, [[p:thomassen-2004|a fifth of the men's blood]] was taken up by it, and the probe had slipped only from 98 to 95.",
+  "why": "Seven healthy men, one kerosene stove. The probe takes blood carrying carbon monoxide for blood carrying oxygen, because they are nearly the same red. If a stove has been on in a closed space and somebody feels bad, the number means nothing.",
+  "when": {
+    "place": "blood",
+    "min_alt": 0,
+    "night": null
+  },
+  "kind": "mistake",
+  "sources": [
+    "thomassen-2004"
+  ]
+}

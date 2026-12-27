@@ -1,0 +1,11 @@
+.hundred{margin:0}.part[data-part=hundred]{margin-top:12px}
+.hundred-hut{position:relative;width:100vw;left:50%;transform:translateX(-50%);height:min(65svh,600px);overflow:hidden}
+.hundred-c{position:absolute;inset:0;width:100%;height:100%;display:block}.hundred-g{cursor:pointer;touch-action:pan-y;-webkit-tap-highlight-color:transparent}
+.hundred-grip{position:absolute;width:44px;height:68px;transform:translate(-50%,-50%);background:var(--sign);color:#1a1400;touch-action:none;cursor:grab;display:grid;place-items:center;}.hundred-grip:active{cursor:grabbing}.hundred-grip svg{height:44px}.hundred-grip:focus-visible{outline-color:var(--snow)}
+.hundred-tag{position:absolute;font:16px/1 Sign,sans-serif;padding:6px 8px 5px;background:#0a101cd9;color:var(--snow);pointer-events:none;font-variant-numeric:tabular-nums;white-space:nowrap}.hundred-none{background:var(--snow);color:var(--ink);font-weight:600}
+.hundred figcaption{max-width:40rem;margin:8px auto 0}.hundred-say{font-size:18px;min-height:4.35em}.hundred-say b{font-weight:600}
+.hundred-acts{display:flex;gap:10px;margin:8px 0}.hundred-acts button{flex:1;min-height:48px;padding:6px 10px;border:1.5px solid currentColor;line-height:1.15}.hundred-prev,.hundred-next{max-width:64px;font-size:22px}
+.hundred-nights{display:flex;flex-wrap:wrap;align-items:center;font-size:16px}.hundred-nights button{min-width:34px;min-height:44px;opacity:.75;font-variant-numeric:tabular-nums}.hundred-nights button[aria-pressed=true]{opacity:1;font-weight:600;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}.hundred-nights span:first-child{margin-right:8px;opacity:.75}
+.hundred-both{font-size:17px;margin-top:4px}.hundred-two{display:flex;flex-direction:column;gap:6px}.hundred-two p{font-size:17px;line-height:1.3}.hundred-two b{font-weight:600}.hundred-two canvas{display:block;width:100%;height:40px;margin-top:2px}
+.hundred-more summary{cursor:pointer;min-height:44px;padding-top:9px;font-size:16px;text-decoration:underline;text-underline-offset:4px}.hundred-more div>p{font-size:16px;margin-top:8px}
+@media(min-width:800px){.hundred-hut{height:min(70vh,760px)}.hundred figcaption{max-width:60rem}.hundred-two{flex-direction:row;gap:32px}.hundred-two>div{flex:1}.hundred-acts{max-width:34rem}.hundred-say{min-height:2.9em}}

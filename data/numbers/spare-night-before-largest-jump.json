@@ -1,0 +1,8 @@
+{
+ "id": "spare-night-before-largest-jump",
+ "kind": "computed",
+ "value": 51,
+ "unit": "per 100 routes",
+ "say": "51 in 100 routes",
+ "script": "scripts/frontier.mjs"
+}

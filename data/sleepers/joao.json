@@ -1,0 +1,13 @@
+{
+ "id": "joao",
+ "name": "João",
+ "invented": true,
+ "line": "João, 41, a carpenter with one arm. He carried the guitar up and played it after supper.",
+ "condition": null,
+ "engine": {},
+ "learn": "Asleep at 3,400 m, men's breathing stopped [[p:lombardi-2013|40 times]] an hour and women's [[p:lombardi-2013|twice]]. Whether having one arm changes anything up here, [[p:fagher-2022|nobody seems to have studied]].",
+ "sources": [
+  "lombardi-2013",
+  "fagher-2022"
+ ]
+}

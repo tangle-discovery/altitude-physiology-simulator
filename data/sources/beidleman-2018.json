@@ -1,0 +1,12 @@
+{
+ "id": "beidleman-2018",
+ "cite": "Beidleman 2018, High Alt Med Biol",
+ "title": "Acute Mountain Sickness is Reduced Following 2 Days of Staging During Subsequent Ascent to 4300 m",
+ "year": 2018,
+ "link": "https://doi.org/10.1089/ham.2018.0048",
+ "design": "allocated groups, field experiment",
+ "n": 61,
+ "who": "lowlanders who spent two days at 2,500, 3,000 or 3,500 m, or none, before 4,300 m",
+ "found": "ill at 4,300 m: 83% straight up, 67% after 2,500 m, 43% after 3,000 m, 40% after 3,500 m; ill during the staging days: 0, 13 and 40%",
+ "read": "abstract"
+}

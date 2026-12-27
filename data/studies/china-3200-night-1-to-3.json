@@ -1,0 +1,26 @@
+{
+ "id": "china-3200-night-1-to-3",
+ "source": "chen-2013",
+ "place": "Western China, 3,200 m, after one to three nights",
+ "arrive_from": 50,
+ "nights_before": [
+  2200
+ ],
+ "plan": "typical",
+ "sleep_alt": 3200,
+ "day_alt": 3200,
+ "n": 339,
+ "ill": 58,
+ "rate": 17.1,
+ "score": "Lake Louise score with the sleep question",
+ "cutoff": "3 or more, with a headache",
+ "scale": "lls3",
+ "asked": "morning",
+ "night_number": 1,
+ "who": "adults",
+ "how_up": "train and bus over 48 hours",
+ "metres_per_night": 1000,
+ "medicine": "none",
+ "use": "fit",
+ "notes": ""
+}

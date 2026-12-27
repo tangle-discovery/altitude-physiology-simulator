@@ -1,0 +1,43 @@
+{
+ "id": "colorado-ski-week",
+ "name": "Ski week in Colorado from sea level",
+ "home": 10,
+ "nights": [
+  {
+   "name": "Breckenridge",
+   "alt": 2926,
+   "day": 3700
+  },
+  {
+   "name": "Breckenridge",
+   "alt": 2926,
+   "day": 3700
+  },
+  {
+   "name": "Breckenridge",
+   "alt": 2926,
+   "day": 3700
+  },
+  {
+   "name": "Breckenridge",
+   "alt": 2926,
+   "day": 3700
+  },
+  {
+   "name": "Breckenridge",
+   "alt": 2926,
+   "day": 3700
+  },
+  {
+   "name": "Breckenridge",
+   "alt": 2926,
+   "day": 3700
+  }
+ ],
+ "hoursUp": 6,
+ "note": "Home height is our assumption: a coastal city. The lifts reaching about 3,700 m is typical, not from the page.",
+ "sources": [
+  "wikipedia-breckenridge",
+  "honigman-1993"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "whitney",
+ "source": "wagner-2008",
+ "place": "Mount Whitney, 4,419 m, whole climb",
+ "arrive_from": 300,
+ "nights_before": [
+  2550
+ ],
+ "plan": "typical",
+ "sleep_alt": 3660,
+ "day_alt": 4419,
+ "n": 886,
+ "ill": 381,
+ "rate": 43.0,
+ "score": "Lake Louise score with the sleep question",
+ "cutoff": "3 or more, with a headache",
+ "scale": "lls3",
+ "asked": "stay",
+ "night_number": 1,
+ "who": "adults",
+ "how_up": "car, then on foot",
+ "metres_per_night": 1110,
+ "medicine": "some",
+ "use": "fit",
+ "notes": "Some climbed in one day, some slept once on the way."
+}

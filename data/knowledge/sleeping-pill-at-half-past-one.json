@@ -1,0 +1,15 @@
+{
+  "id": "sleeping-pill-at-half-past-one",
+  "say": "A sleeping pill can look fine until somebody has to get up. Woken at half past one at 3,800 metres, 22 people [[p:bouzat-2018|reacted more slowly and swayed more]]. That is the hour when many summit days start.",
+  "why": "The drug was zolpidem. With another, temazepam, 33 trekkers at 5,000 m had [[p:nickol-2006|fewer pauses and no harm the next day]], with oxygen a touch lower. So the quarrel is about which pill and which hour. A question for a doctor before you leave, not a tentmate at midnight.",
+  "when": {
+    "place": "night",
+    "min_alt": 3000,
+    "night": 1
+  },
+  "kind": "dispute",
+  "sources": [
+    "bouzat-2018",
+    "nickol-2006"
+  ]
+}

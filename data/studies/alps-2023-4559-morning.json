@@ -1,0 +1,26 @@
+{
+ "id": "alps-2023-4559-morning",
+ "source": "berger-2023",
+ "place": "Alpine hut, 4,559 m, first morning",
+ "arrive_from": 500,
+ "nights_before": [
+  3647
+ ],
+ "plan": "typical",
+ "sleep_alt": 4559,
+ "day_alt": 4559,
+ "n": 260,
+ "ill": 66,
+ "rate": 25.4,
+ "score": "Environmental Symptoms Questionnaire, brain part (AMS-C)",
+ "cutoff": "0.7 or more",
+ "scale": "esqc",
+ "asked": "morning",
+ "night_number": 1,
+ "who": "adults",
+ "how_up": "on foot or by railway",
+ "metres_per_night": 912,
+ "medicine": "1.5% on acetazolamide",
+ "use": "held-out",
+ "notes": "Only those who slept there."
+}

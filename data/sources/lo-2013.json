@@ -1,0 +1,12 @@
+{
+  "id": "lo-2013",
+  "cite": "Lo 2013, Am Heart J",
+  "title": "Sleeping altitude and sudden cardiac death",
+  "year": 2013,
+  "link": "https://doi.org/10.1016/j.ahj.2013.04.003",
+  "design": "families' reports compared with matched living mountain-goers",
+  "n": 301,
+  "who": "men over 34 who died suddenly while active in the Austrian Alps",
+  "found": "first-day deaths were linked to having slept below 700 m rather than above 1,299 m (odds 5.7 times, 95% CI 2.8 to 11.6)",
+  "read": "abstract"
+}

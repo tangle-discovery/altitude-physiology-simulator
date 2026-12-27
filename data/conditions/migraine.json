@@ -1,0 +1,41 @@
+{
+ "id": "migraine",
+ "name": "Migraine",
+ "asked": "I get migraines. How will I know if it is one of mine or mountain sickness?",
+ "short": "Often you cannot tell, and neither can a doctor. So treat any new headache up high as mountain sickness until it has gone: stop, rest, climb no higher. Thin air can also set off a migraine of your own.",
+ "known": [
+  "Thin air alone can start a migraine. In a chamber, breathing air like that at about 4,500 m for six hours, [[p:frank-2020|24 of 30]] people with migraine got a headache and [[p:frank-2020|19 of 30]] had a migraine. There was no session in ordinary air to compare with.",
+  "Five of those thirty had an aura, and for [[p:frank-2020|two]] of them it was the first aura of their lives.",
+  "On a 4,349 m peak in Colorado, hikers who get migraines had [[p:davis-2016|2.5 times]] the odds of a headache of some kind (somewhere between 1.6 and 3.7).",
+  "People who live at 2,000 to 2,500 m in Nepal have migraine more often ([[p:linde-2017|45.5%]] in a year) than people below 500 m ([[p:linde-2017|27.9%]]). Above that the figure falls again, so height is not the whole story.",
+  "Having migraines did not foretell mountain sickness itself among [[p:schneider-2018|1,320]] mountaineers asked on one evening at 4,559 m.",
+  "The two look alike. In that same hut, [[p:schneider-2018|69%]] of the people with severe mountain sickness had a headache that matched the description of a migraine.",
+  "Mistaking one for the other can go badly. A man of 36 took his headaches for migraine, treated them, climbed on, and [[p:karle-2014|left by helicopter]]."
+ ],
+ "unknown": [
+  "Nobody has followed the same people with migraine at home and up high, as far as we could find, so nobody can say how many extra attacks to expect.",
+  "We found no trial of a preventive migraine medicine at height.",
+  "Whether living high brings more aura. A [[p:reinhart-2025|2025 study]] says so. Other scientists have not yet checked it."
+ ],
+ "ask": [
+  "Which of my medicines for an attack can I take up high, and how many days running before they start to cause headaches themselves?",
+  "Could my regular medicine clash with acetazolamide? Topiramate, which some people take for migraine, works in a similar way, and doctors [[p:luks-2022|advise against taking the two together]].",
+  "What should make me stop calling it a migraine?"
+ ],
+ "go_down": [
+  "A headache that your usual medicine does not shift. Climb no higher. If it keeps growing, go down.",
+  "[[p:luks-2024|Walking as if drunk]], confusion, or being hard to wake. That is brain swelling. Do not wait to see whether it is an aura. Go down now, with somebody.",
+  "Weakness down one side, or an aura for the first time in your life. Weakness on one side is [[p:luks-2024|unusual in brain swelling]] and points to something else, such as a stroke. Get to a doctor, whatever the height."
+ ],
+ "left_out": "Children, and people whose migraines are bad enough to keep them at home. Most of the hikers already lived in Colorado, so they were partly used to the height.",
+ "sources": [
+  "frank-2020",
+  "davis-2016",
+  "linde-2017",
+  "schneider-2018",
+  "karle-2014",
+  "reinhart-2025",
+  "luks-2022",
+  "luks-2024"
+ ]
+}

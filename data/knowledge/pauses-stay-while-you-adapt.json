@@ -1,0 +1,15 @@
+{
+  "id": "pauses-stay-while-you-adapt",
+  "say": "Do not wait for the pauses to stop as proof that you have adapted. Over two weeks high up they [[p:bloch-2010|came more often]] while oxygen went up. Sleep can improve with the pauses still there.",
+  "why": "Bloch recorded 34 climbers on a 7,546 m mountain. In a small study at 4,559 m, [[p:nussbaumer-ochsner-2012|sleep was better by the third night]] though the uneven breathing had not gone. Below about 3,700 m the pattern over weeks is less clear.",
+  "when": {
+    "place": "night",
+    "min_alt": 3700,
+    "night": 5
+  },
+  "kind": "cue",
+  "sources": [
+    "bloch-2010",
+    "nussbaumer-ochsner-2012"
+  ]
+}

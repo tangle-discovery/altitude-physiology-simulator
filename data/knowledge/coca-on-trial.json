@@ -1,0 +1,16 @@
+{
+  "id": "coca-on-trial",
+  "say": "Coca tea is the Andean welcome, and nobody has tested it properly. In Cusco those who used it [[p:salazar-2012|were ill more often]]; in a smaller count it made [[p:caravedo-2022|no clear difference]]. Drink it for the welcome.",
+  "why": "Salazar asked 991 travellers leaving, Caravedo 142 students arriving. In both, people chose for themselves, and the ones feeling bad may have drunk more. One reviewer thinks there [[p:bauer-2019|may never be proof either way]]. For people who live there it is far more than a remedy. The law on the leaf changes at the border, so do not carry it home.",
+  "when": {
+    "place": "people",
+    "min_alt": 2500,
+    "night": 1
+  },
+  "kind": "dispute",
+  "sources": [
+    "salazar-2012",
+    "caravedo-2022",
+    "bauer-2019"
+  ]
+}

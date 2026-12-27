@@ -1,0 +1,12 @@
+{
+ "id": "king-2011",
+ "cite": "King 2011, Diabetes Care",
+ "title": "Changes in altitude cause unintended insulin delivery from insulin pumps: mechanisms and implications",
+ "year": 2011,
+ "link": "https://doi.org/10.2337/dc11-0139",
+ "design": "bench tests",
+ "n": null,
+ "who": "ten insulin pumps, not people",
+ "found": "when air pressure falls, bubbles form and push out a little insulin nobody asked for",
+ "read": "abstract"
+}

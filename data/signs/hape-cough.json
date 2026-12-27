@@ -1,0 +1,15 @@
+{
+ "id": "hape-cough",
+ "name": "A new cough and a tight, bubbling chest",
+ "of": "hape",
+ "plain": "A dry cough is common in cold dry air. A cough that comes with being breathless and slow is not.",
+ "test": "Put your ear against the back, below the shoulder blades. Crackling like hair rubbed between fingers, often louder on one side, is what a clinician listens for.",
+ "first_hours": [
+  24,
+  96
+ ],
+ "do_now": "Go down now and keep effort and cold to a minimum: be carried if you can. Oxygen if there is any. Call for help.",
+ "sources": [
+  "cdc-yellow-book-altitude"
+ ]
+}

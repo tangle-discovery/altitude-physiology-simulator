@@ -1,0 +1,12 @@
+{
+  "id": "waggener-1984",
+  "cite": "Waggener 1984, J Appl Physiol",
+  "title": "Strength and cycle time of high-altitude ventilatory patterns in unacclimatized humans",
+  "year": 1984,
+  "link": "https://doi.org/10.1152/jappl.1984.56.3.576",
+  "design": "chamber study at several simulated altitudes",
+  "n": 12,
+  "who": "12 healthy young adults at sea level and simulated 8,000-14,000 ft (2,438-4,267 m)",
+  "found": "periodic breathing with apnea appeared in all subjects at altitude; cycle time ranged 12-34 s and, for a fixed pattern strength, shortened as altitude rose",
+  "read": "abstract"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "asthma",
+ "name": "Asthma",
+ "asked": "I have asthma. Does mountain air help it or hurt it?",
+ "short": "Both are possible. Well controlled asthma usually travels well. If you need your reliever three or more times a week before you leave, a hard trek is where bad attacks happen. Keep your inhalers warm against your body, not in the pack.",
+ "known": [
+  "Of 203 travellers with asthma, [[p:golan-2002|88]] had attacks on their trip, [[p:golan-2002|32]] had their worst ever and [[p:golan-2002|11]] had one that threatened their life.",
+  "Two things foretold it: needing a reliever three or more times a week before leaving ([[p:golan-2002|3.4 times]] the risk) and very hard trekking (twice). With both, the risk was [[p:golan-2002|5.5 times]] as high (2.8 to 10.8).",
+  "Mild asthma did well: [[p:huismans-2010|24]] people climbed in Tibet, some to 6,410 m, and their symptoms did not get worse.",
+  "The old belief that mountain air heals asthma is half right. Weeks of quiet treatment at about 1,600 m helped [[p:rijssenbeek-2012|137 adults]] with severe asthma, though nobody was treated the same way in the lowlands to compare. It beat staying at home in [[p:grootendorst-2001|18 teenagers]] allergic to house dust mites, which are scarce up there. But a three-week course at [[p:saxer-2019|3,100 m did no better than one at 760 m]]. A trek is none of these.",
+  "Cold dry air and hard breathing can set off an attack, and cold can stop an inhaler from working well. Doctors advise [[p:luks-2022|keeping it warm]] and staying low while asthma is poorly controlled."
+ ],
+ "unknown": [
+  "People with severe asthma on a climb. They have been studied resting at 1,600 m, not trekking.",
+  "Children with asthma on a mountain trip. We found studies of long stays in clinics, none of trips."
+ ],
+ "ask": [
+  "Is my asthma well enough controlled to go, and can we improve that in the weeks before?",
+  "What is my written plan if my reliever stops working far from help? Should I carry rescue tablets?",
+  "Is there a spare inhaler for a second person to carry?"
+ ],
+ "go_down": [
+  "Your reliever does not work the way it usually does. Up high, breathlessness at rest that does not clear is lung swelling until proved otherwise. Go down.",
+  "Too breathless to finish a sentence, blue lips, or worn out by breathing.",
+  "A cough that turns wet or frothy. That is not asthma."
+ ],
+ "left_out": "People with severe or unstable asthma, and children. The Tibet group was mild asthma only.",
+ "sources": [
+  "golan-2002",
+  "huismans-2010",
+  "rijssenbeek-2012",
+  "grootendorst-2001",
+  "saxer-2019",
+  "luks-2022"
+ ]
+}

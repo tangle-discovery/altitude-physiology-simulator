@@ -1,0 +1,12 @@
+{
+ "id": "bartsch-1990",
+ "cite": "Bartsch 1990, Lancet",
+ "title": "Comparison of carbon-dioxide-enriched, oxygen-enriched, and normal air in treatment of acute mountain sickness",
+ "year": 1990,
+ "link": "https://doi.org/10.1016/0140-6736(90)93240-p",
+ "design": "randomised trial",
+ "n": 20,
+ "who": "mountaineers ill at 4,559 m",
+ "found": "air with 33% oxygen eased mountain sickness; air with added carbon dioxide did not",
+ "read": "abstract"
+}

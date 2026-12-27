@@ -1,0 +1,30 @@
+{
+ "id": "machame-5",
+ "source": "meyer-2012",
+ "place": "Machame route, Kilimanjaro, summit day",
+ "arrive_from": 1400,
+ "nights_before": [
+  2835,
+  3840,
+  3950,
+  4600
+ ],
+ "plan": "typical",
+ "sleep_alt": 4600,
+ "day_alt": 5895,
+ "n": 28,
+ "ill": 24,
+ "rate": 85.7,
+ "score": "Lake Louise score with the sleep question",
+ "cutoff": "3 or more, with a headache",
+ "scale": "lls3",
+ "asked": "morning",
+ "night_number": 1,
+ "who": "adults",
+ "how_up": "on foot",
+ "metres_per_night": 0,
+ "medicine": "none",
+ "use": "not-used",
+ "notes": "Camp heights from the usual six day plan. The day of the 5,895 m summit, worst score of the day.",
+ "why_not": "summit day itself, not a night: the model speaks about beds"
+}

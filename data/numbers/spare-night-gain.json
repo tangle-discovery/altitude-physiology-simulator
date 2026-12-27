@@ -1,0 +1,8 @@
+{
+ "id": "spare-night-gain",
+ "kind": "computed",
+ "value": 4,
+ "unit": "people per 100",
+ "say": "about 4 fewer ill in 100",
+ "script": "scripts/frontier.mjs"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "appetite-goes-first",
+  "say": "If the one who always finishes the rice pushes the plate away at noon, ask about their head at supper. In a careful diary from Mont Blanc [[p:regnier-1911|appetite went first]], the headache hours later.",
+  "why": "Regnier, pages 81 to 83: less appetite by midday, loss of interest by evening, then cold, then headache. That is one party on one mountain. The usual list of signs includes loss of appetite but does not say what comes first, and we found no study that timed the order.",
+  "when": {
+    "place": "sick",
+    "min_alt": 3000,
+    "night": 1
+  },
+  "kind": "cue",
+  "sources": [
+    "regnier-1911"
+  ]
+}

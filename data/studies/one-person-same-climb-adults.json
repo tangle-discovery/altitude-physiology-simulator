@@ -1,0 +1,16 @@
+{
+ "id": "one-person-same-climb-adults",
+ "source": "rexhaj-2011",
+ "use": "one-person",
+ "test": "the same fast climb a year earlier",
+ "when": "a year before",
+ "place": "Jungfraujoch, 3,450 m, adults",
+ "n": 29,
+ "ill": 14,
+ "what_counted": "mountain sickness, any",
+ "caught_of_100_ill": 100,
+ "cleared_of_100_well": 73,
+ "area_under_curve": null,
+ "checked_on_new_people": true,
+ "notes": "14 of the 18 who had been ill were ill again; none of the 11 who had been well. One small study."
+}

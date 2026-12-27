@@ -1,0 +1,10 @@
+{
+  "id": "sleeping-pill",
+  "q": "can I take sleeping pills at altitude",
+  "a": "Ask a doctor before the trip, because pills differ. With one common kind, people woken at half past one at 3,800 m [[p:bouzat-2018|were slower and less steady]]. With another, trekkers at 5,000 m [[p:nickol-2006|had no harm next day]]. Never with alcohol, and not for someone who already feels ill.",
+  "sources": [
+    "bouzat-2018",
+    "nickol-2006"
+  ],
+  "place": "#night"
+}

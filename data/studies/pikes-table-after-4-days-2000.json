@@ -1,0 +1,29 @@
+{
+ "id": "pikes-table-after-4-days-2000",
+ "source": "beidleman-2019",
+ "place": "Pikes Peak, 4,300 m, after four days at 2,000 m",
+ "arrive_from": 50,
+ "nights_before": [
+  2000,
+  2000,
+  2000,
+  2000
+ ],
+ "plan": "reported",
+ "sleep_alt": 4300,
+ "day_alt": 4300,
+ "n": 9,
+ "ill": 3,
+ "rate": 33.3,
+ "score": "Environmental Symptoms Questionnaire, brain part (AMS-C)",
+ "cutoff": "0.7 or more",
+ "scale": "esqc",
+ "asked": "morning",
+ "night_number": 1,
+ "who": "men",
+ "how_up": "car",
+ "metres_per_night": 2300,
+ "medicine": "none",
+ "use": "held-out",
+ "notes": "Muza 2000, as listed in table 2 of Beidleman 2019, about 24 hours after arrival. We read the table, not the first paper."
+}

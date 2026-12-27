@@ -1,0 +1,10 @@
+{
+  "id": "can-oximeter-predict",
+  "q": "can an oximeter tell me if I will get altitude sickness",
+  "a": "Not reliably. Studies of single readings [[p:goves-2024|disagree with each other]]. A whole night of readings did [[p:abbott-2026|better than chance]] in one 2026 study of trekkers, but not well enough to decide for you. How you feel, walk and breathe tells more. A good number is never a reason to go up feeling ill.",
+  "sources": [
+    "goves-2024",
+    "abbott-2026"
+  ],
+  "place": "#check"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "bolivia-5200-placebo",
+ "source": "baillie-2009",
+ "place": "Chacaltaya, Bolivia, 5,200 m, day two",
+ "arrive_from": 100,
+ "nights_before": [
+  3650,
+  3650,
+  3650,
+  3650
+ ],
+ "plan": "typical",
+ "sleep_alt": 5200,
+ "day_alt": 5200,
+ "n": 35,
+ "ill": 23,
+ "rate": 65.7,
+ "score": "Lake Louise score with the sleep question",
+ "cutoff": "3 or more, with a headache",
+ "scale": "lls3",
+ "asked": "morning",
+ "night_number": 2,
+ "who": "adults",
+ "how_up": "plane, then car",
+ "metres_per_night": 1550,
+ "medicine": "none",
+ "use": "fit",
+ "notes": "Placebo group. The nights in La Paz before going up are typical ones, not read from the paper."
+}

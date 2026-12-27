@@ -1,0 +1,15 @@
+{
+ "id": "ams-late-start",
+ "name": "Symptoms that begin after three days at one height",
+ "of": "ams",
+ "plain": "That is probably not mountain sickness. Think of an infection, too little water, too much water, or fumes.",
+ "test": "When did you last sleep higher than the night before? If that was more than three days ago, look for another cause.",
+ "first_hours": [
+  72,
+  240
+ ],
+ "do_now": "Look for the other cause, and see a doctor. If you are very ill, go down anyway.",
+ "sources": [
+  "cdc-yellow-book-altitude"
+ ]
+}

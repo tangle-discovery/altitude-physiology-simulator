@@ -1,0 +1,15 @@
+{
+  "id": "does-the-tablet-hide-it",
+  "say": "\"The altitude tablet only hides it\" is a common fear. Expedition doctors say [[p:medex-2008|no: you adapt faster]], so feeling well on it is real. You can still fall ill on it. Painkillers are what blurs a headache.",
+  "why": "Acetazolamide makes the blood more acid, and that makes you breathe more. We found no trial set up to look for hiding, so this rests on how the drug works. With [[p:gertsch-2012|ibuprofen, 24 against 40 in 100]] scored ill, and whether it prevents or covers is argued to this day.",
+  "when": {
+    "place": "check",
+    "min_alt": 2500,
+    "night": null
+  },
+  "kind": "dispute",
+  "sources": [
+    "medex-2008",
+    "gertsch-2012"
+  ]
+}

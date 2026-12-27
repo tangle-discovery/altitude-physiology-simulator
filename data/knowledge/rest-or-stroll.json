@@ -1,0 +1,17 @@
+{
+  "id": "rest-or-stroll",
+  "say": "Lie down or stroll on day one? [[p:roach-2000|Seven men]] said lie down. [[p:schommer-2012|Sixteen people]] and [[p:rupp-2013|twelve men]] said no difference. Then 78 soldiers: those who walked up were [[p:beidleman-2023|ill sooner, better sooner]], and it came out even.",
+  "why": "The last study may explain the others: it depends on which hour you ask. All were fit young volunteers. A gentle stroll has not been shown to harm. Hard work on the first day has little to say for it and some evidence against it.",
+  "when": {
+    "place": "trip",
+    "min_alt": 2500,
+    "night": 1
+  },
+  "kind": "dispute",
+  "sources": [
+    "roach-2000",
+    "schommer-2012",
+    "rupp-2013",
+    "beidleman-2023"
+  ]
+}

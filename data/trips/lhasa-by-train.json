@@ -1,0 +1,30 @@
+{
+ "id": "lhasa-by-train",
+ "name": "Lhasa by train",
+ "home": 50,
+ "nights": [
+  {
+   "name": "On the train",
+   "alt": 2900,
+   "day": 5072
+  },
+  {
+   "name": "Lhasa",
+   "alt": 3656
+  },
+  {
+   "name": "Lhasa",
+   "alt": 3656
+  },
+  {
+   "name": "Lhasa",
+   "alt": 3656
+  }
+ ],
+ "hoursUp": 24,
+ "note": "Home height is our assumption: a lowland city. The train crosses a pass at 5,072 m. The height of the night on the train is our rough middle of the line from Xining to Golmud.",
+ "sources": [
+  "wikipedia-lhasa",
+  "gonggalanzi-2017"
+ ]
+}

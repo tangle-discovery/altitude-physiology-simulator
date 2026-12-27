@@ -1,0 +1,20 @@
+source,where,n,altitude_m,day,phase,variable,unit,mean,spread,use,note
+tymko-2021,Table 1,16,1045,1,awake,PaCO2,mmHg,38.4,3.0,tuned,baseline day 0 at 1045 m
+tymko-2021,Table 1,16,1045,1,awake,HCO3,mM,24.4,1.8,tuned,baseline day 0
+tymko-2021,Table 1,16,1045,1,awake,pH,none,7.412,0.014,tuned,baseline day 0
+tymko-2021,Table 1,16,3800,2,awake,PaCO2,mmHg,34.3,2.8,tuned,within 24 h of arrival
+tymko-2021,Table 1,16,3800,2,awake,HCO3,mM,22.5,2.2,tuned,day 2
+tymko-2021,Table 1,16,3800,2,awake,pH,none,7.424,0.017,tuned,day 2
+tymko-2021,Table 1,16,3800,9,awake,PaCO2,mmHg,30.5,1.8,tuned,day 9
+tymko-2021,Table 1,16,3800,9,awake,HCO3,mM,19.8,1.4,tuned,day 9
+tymko-2021,Table 1,16,3800,9,awake,pH,none,7.420,0.013,tuned,day 9
+subudhi-2014,abstract,21,5260,16,awake,PaO2,mmHg,45,4,held-out,day 16 acclimatised
+subudhi-2014,abstract,21,5260,16,awake,PaCO2,mmHg,21,3,held-out,day 16 acclimatised
+subudhi-2014,abstract back-calc,21,5260,1,awake,PaO2,mmHg,36,4,held-out,acute value back-calculated from day16 minus reported change
+subudhi-2014,abstract back-calc,21,5260,1,awake,PaCO2,mmHg,27,3,held-out,acute value back-calculated from day16 plus reported change
+grocott-2009,abstract,4,8400,30,awake,PaO2,mmHg,24.6,5.2,held-out,spread is half the reported range 19.1-29.5; beyond 5500 extrapolation
+grocott-2009,abstract,4,8400,30,awake,PaCO2,mmHg,13.3,2.7,held-out,spread half range 10.3-15.7; beyond 5500 extrapolation
+west-1983,full text,4,8848,30,awakeAlv,PAO2,mmHg,35,3,held-out,alveolar PO2 on the summit; beyond 5500 extrapolation
+west-1983,full text,4,8848,30,awake,PaCO2,mmHg,7.5,1,held-out,alveolar PCO2 ~ arterial on the summit; beyond 5500 extrapolation
+west-1983,full text,2,8848,30,awake,PaO2,mmHg,28,3,held-out,calculated arterial PO2 on the summit; beyond 5500 extrapolation
+fischer-2026,abstract,490,4140,16,rate,PaO2_rate,kPa_per_day,0.08,0.08,held-out,pooled acclimatisation slope; measured CI wide and not significant

@@ -1,0 +1,16 @@
+{
+ "id": "one-person-past-illness",
+ "source": "macinnis-2015",
+ "use": "one-person",
+ "test": "asking whether you were ill last time",
+ "when": "at home",
+ "place": "17 studies pooled",
+ "n": 7921,
+ "ill": null,
+ "what_counted": "mountain sickness, any",
+ "caught_of_100_ill": 50,
+ "cleared_of_100_well": 72,
+ "area_under_curve": null,
+ "checked_on_new_people": true,
+ "notes": "95% interval 40 to 59 caught, 66 to 78 cleared."
+}

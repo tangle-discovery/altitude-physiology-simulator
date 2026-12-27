@@ -1,0 +1,26 @@
+{
+ "id": "machame-2",
+ "source": "meyer-2012",
+ "place": "Machame route, Kilimanjaro, day 2",
+ "arrive_from": 1400,
+ "nights_before": [
+  2835
+ ],
+ "plan": "typical",
+ "sleep_alt": 3840,
+ "day_alt": 3840,
+ "n": 28,
+ "ill": 3,
+ "rate": 10.7,
+ "score": "Lake Louise score with the sleep question",
+ "cutoff": "3 or more, with a headache",
+ "scale": "lls3",
+ "asked": "morning",
+ "night_number": 1,
+ "who": "adults",
+ "how_up": "on foot",
+ "metres_per_night": 1005,
+ "medicine": "none",
+ "use": "held-out",
+ "notes": "Camp heights from the usual six day plan."
+}

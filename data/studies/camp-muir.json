@@ -1,0 +1,26 @@
+{
+ "id": "camp-muir",
+ "source": "daniel-2026",
+ "place": "Camp Muir, Mount Rainier, 3,100 m",
+ "arrive_from": 100,
+ "nights_before": [
+  1650
+ ],
+ "plan": "typical",
+ "sleep_alt": 3100,
+ "day_alt": 3100,
+ "n": 419,
+ "ill": 42,
+ "rate": 10.0,
+ "score": "Lake Louise score, 2018 version without the sleep question",
+ "cutoff": "3 or more, with a headache",
+ "scale": "lls2018",
+ "asked": "arrival",
+ "night_number": 1,
+ "who": "adults",
+ "how_up": "car, then on foot",
+ "metres_per_night": 1450,
+ "medicine": "none",
+ "use": "held-out",
+ "notes": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "children-going-home",
+  "say": "Children who live high are at risk on the way home from the lowlands. Of 210 children with fluid on the lungs, [[p:ucros-2023|more than half]] were going back up to their own beds.",
+  "why": "Thirty-five reports pooled; trouble began about 16 hours after arrival. The count comes from what doctors chose to publish, so the exact share is uncertain. A few children fall ill at a high home [[p:ebert-santos-2017|without having travelled at all]].",
+  "when": {
+    "place": "lung",
+    "min_alt": 2500,
+    "night": 1
+  },
+  "kind": "cue",
+  "sources": [
+    "ucros-2023",
+    "ebert-santos-2017"
+  ]
+}

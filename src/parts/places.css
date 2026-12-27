@@ -1,0 +1,7 @@
+.pick{position:relative}
+.pickin{width:100%;font:inherit;color:inherit;background:#0003;border:0;border-bottom:2px solid var(--sign);padding:10px 4px;min-height:44px}
+.dawn .pickin,.day .pickin,.stone .pickin{background:#0000000d}
+.picklist{position:absolute;left:0;right:0;top:100%;z-index:10;margin:0;padding:4px 0;list-style:none;background:var(--snow);color:var(--ink);box-shadow:0 8px 30px #0007;max-height:50vh;overflow:auto}
+.picklist li{padding:9px 12px;cursor:pointer;display:flex;gap:8px;align-items:baseline}
+.picklist li.on,.picklist li:hover{background:var(--sign)}
+.picklist b{font-weight:600}.picklist span{flex:1;font-size:15px;opacity:.7}.picklist em{font-style:normal;font-variant-numeric:tabular-nums}

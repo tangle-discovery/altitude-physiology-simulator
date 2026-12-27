@@ -1,0 +1,16 @@
+{
+ "id": "other-low-sodium",
+ "name": "Too much water",
+ "of": "other",
+ "plain": "Drinking many litres during a long hot walk thins the salt in the blood. It brings sickness, a pale damp skin, muddle, and fits. Doctors have mistaken it for brain swelling.",
+ "test": "How much did they drink? Several litres in a few hours, and muddled within a day at a modest height: think of this.",
+ "first_hours": [
+  2,
+  24
+ ],
+ "do_now": "Stop all drinks. Go down and get to a hospital fast. A fit is an emergency.",
+ "sources": [
+  "brant-zawadzki-2025",
+  "cdc-yellow-book-altitude"
+ ]
+}

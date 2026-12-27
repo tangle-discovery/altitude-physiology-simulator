@@ -1,0 +1,8 @@
+{
+ "id": "spare-night-trial-size",
+ "kind": "computed",
+ "value": 2135,
+ "unit": "people in each group",
+ "say": "about 2100 people in each group",
+ "script": "scripts/frontier.mjs"
+}

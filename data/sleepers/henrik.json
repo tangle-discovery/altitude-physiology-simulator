@@ -1,0 +1,13 @@
+{
+ "id": "henrik",
+ "name": "Henrik",
+ "invented": true,
+ "line": "Henrik, 74, a retired postman, thin as a rake. He walks slowly and always arrives.",
+ "condition": "older-people",
+ "engine": {},
+ "learn": "Across [[p:wu-2018|17 studies]] age made no clear difference to mountain sickness. His heart is what the first day tests, so he [[p:lo-2013|slept part of the way up]] last night.",
+ "sources": [
+  "wu-2018",
+  "lo-2013"
+ ]
+}

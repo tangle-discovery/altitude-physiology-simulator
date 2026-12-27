@@ -1,0 +1,15 @@
+{
+ "id": "score-lake-louise-2018",
+ "name": "The score doctors use now",
+ "of": "ams",
+ "plain": "Four questions, 0 to 3 points each: headache, stomach, tiredness, dizziness. Three or more with a headache counts as ill; 3 to 5 is mild, 6 to 9 moderate, 10 to 12 severe. Its authors wrote it for research. They say it is not meant for guides or travellers to decide with.",
+ "test": "Answer six hours or more after going up, not sooner: before that you are measuring the journey.",
+ "first_hours": [
+  6,
+  72
+ ],
+ "do_now": "Use it as a list of questions, not as a pass mark.",
+ "sources": [
+  "roach-2018"
+ ]
+}

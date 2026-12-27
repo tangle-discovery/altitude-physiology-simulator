@@ -1,0 +1,28 @@
+{
+ "id": "kilimanjaro-company",
+ "source": "eigenberger-2014",
+ "place": "Kilimanjaro, whole climb, several routes",
+ "arrive_from": 1400,
+ "nights_before": [
+  2700,
+  3700
+ ],
+ "plan": "typical",
+ "sleep_alt": 4730,
+ "day_alt": 4730,
+ "n": 917,
+ "ill": 642,
+ "rate": 70.0,
+ "score": "any of headache, nausea, vomiting, diarrhoea, loss of appetite",
+ "cutoff": "one or more",
+ "scale": "symptoms",
+ "asked": "stay",
+ "night_number": 1,
+ "who": "adults",
+ "how_up": "on foot",
+ "metres_per_night": 1000,
+ "medicine": "90% on acetazolamide",
+ "use": "not-used",
+ "notes": "70% of 917, count worked out from the percentage. Two extra days did not lower the share.",
+ "why_not": "nine in ten took acetazolamide, and one symptom was enough"
+}

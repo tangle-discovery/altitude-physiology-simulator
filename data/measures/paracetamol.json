@@ -1,0 +1,24 @@
+{
+ "id": "paracetamol",
+ "name": "Paracetamol",
+ "kind": "medicine",
+ "short": "One trial found as few people ill on it as on ibuprofen, but had no dummy group, so nobody knows if either beat nothing there.",
+ "compared_with": "ibuprofen, not a dummy pill",
+ "effect": {
+  "per100_without": 16,
+  "per100_with": 22,
+  "lo": null,
+  "hi": null,
+  "n": 225,
+  "trials": 1,
+  "lasted": "the walk to Everest base camp",
+  "note": "here \"without\" is the ibuprofen group: 18 of 112 against 25 of 113 on paracetamol"
+ },
+ "harms": "Liver harm if you take too much.",
+ "who_left_out": "No group without any tablet.",
+ "belief": "That a headache tablet prevents altitude illness. It may only hide the headache; the guideline advises against using it for prevention.",
+ "sources": [
+  "kanaan-2017",
+  "luks-2024"
+ ]
+}

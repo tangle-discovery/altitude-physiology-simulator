@@ -1,0 +1,14 @@
+{
+ "id": "ines",
+ "name": "Ines",
+ "invented": true,
+ "line": "Ines, 33, twenty-two weeks pregnant, up for two nights. She left her pack for somebody else to carry.",
+ "condition": "pregnancy",
+ "engine": {},
+ "learn": "Little has been measured. Two experiments followed [[p:artal-1995|seven]] and [[p:baumann-1985|twelve]] pregnant visitors for a few hours. We found [[p:uiaa-women-2008|no study]] that watched one sleep up high.",
+ "sources": [
+  "artal-1995",
+  "baumann-1985",
+  "uiaa-women-2008"
+ ]
+}

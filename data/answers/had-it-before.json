@@ -1,0 +1,10 @@
+{
+  "id": "had-it-before",
+  "q": "I got altitude sickness last time will I get it again",
+  "a": "Not necessarily. Past illness caught only [[p:macinnis-2015|half of those who fell ill]] next time. It means more if the trip is the same: same height, same speed. Changing the trip, with one more night lower down, is what you can control.",
+  "sources": [
+    "macinnis-2015",
+    "schneider-2002"
+  ],
+  "place": "#people"
+}

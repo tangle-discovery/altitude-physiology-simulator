@@ -1,0 +1,12 @@
+{
+  "id": "roach-2000",
+  "cite": "Roach 2000, J Appl Physiol",
+  "title": "Exercise exacerbates acute mountain sickness at simulated high altitude",
+  "year": 2000,
+  "link": "https://doi.org/10.1152/jappl.2000.88.2.581",
+  "design": "crossover chamber study",
+  "n": 7,
+  "who": "seven men, 10 hours at a pressure like 4,800 m, once with exercise and once resting",
+  "found": "illness scores of 4.4 with exercise and 1.3 at rest",
+  "read": "abstract"
+}

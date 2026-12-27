@@ -1,0 +1,9 @@
+{
+  "id": "oximeter-cold-hands",
+  "q": "my oxygen monitor says a really low number should I panic",
+  "a": "First check the number. Warm the hand, shade it, sit still, wait a minute. [[p:luks-swenson-2011|Cold fingers and bright light fool the probe]]. Then look at the person. Breathless at rest, confused, stumbling or blue-lipped matters more than any number.",
+  "sources": [
+    "luks-swenson-2011"
+  ],
+  "place": "#check"
+}

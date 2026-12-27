@@ -1,0 +1,14 @@
+{
+  "id": "just-tired",
+  "say": "Distrust the words \"just tired\". Guides and rescuers on Mount Kenya said that calling illness tiredness [[p:muthomi-2023|has cost lives]]. Rest and food mend tired people. Ask again in an hour, and watch them walk.",
+  "why": "Fifty-two guides, instructors, managers and park staff in group talks, so this is experience and not a count. The hour is our suggestion. It gives tiredness its chance to go away.",
+  "when": {
+    "place": "people",
+    "min_alt": 3000,
+    "night": null
+  },
+  "kind": "mistake",
+  "sources": [
+    "muthomi-2023"
+  ]
+}

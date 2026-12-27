@@ -1,0 +1,12 @@
+{
+ "id": "richalet-2012",
+ "cite": "Richalet 2012, Am J Respir Crit Care Med",
+ "title": "Physiological risk factors for severe high-altitude illness: a prospective cohort study",
+ "year": 2012,
+ "link": "https://doi.org/10.1164/rccm.201108-1396oc",
+ "design": "cohort",
+ "n": 1326,
+ "who": "people tested on a bike in thin air before a stay above 4,000 m",
+ "found": "23.7% had severe mountain sickness, 1.7% lung swelling, 0.98% brain swelling; severe illness on an earlier trip raised the odds 12.8 times",
+ "read": "abstract"
+}

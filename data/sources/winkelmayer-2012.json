@@ -1,0 +1,12 @@
+{
+ "id": "winkelmayer-2012",
+ "cite": "Winkelmayer 2012, Nephrol Dial Transplant",
+ "title": "Altitude and the risk of cardiovascular events in incident US dialysis patients",
+ "year": 2012,
+ "link": "https://doi.org/10.1093/ndt/gfr681",
+ "design": "health records",
+ "n": 984265,
+ "who": "people starting dialysis in the United States, 1995 to 2006, grouped by the height of their home",
+ "found": "those living at 1,830 m or higher had 31% fewer heart attacks (21 to 41%) than similar people near sea level",
+ "read": "abstract"
+}

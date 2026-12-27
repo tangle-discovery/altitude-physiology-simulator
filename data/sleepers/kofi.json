@@ -1,0 +1,12 @@
+{
+ "id": "kofi",
+ "name": "Kofi",
+ "invented": true,
+ "line": "Kofi, 27, runs mountain races and was first through the door by an hour.",
+ "condition": null,
+ "engine": {},
+ "learn": "Fit is not the same as safe. On the first day at 3,450 m, [[p:sareban-2020|42%]] of endurance athletes were ill, and [[p:sareban-2020|11%]] of untrained men.",
+ "sources": [
+  "sareban-2020"
+ ]
+}

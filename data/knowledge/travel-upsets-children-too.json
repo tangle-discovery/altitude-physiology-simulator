@@ -1,0 +1,14 @@
+{
+  "id": "travel-upsets-children-too",
+  "say": "Not every cross child on a mountain is ill from it. After a trip at sea level, [[p:theis-1993|21 in 100]] children had three of the symptoms on the list. At 2,835 metres it was 28 in 100.",
+  "why": "Theis asked 558 children at height and 405 at sea level, aged 9 to 14. So up to three quarters of what gets counted may be the journey, the bed and the excitement. Headache, breathlessness and dizziness were the ones that really rose with height.",
+  "when": {
+    "place": "sick",
+    "min_alt": 2500,
+    "night": 1
+  },
+  "kind": "dispute",
+  "sources": [
+    "theis-1993"
+  ]
+}

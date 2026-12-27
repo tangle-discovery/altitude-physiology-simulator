@@ -1,0 +1,9 @@
+{
+  "id": "fly-home-after",
+  "q": "can I fly home after altitude sickness",
+  "a": "For a headache that has cleared, usually yes. A plane cabin is set to [[p:muhm-2007|2,438 m at most]], which is lower than most places that made you ill. After fluid on the lungs, confusion, or if you still need oxygen, a doctor must say yes first. Tell the airline before the day.",
+  "sources": [
+    "muhm-2007"
+  ],
+  "place": "#sick"
+}

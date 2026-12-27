@@ -1,0 +1,28 @@
+{
+ "id": "kilimanjaro-marangu-rest",
+ "source": "jackson-2010",
+ "place": "Kibo hut, Kilimanjaro, 4,730 m, 6 day Marangu route",
+ "arrive_from": 1400,
+ "nights_before": [
+  2743,
+  3760,
+  3760
+ ],
+ "plan": "reported",
+ "sleep_alt": 4730,
+ "day_alt": 4730,
+ "n": 82,
+ "ill": 38,
+ "rate": 46.3,
+ "score": "Lake Louise score with the sleep question",
+ "cutoff": "3 or more, with a headache",
+ "scale": "lls3",
+ "asked": "arrival",
+ "night_number": 1,
+ "who": "adults",
+ "how_up": "on foot",
+ "metres_per_night": 970,
+ "medicine": "19 of the 78 followed up took acetazolamide",
+ "use": "fit",
+ "notes": "Asked in the late afternoon and evening. One spare night at 3,760 m. People chose their own version, there was no assignment by lot."
+}

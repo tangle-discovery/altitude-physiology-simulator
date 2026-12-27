@@ -1,0 +1,24 @@
+{
+ "id": "ginkgo",
+ "name": "Ginkgo",
+ "kind": "remedy",
+ "short": "Six trials that disagree wildly. The largest found nothing.",
+ "compared_with": "a dummy pill",
+ "effect": {
+  "per100_without": 34,
+  "per100_with": 35,
+  "lo": null,
+  "hi": null,
+  "n": 243,
+  "trials": 1,
+  "lasted": "the walk to Everest base camp",
+  "note": "the largest single trial; across six trials and 504 people the risk ran from 0.05 to 1.03 times, too scattered to add up"
+ },
+ "harms": "May thin the blood.",
+ "who_left_out": "Pregnant women, people on blood thinners.",
+ "belief": "A natural way to prevent altitude sickness, on sale everywhere. The best trial says no.",
+ "sources": [
+  "gertsch-2004",
+  "molano-franco-2019"
+ ]
+}

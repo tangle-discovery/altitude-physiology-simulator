@@ -1,0 +1,9 @@
+{
+  "id": "friend-stumbling",
+  "q": "my friend is confused and stumbling at altitude",
+  "a": "Treat this as an emergency. Go down now, with your friend between two people, and call for help. Do not let them sleep it off or walk alone. If there is oxygen or emergency medicine from a doctor, use it and keep moving. It can also be [[p:cdc-yellow-book-altitude|stove gas, cold, low sugar or a stroke]]. All need help fast.",
+  "sources": [
+    "cdc-yellow-book-altitude"
+  ],
+  "place": "#brain"
+}

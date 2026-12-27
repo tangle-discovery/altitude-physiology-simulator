@@ -1,0 +1,60 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "sources",
+ "type": "object",
+ "required": [
+  "id",
+  "cite",
+  "title",
+  "link",
+  "design",
+  "n",
+  "who",
+  "found",
+  "read"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+  },
+  "cite": {
+   "type": "string"
+  },
+  "title": {
+   "type": "string"
+  },
+  "year": {
+   "type": "integer",
+   "minimum": 1500,
+   "maximum": 2027
+  },
+  "link": {
+   "type": "string",
+   "pattern": "^https?://"
+  },
+  "design": {
+   "type": "string"
+  },
+  "n": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "minimum": 0
+  },
+  "who": {
+   "type": "string"
+  },
+  "found": {
+   "type": "string"
+  },
+  "read": {
+   "enum": [
+    "full text",
+    "abstract",
+    "secondary"
+   ]
+  }
+ }
+}

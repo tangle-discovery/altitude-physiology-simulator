@@ -1,0 +1,29 @@
+{
+ "id": "pheriche-1996",
+ "source": "basnyat-1999",
+ "place": "Pheriche, Nepal, 4,243 m",
+ "arrive_from": 1300,
+ "nights_before": [
+  2800,
+  3440,
+  3440,
+  3860
+ ],
+ "plan": "typical",
+ "sleep_alt": 4243,
+ "day_alt": 4243,
+ "n": 534,
+ "ill": 159,
+ "rate": 29.8,
+ "score": "Lake Louise score with the sleep question",
+ "cutoff": "3 or more, with a headache",
+ "scale": "lls3",
+ "asked": "morning",
+ "night_number": 1,
+ "who": "adults",
+ "how_up": "plane, then on foot",
+ "metres_per_night": 383,
+ "medicine": "some",
+ "use": "fit",
+ "notes": "29.8% was printed as 159 people, so 534 of the 550 counted."
+}

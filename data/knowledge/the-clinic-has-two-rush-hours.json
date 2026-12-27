@@ -1,0 +1,15 @@
+{
+  "id": "the-clinic-has-two-rush-hours",
+  "say": "At the 3,100 metre aid post on Mount Fuji patients come in two waves: [[p:yamakei-clinics-2023a|five to eleven in the evening, and midnight to six]]. If you feel fine at supper, set someone to ask you again before sleep.",
+  "why": "Two thirds of patients had mountain sickness, and about half of those had climbed all night to see the sunrise. So part of the second wave is people arriving, not people waking. Whether the night climb itself is worse is not settled: a survey of 345 on Fuji found [[p:horiuchi-2016|no clear difference]] between day climbers and hut sleepers.",
+  "when": {
+    "place": "night",
+    "min_alt": 2500,
+    "night": 1
+  },
+  "kind": "cue",
+  "sources": [
+    "yamakei-clinics-2023a",
+    "horiuchi-2016"
+  ]
+}

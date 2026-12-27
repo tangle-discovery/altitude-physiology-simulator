@@ -1,0 +1,10 @@
+{
+  "id": "stove-in-the-tent",
+  "q": "is it safe to cook in the tent",
+  "a": "No. After two hours with a stove in a small tent, stove gas held [[p:thomassen-2004|a fifth of the men's blood]]. [[p:thurman-2023|Gas canister stoves]] make it too. It feels like altitude sickness and a finger probe cannot see it. If several of you get a headache with the stove on, get outside now.",
+  "sources": [
+    "thomassen-2004",
+    "thurman-2023"
+  ],
+  "place": "#sick"
+}

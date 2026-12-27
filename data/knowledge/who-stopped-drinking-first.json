@@ -1,0 +1,17 @@
+{
+  "id": "who-stopped-drinking-first",
+  "say": "People who fall ill often pass less water. Were they dry first, or did feeling sick stop them drinking? No study has settled it. Too little and too much [[p:richardson-2009|both made eight men feel worse]].",
+  "why": "The studies are tiny: [[p:castellani-2010|seven men]], eight men, and [[p:nerin-2006|one group of soldiers]] in which the ill passed less urine but had not clearly drunk less. Mountain clinic doctors in Japan still count drying out [[p:yamakei-clinics-2023b|among the causes]]; the American guideline does not.",
+  "when": {
+    "place": "kidney",
+    "min_alt": 2500,
+    "night": 1
+  },
+  "kind": "dispute",
+  "sources": [
+    "richardson-2009",
+    "castellani-2010",
+    "nerin-2006",
+    "yamakei-clinics-2023b"
+  ]
+}

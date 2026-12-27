@@ -1,0 +1,16 @@
+{
+ "id": "hace-muddled",
+ "name": "Muddled, odd, not themselves",
+ "of": "hace",
+ "plain": "Wrong answers, strange decisions, anger or silence that is not like them. They usually say they are fine.",
+ "test": "Ask the day, the name of this place, and to count back from 100 in sevens. Ask someone who knows them if this is normal.",
+ "first_hours": [
+  24,
+  72
+ ],
+ "do_now": "Go down now, with someone who carries the load. Do not wait for morning. Give oxygen or use a pressure bag if there is one, and call for help.",
+ "sources": [
+  "luks-2024",
+  "cdc-yellow-book-altitude"
+ ]
+}

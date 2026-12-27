@@ -1,0 +1,13 @@
+{
+ "id": "plan",
+ "order": 9,
+ "clock": "Before you leave home",
+ "light": "dawn",
+ "title": "What changes the odds",
+ "part": "odds",
+ "knows": "trip",
+ "lead": "Here is what trials found, as people out of a hundred. Every one of them compares with something, and we say what.",
+ "after": [],
+ "deeper": [],
+ "sources": []
+}

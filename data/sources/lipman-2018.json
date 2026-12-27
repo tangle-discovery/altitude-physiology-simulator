@@ -1,0 +1,12 @@
+{
+ "id": "lipman-2018",
+ "cite": "Lipman 2018, Am J Med",
+ "title": "Budesonide Versus Acetazolamide for Prevention of Acute Mountain Sickness",
+ "year": 2018,
+ "link": "https://doi.org/10.1016/j.amjmed.2017.05.034",
+ "design": "randomised, blinded trial",
+ "n": 103,
+ "who": "volunteers taken from 1,240 to 3,810 m in four hours",
+ "found": "22 of 35 ill on placebo, 15 of 35 on acetazolamide, 24 of 33 on inhaled budesonide",
+ "read": "abstract"
+}

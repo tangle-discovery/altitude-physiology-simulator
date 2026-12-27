@@ -1,0 +1,8 @@
+source,where,n,altitude_m,day,phase,variable,unit,mean,spread,use,note
+rojas-camayo-2018,Fig 1 / text,416,2500,21,resident,SpO2,percent,96,1,held-out,median; IQR 95-97; model is an acclimatised lowlander not a lifelong resident
+rojas-camayo-2018,Fig 1 / text,404,2880,21,resident,SpO2,percent,95,1,held-out,median; IQR 94-96
+rojas-camayo-2018,Fig 1 / text,361,3600,21,resident,SpO2,percent,92,1.5,held-out,median; IQR 90-93
+rojas-camayo-2018,Fig 1 / text,350,3950,21,resident,SpO2,percent,90,1.5,held-out,median; IQR 88-91
+rojas-camayo-2018,Fig 1 / text,644,4100,21,resident,SpO2,percent,87,2,held-out,median; IQR 85-89
+rojas-camayo-2018,Fig 1 / text,525,4500,21,resident,SpO2,percent,87,2,held-out,median; IQR 85-89
+rojas-camayo-2018,Fig 1 / text,299,5100,21,resident,SpO2,percent,81,3,held-out,median; IQR 78-84

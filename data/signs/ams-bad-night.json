@@ -1,0 +1,18 @@
+{
+ "id": "ams-bad-night",
+ "name": "A bad night, on its own",
+ "of": "ams",
+ "plain": "Waking, gasping and strange dreams are normal up here, even in people who are perfectly well. Broken sleep by itself is not mountain sickness.",
+ "test": "In the morning: any headache? Sick? Dizzy? If none, it was only a bad night.",
+ "first_hours": [
+  0,
+  72
+ ],
+ "do_now": "Nothing, if you feel well by mid morning. If the headache is there too, do not sleep higher tonight.",
+ "sources": [
+  "roach-2018",
+  "macinnis-2013b",
+  "hall-2014",
+  "cdc-yellow-book-altitude"
+ ]
+}

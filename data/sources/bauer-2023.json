@@ -1,0 +1,12 @@
+{
+ "id": "bauer-2023",
+ "cite": "Bauer 2023, ERJ Open Res",
+ "title": "Hypoxia-altitude simulation test to predict altitude-related adverse health effects in COPD patients",
+ "year": 2023,
+ "link": "https://doi.org/10.1183/23120541.00488-2022",
+ "design": "test against later events",
+ "n": 75,
+ "who": "adults with COPD tested with thin air, then taken to 3,100 m",
+ "found": "the test missed about half of those who later had trouble (it caught 46%)",
+ "read": "abstract"
+}

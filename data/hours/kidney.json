@@ -1,0 +1,22 @@
+{
+ "id": "kidney",
+ "order": 5,
+ "clock": "The second day",
+ "light": "day",
+ "title": "You pee, and that is good news",
+ "part": "brake",
+ "knows": "kidney",
+ "lead": "Breathing hard to grab more oxygen makes your blood alkaline, and alkaline blood is itself a brake on breathing. Over days your kidneys take the brake off, by pouring bicarbonate into the urine, so you can breathe harder and hold more oxygen.",
+ "after": [
+  "This is why peeing a lot up high is a good sign: the kidney is at work and the brake is coming off. The people who fell ill tended to be the ones who [[p:loeppky-2005|passed less water early]], holding fluid instead of losing it.",
+  "The brake never comes fully off at great height. Above about 5,500 m the blood stays alkaline for good, the kidney cannot catch up, and this is one reason our computed body grows less sure the higher it climbs."
+ ],
+ "deeper": [
+  "The drug acetazolamide works along this same path: it makes the kidney dump bicarbonate faster, nudging the blood back toward acid so you breathe more, day and night. It is the body's own slow fix, hurried.",
+  "It is sometimes called a mask, as if it only hides illness. It does not: by deepening breathing it genuinely raises the oxygen in your blood. What it cannot do is replace going down when things are already bad."
+ ],
+ "sources": [
+  "loeppky-2005",
+  "gatterer-2013"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "told-to-expect-it",
+  "say": "Warning somebody about the headache can bring some of it on. In one trial the group that had been warned [[p:benedetti-2014|had more headache]], and more of the body's pain chemicals. So say what helps, not only what hurts.",
+  "why": "Benedetti planted the warning in one person and let it travel through the group. The added pain was real and could be measured. It is one study. It does not mean the illness is imagined, nor that people should go up unwarned.",
+  "when": {
+    "place": "brain",
+    "min_alt": 3000,
+    "night": 1
+  },
+  "kind": "dispute",
+  "sources": [
+    "benedetti-2014"
+  ]
+}

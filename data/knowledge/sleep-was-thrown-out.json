@@ -1,0 +1,17 @@
+{
+  "id": "sleep-was-thrown-out",
+  "say": "Bad sleep used to count towards the illness score. In 2018 the experts [[p:roach-2018|threw it out]]. So a wretched night with a clear head is mostly thin air doing what it does, not the illness.",
+  "why": "In 491 pilgrims, headache, stomach, tiredness and dizziness moved together and [[p:macinnis-2013b|sleep hardly belonged]]. In 292 expedition members, [[p:hall-2014|40% of those with a severe headache slept well]]. Not everyone is content: a 2026 study of 112 people found bad first nights did go with illness.",
+  "when": {
+    "place": "check",
+    "min_alt": 2500,
+    "night": 1
+  },
+  "kind": "dispute",
+  "sources": [
+    "williamson-2026",
+    "roach-2018",
+    "macinnis-2013b",
+    "hall-2014"
+  ]
+}

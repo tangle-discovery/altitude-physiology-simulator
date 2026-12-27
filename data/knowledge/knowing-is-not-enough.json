@@ -1,0 +1,15 @@
+{
+  "id": "knowing-is-not-enough",
+  "say": "Reading this page will not protect you. Among 1,370 climbers in four Alpine huts, [[p:berger-2023|those who knew more were ill just as often]]. What counts is what you change: a lower bed, one more night, saying so early.",
+  "why": "Berger tested knowledge as well as illness; the average was under 4 right answers in 12. Of all the things people did on Kilimanjaro about mild symptoms, [[p:croughs-2022|only not climbing further]] went with less severe illness.",
+  "when": {
+    "place": "check",
+    "min_alt": 2500,
+    "night": null
+  },
+  "kind": "mistake",
+  "sources": [
+    "berger-2023",
+    "croughs-2022"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "wind",
+  "say": "Everyone's belly blows up like a crisp packet up here, and it has to go somewhere. Two doctors reported it to a journal in 1981: \"the offense is [[p:auerbach-1981|more sociologic than physiologic]].\"",
+  "why": "Auerbach, page 174, on wind above 11,000 feet (3,350 m). Gas swells as the pressure on it falls. It eases on the way down. As far as we know nobody has counted it since. Belly pain that stays, or comes with fever, is not this.",
+  "when": {
+    "place": "trip",
+    "min_alt": 3000,
+    "night": null
+  },
+  "kind": "feel",
+  "sources": [
+    "auerbach-1981"
+  ]
+}

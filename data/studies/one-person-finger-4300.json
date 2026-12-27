@@ -1,0 +1,16 @@
+{
+ "id": "one-person-finger-4300",
+ "source": "goves-2024",
+ "use": "one-person",
+ "test": "finger reading, 85% or less",
+ "when": "on the way, 4,300 m",
+ "place": "eight expeditions",
+ "n": 83,
+ "ill": null,
+ "what_counted": "mountain sickness, any",
+ "caught_of_100_ill": 88,
+ "cleared_of_100_well": 59,
+ "area_under_curve": null,
+ "checked_on_new_people": false,
+ "notes": "Karinen 2010 as reported in the review."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "why-worse-at-night",
+  "q": "why is altitude sickness worse at night",
+  "a": "Asleep you breathe less, so oxygen drops: in one lodge from [[p:horiuchi-2018|90% before bed to 88% on waking]]. And illness takes [[p:cdc-yellow-book-altitude|2 to 12 hours]] to arrive, which puts it in the small hours. Many feel better once up. If it is getting worse, wake someone.",
+  "sources": [
+    "horiuchi-2018",
+    "cdc-yellow-book-altitude"
+  ],
+  "place": "#night"
+}

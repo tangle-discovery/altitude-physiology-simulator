@@ -1,0 +1,15 @@
+{
+  "id": "watch-your-own-number-climb",
+  "say": "On Mount Fuji doctors have patients breathe slowly and deeply and watch their own number go [[p:yamakei-clinics-2023a|from the low 80s into the 90s]]. Then they say: up here you have to breathe even while resting. Then they send them down.",
+  "why": "The number should fall back when the deep breathing stops, so it teaches and does not cure. The doctors report that after seeing it nearly everybody agrees to go down. For daytime only: at night, big breaths on purpose [[p:haldane-1922|can set the pauses going]].",
+  "when": {
+    "place": "blood",
+    "min_alt": 2500,
+    "night": null
+  },
+  "kind": "craft",
+  "sources": [
+    "yamakei-clinics-2023a",
+    "haldane-1922"
+  ]
+}

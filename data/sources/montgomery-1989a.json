@@ -1,0 +1,12 @@
+{
+ "id": "montgomery-1989a",
+ "cite": "Montgomery 1989, JAMA",
+ "title": "Effects of dexamethasone on the incidence of acute mountain sickness at two intermediate altitudes",
+ "year": 1989,
+ "link": "https://doi.org/10.1001/jama.1989.03420050084045",
+ "design": "randomised, blinded trial",
+ "n": 123,
+ "who": "health workers at Rocky Mountain ski resort meetings, 2,050 and 2,700 m",
+ "found": "on placebo 14 of 35 were ill at 2,700 m and 4 of 25 at 2,050 m; on dexamethasone 3 of 38 and 5 of 25",
+ "read": "abstract"
+}

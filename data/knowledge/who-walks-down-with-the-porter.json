@@ -1,0 +1,14 @@
+{
+  "id": "who-walks-down-with-the-porter",
+  "say": "Sick porters used to be [[p:medex-2008|paid off and sent down alone]], and many died on the way. Before you book, ask two things: who walks down with a sick porter, and in what jacket?",
+  "why": "Written by expedition doctors in a booklet for trekkers; it gives no count. The questions work because an outfit that has an answer has thought about it.",
+  "when": {
+    "place": "people",
+    "min_alt": 3000,
+    "night": null
+  },
+  "kind": "mistake",
+  "sources": [
+    "medex-2008"
+  ]
+}

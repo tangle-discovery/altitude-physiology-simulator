@@ -1,0 +1,15 @@
+{
+  "id": "rings-off",
+  "say": "Take your rings off before the first night, while they still come off. Swollen fingers, ankles and eyelids are [[p:bmj-2026-prevention|common up high]] and are not mountain sickness by themselves.",
+  "why": "Regnier woke on Mont Blanc in 1911 with [[p:regnier-1911|face and hands puffed up]] (page 84). The swelling goes when you go down. The rings are plain sense, not research. One swollen, painful leg is a different thing and needs a doctor.",
+  "when": {
+    "place": "blood",
+    "min_alt": 2500,
+    "night": 1
+  },
+  "kind": "craft",
+  "sources": [
+    "bmj-2026-prevention",
+    "regnier-1911"
+  ]
+}

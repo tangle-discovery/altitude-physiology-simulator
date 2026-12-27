@@ -1,0 +1,16 @@
+{
+  "id": "train-or-plane-to-lhasa",
+  "say": "Is the train to Lhasa kinder than the plane? A little: [[p:gonggalanzi-2016|36 against 43 in 100]] tourists ill. But the way there crosses [[p:tibet-daily-2024|ground higher than the city]], and a day or two is not long to adapt.",
+  "why": "Gonggalanzi asked 2,385 tourists; people choose how they travel, so the groups differ. Han Chinese students showed [[p:gonggalanzi-2017|33 against 43 in 100]]. A Lhasa hospital specialist tells travellers not to count on the train.",
+  "when": {
+    "place": "trip",
+    "min_alt": 3600,
+    "night": 1
+  },
+  "kind": "dispute",
+  "sources": [
+    "gonggalanzi-2016",
+    "tibet-daily-2024",
+    "gonggalanzi-2017"
+  ]
+}

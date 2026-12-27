@@ -1,0 +1,16 @@
+{
+ "id": "finger-probe",
+ "name": "A finger probe",
+ "kind": "device",
+ "short": "It tells you your oxygen now. It does not tell you who will be ill tomorrow.",
+ "compared_with": "no reading",
+ "effect": null,
+ "harms": "Cold fingers, nail varnish and movement give false low readings. A good number can falsely calm you.",
+ "who_left_out": "Almost every cut off was tested only in the people it was found in. One that was tried on new people did worse than a coin.",
+ "belief": "Below 80 means go down. Published cut offs run from 84 to 91.5, and none has held up in a second group.",
+ "sources": [
+  "leichtfried-2016",
+  "abbott-2026",
+  "goves-2024"
+ ]
+}

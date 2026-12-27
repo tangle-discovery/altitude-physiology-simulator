@@ -1,0 +1,16 @@
+{
+  "id": "climb-high-sleep-low",
+  "say": "\"Climb high, sleep low\" is older than its evidence. Where you sleep [[p:luks-2024|does matter more]] than where you walk. Whether the afternoon stroll upwards helps you adapt has hardly been tested.",
+  "why": "In 1882 Ball thought a day trip 640 m higher [[p:ball-1882|had cured him]]. On Kilimanjaro, people who went higher by day [[p:croughs-2022|reached the top more often]], but they were also on longer trips. Even rest days, the other half of the rule, rest on very little.",
+  "when": {
+    "place": "trip",
+    "min_alt": 2500,
+    "night": null
+  },
+  "kind": "dispute",
+  "sources": [
+    "luks-2024",
+    "ball-1882",
+    "croughs-2022"
+  ]
+}

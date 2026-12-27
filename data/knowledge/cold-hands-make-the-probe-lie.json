@@ -1,0 +1,14 @@
+{
+  "id": "cold-hands-make-the-probe-lie",
+  "say": "Before you believe a low finger reading, warm the hand, shade it from the sun, sit still, and watch for a full minute. [[p:luks-swenson-2011|Cold fingers, bright light and a loose clip]] all make the number wrong.",
+  "why": "Luks and Swenson, in a review of finger probes at height. The probes also get less exact below 80%, which is where high-altitude numbers live. How the person looks, walks and talks outranks the number.",
+  "when": {
+    "place": "check",
+    "min_alt": 2500,
+    "night": null
+  },
+  "kind": "craft",
+  "sources": [
+    "luks-swenson-2011"
+  ]
+}

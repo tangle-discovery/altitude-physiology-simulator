@@ -1,0 +1,14 @@
+.wtest{margin:10px 0 24px;padding:16px 18px;border:2px solid var(--sign);border-radius:2px}
+.wtest h3{font:600 17px/1 Sign;text-transform:uppercase;letter-spacing:.05em;color:var(--sign);margin-bottom:8px}
+.wtwo{display:grid;gap:18px}
+.wcard{padding:16px;background:#ffffff0a;border-radius:2px}
+.dawn .wcard,.day .wcard,.stone .wcard{background:#0000000a}
+.wcard h3{font:400 24px/1.1 Plate,serif}.wcard h3 span{font:600 13px/1 Sign;letter-spacing:.08em;vertical-align:middle;opacity:.6;margin-left:6px}
+.wlead{margin:8px 0 10px;font-size:17px}
+.wsigns{list-style:none;padding:0;margin:0}
+.wrow{display:block;width:100%;text-align:left;padding:10px 0;border-top:1px solid color-mix(in srgb,currentColor 20%,transparent);min-height:44px}
+.wn{font-weight:600}.wn:before{content:"\203A";margin-right:8px;opacity:.5}
+.wbody{padding:2px 0 12px}.wbody p{margin-top:7px}.wbody b{font-weight:600}
+.wdo{padding:8px 10px;background:#d6450022;border-left:3px solid #d64500}
+.wlook{margin-top:24px}.wlook h3{font:400 24px/1.1 Plate,serif;margin-bottom:4px}
+@media(min-width:800px){.wtwo{grid-template-columns:1fr 1fr}}

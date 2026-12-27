@@ -1,0 +1,14 @@
+{
+  "id": "big-breaths-start-it",
+  "say": "Lying awake, do not take big breaths on purpose. A few deep ones, or holding your breath, [[p:haldane-1922|can set the pauses going]]. Count your breaths if it helps, but leave their size alone.",
+  "why": "Haldane, page 117: the pauses \"can easily be started by disturbing the ordinary rhythm of breathing, as by taking a few long breaths, or holding the breath\". Seen in four waking men at 4,300 m. Nobody seems to have tested whether leaving your breathing alone helps you back to sleep. That step is ours.",
+  "when": {
+    "place": "night",
+    "min_alt": 2500,
+    "night": 1
+  },
+  "kind": "craft",
+  "sources": [
+    "haldane-1922"
+  ]
+}

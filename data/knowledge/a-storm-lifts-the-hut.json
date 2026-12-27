@@ -1,0 +1,15 @@
+{
+  "id": "a-storm-lifts-the-hut",
+  "say": "A storm lifts the hut. When the air pressure falls, the same bed holds less oxygen, as if someone had carried it uphill. On Mount Fuji [[p:horiuchi-2021|changing pressure went with illness]].",
+  "why": "Our sum: at 4,000 m a drop of 10 millibars is like going up about [[n:storm-lift]]. The Fuji study asked 353 trekkers and calls itself a pilot. Near the poles the air is thin already, and expedition doctors warn that [[p:medex-2008|a low can bring illness on lower down]].",
+  "when": {
+    "place": "trip",
+    "min_alt": 3000,
+    "night": null
+  },
+  "kind": "feel",
+  "sources": [
+    "horiuchi-2021",
+    "medex-2008"
+  ]
+}

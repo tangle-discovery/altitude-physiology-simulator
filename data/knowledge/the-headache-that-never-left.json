@@ -1,0 +1,14 @@
+{
+  "id": "the-headache-that-never-left",
+  "say": "On Aconcagua, 7 in 10 climbers whose lungs filled said an earlier mountain sickness [[p:park-2025|had never cleared]]. Unfinished illness is a reason to wait, even with a perfect forecast.",
+  "why": "Seventeen climbers in one month, asked afterwards, so memory plays a part. They had also spent fewer nights at base camp than healthy climbers. But plenty of people get lung trouble with no headache at all, so its absence is no pass.",
+  "when": {
+    "place": "lung",
+    "min_alt": 3500,
+    "night": null
+  },
+  "kind": "cue",
+  "sources": [
+    "park-2025"
+  ]
+}

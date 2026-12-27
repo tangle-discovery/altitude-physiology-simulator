@@ -1,0 +1,39 @@
+{
+ "id": "cusco-inca-trail",
+ "name": "Cusco and the Inca Trail",
+ "home": 50,
+ "nights": [
+  {
+   "name": "Cusco",
+   "alt": 3399
+  },
+  {
+   "name": "Cusco",
+   "alt": 3399
+  },
+  {
+   "name": "Cusco",
+   "alt": 3399
+  },
+  {
+   "name": "Wayllabamba",
+   "alt": 3000
+  },
+  {
+   "name": "Pacaymayo",
+   "alt": 3600,
+   "day": 4215
+  },
+  {
+   "name": "Winay Wayna",
+   "alt": 2700
+  }
+ ],
+ "hoursUp": 2,
+ "note": "Home height is our assumption: a lowland city. The highest new bed is the first one, straight off the plane.",
+ "sources": [
+  "itinerary-inca-trail",
+  "itinerary-inca-trail-hours",
+  "wikipedia-cusco"
+ ]
+}

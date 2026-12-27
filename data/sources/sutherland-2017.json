@@ -1,0 +1,12 @@
+{
+ "id": "sutherland-2017",
+ "cite": "Sutherland 2017, High Alt Med Biol",
+ "title": "MEDEX 2015: Heart Rate Variability Predicts Development of Acute Mountain Sickness",
+ "year": 2017,
+ "link": "https://doi.org/10.1089/ham.2016.0145",
+ "design": "expedition study",
+ "n": 44,
+ "who": "volunteers tested at home, then above 5,000 m in Nepal",
+ "found": "one heart rhythm measure taken at home caught 85% and cleared 88%; finger readings before the trip had an area under the curve below 0.7",
+ "read": "abstract"
+}

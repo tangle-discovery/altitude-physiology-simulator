@@ -1,0 +1,16 @@
+{
+ "id": "hape-fever",
+ "name": "A mild fever with breathlessness",
+ "of": "hape",
+ "plain": "Fluid in the lungs can bring a fever, so a fever does not prove an infection. One in five patients at a Colorado resort had one.",
+ "test": "If they are breathless at rest, treat it as the height first.",
+ "first_hours": [
+  24,
+  96
+ ],
+ "do_now": "Go down now and keep effort and cold to a minimum: be carried if you can. Oxygen if there is any. Call for help. Ask about antibiotics once lower.",
+ "sources": [
+  "hultgren-1996",
+  "cdc-yellow-book-altitude"
+ ]
+}

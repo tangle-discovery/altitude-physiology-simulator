@@ -1,0 +1,15 @@
+{
+  "id": "going-down-headache",
+  "say": "The headache can arrive on the way down. Scientists living on Pikes Peak in 1911 saw it often: friends felt well through three or four hours on top, and [[p:douglas-1913|the pain began in the train going home]].",
+  "why": "Douglas, pages 191 and 194. A second scientist on the same mountain [[p:fitzgerald-1913|had it herself]]: slight after five hours on top, worse all the way down, gone two hours later. Mild stove gas poisoning does the same: the head hurts after the oxygen has come back. These are old observations in a few people. We have not found a modern study that counted it.",
+  "when": {
+    "place": "trip",
+    "min_alt": 3000,
+    "night": 1
+  },
+  "kind": "feel",
+  "sources": [
+    "douglas-1913",
+    "fitzgerald-1913"
+  ]
+}

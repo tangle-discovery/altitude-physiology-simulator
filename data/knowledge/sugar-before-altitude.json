@@ -1,0 +1,14 @@
+{
+  "id": "sugar-before-altitude",
+  "say": "Vomiting and fast breathing in someone with diabetes may not be the altitude. Of 40 trekkers who died in Nepal, 3 seem to have died of [[p:shlim-gallie-1992|acid blood from too little insulin]]. Check the sugar and the ketones.",
+  "why": "Trekkers in Nepal from 1987 to 1991. Three cases, found by looking back at records, so the count is small. The two pictures overlap almost completely: sick, tired, breathing hard, then drowsy. Thin air has a way of getting the blame.",
+  "when": {
+    "place": "sick",
+    "min_alt": 3000,
+    "night": null
+  },
+  "kind": "mistake",
+  "sources": [
+    "shlim-gallie-1992"
+  ]
+}

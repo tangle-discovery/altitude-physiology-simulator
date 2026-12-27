@@ -1,0 +1,27 @@
+{
+ "id": "pikes-sea-level-men-day-3",
+ "source": "staab-2013",
+ "place": "Pikes Peak, 4,300 m, third day",
+ "arrive_from": 20,
+ "nights_before": [
+  4300,
+  4300
+ ],
+ "plan": "reported",
+ "sleep_alt": 4300,
+ "day_alt": 4300,
+ "n": 18,
+ "ill": 8,
+ "rate": 44.4,
+ "score": "Environmental Symptoms Questionnaire, brain part (AMS-C)",
+ "cutoff": "0.7 or more",
+ "scale": "esqc",
+ "asked": "morning",
+ "night_number": 3,
+ "who": "adults",
+ "how_up": "plane and car",
+ "metres_per_night": 0,
+ "medicine": "none",
+ "use": "fit",
+ "notes": ""
+}

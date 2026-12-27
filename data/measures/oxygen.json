@@ -1,0 +1,16 @@
+{
+ "id": "oxygen",
+ "name": "Breathing extra oxygen",
+ "kind": "device",
+ "short": "As treatment it works while you breathe it: blood oxygen rises and the headache eases. The guideline calls it a fair stand-in for going down when you cannot.",
+ "compared_with": "ordinary air",
+ "effect": null,
+ "harms": "Runs out. Feeling well on it can hide how ill you are.",
+ "who_left_out": "Trials are tiny; one had 20 climbers.",
+ "belief": "That a can of oxygen from a shop will do. A small can lasts minutes, and nobody has shown that it prevents anything.",
+ "sources": [
+  "bartsch-1990",
+  "luks-2024",
+  "simancas-racines-2018"
+ ]
+}

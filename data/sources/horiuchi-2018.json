@@ -1,0 +1,12 @@
+{
+  "id": "horiuchi-2018",
+  "cite": "Horiuchi 2018, Int J Biometeorol",
+  "title": "Barometric pressure change and heart rate response during sleeping at ~3000 m altitude",
+  "year": 2018,
+  "link": "https://doi.org/10.1007/s00484-017-1487-x",
+  "design": "one night of recordings",
+  "n": 19,
+  "who": "healthy adults, average age 32, in a mountain lodge near 3,000 m",
+  "found": "resting oxygen saturation 90.2% before bed (spread 2.2) and 87.5% after waking (spread 2.7)",
+  "read": "abstract"
+}

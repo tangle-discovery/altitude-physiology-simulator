@@ -1,0 +1,15 @@
+{
+  "id": "garlic-soup",
+  "say": "Garlic is an old mountain faith: muleteers in the Andes [[p:bert-1878|put it up their horses' noses]]. But among 491 pilgrims in Nepal, those who took it [[p:macinnis-2013|were ill more often]]. Enjoy the soup as soup.",
+  "why": "Bert, page 47 of the 1943 translation, collecting travellers' reports. The pilgrims chose for themselves, so perhaps the ones already feeling bad reached for the garlic. We found no trial that gave garlic to some and not to others.",
+  "when": {
+    "place": "people",
+    "min_alt": 2500,
+    "night": null
+  },
+  "kind": "mistake",
+  "sources": [
+    "bert-1878",
+    "macinnis-2013"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "namche-2015",
+ "source": "duke-2020",
+ "place": "Namche, Nepal, 3,400 m",
+ "arrive_from": 1300,
+ "nights_before": [
+  2800
+ ],
+ "plan": "reported",
+ "sleep_alt": 3400,
+ "day_alt": 3400,
+ "n": 529,
+ "ill": 58,
+ "rate": 11.0,
+ "score": "Lake Louise score with the sleep question",
+ "cutoff": "3 or more, with a headache",
+ "scale": "lls3",
+ "asked": "morning",
+ "night_number": 1,
+ "who": "adults",
+ "how_up": "plane, then on foot",
+ "metres_per_night": 600,
+ "medicine": "13% on acetazolamide",
+ "use": "fit",
+ "notes": "11% of 529 gives 58. One night on the way on average, range 0 to 3."
+}

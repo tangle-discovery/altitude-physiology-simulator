@@ -1,0 +1,16 @@
+{
+ "id": "ams-tired",
+ "name": "Tiredness that rest does not fix",
+ "of": "ams",
+ "plain": "More worn out than the day explains. Hard to tell from a long walk, which is why it counts for little on its own.",
+ "test": "Rest an hour and eat. If the others are up and about and you are not, say so.",
+ "first_hours": [
+  6,
+  24
+ ],
+ "do_now": "If it does not pass with rest, or gets worse, go down 300 to 1,000 m, with someone. Do not sleep higher until it has gone.",
+ "sources": [
+  "cdc-yellow-book-altitude",
+  "roach-2018"
+ ]
+}

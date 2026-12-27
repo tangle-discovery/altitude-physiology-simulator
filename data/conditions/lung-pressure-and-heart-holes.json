@@ -1,0 +1,42 @@
+{
+ "id": "lung-pressure-and-heart-holes",
+ "name": "Pulmonary hypertension and holes in the heart",
+ "asked": "I have pulmonary hypertension, or a hole in my heart. What does thin air do?",
+ "short": "High pressure in the lung arteries is among the conditions thin air is hardest on, and you may not feel it: in one trial half the people had trouble and everyone said they felt well. A small hole in the heart is a different matter.",
+ "known": [
+  "Thin air squeezes the lung arteries. If the pressure there is already high, the right side of the heart has little to spare.",
+  "In 27 people with stable disease on treatment, about 30 hours at 2,500 m brought trouble to [[p:schneider-2024|14]]. Ten had very low oxygen, [[p:schneider-2024|nine]] of them during the night. Everyone [[p:schneider-2024|felt well]]. No test at home foretold who it would be.",
+  "At 2,500 m people in another trial could cycle for [[p:schneider-2021|17 minutes]] instead of [[p:schneider-2021|24]].",
+  "At 2,048 m, [[p:lichtblau-2020|two of nine]] needed treatment, one after fainting on effort. Both came round at once with oxygen.",
+  "Doctors advise against travel above 2,500 m if the pressure is [[p:luks-2022|over 60]] or small efforts leave you breathless.",
+  "The small hole that never closed after birth is common: [[p:brenner-2015|about one adult in four]] has it, mostly without knowing. It turned up in [[p:allemann-2006|56%]] of 16 climbers who had had altitude lung swelling and [[p:allemann-2006|11%]] of 19 who had not. That is a link in 35 people, not proof of cause.",
+  "People born with a mild heart condition did as well as others in short tests above 2,500 m, [[p:vecchiato-2024|74 people]] in all."
+ ],
+ "unknown": [
+  "Whether closing a small hole changes anything at height. We found no trial.",
+  "Longer stays with pulmonary hypertension. The longest here were two nights at 2,048 m and about 30 hours at 2,500 m.",
+  "People with a single working heart chamber (a Fontan circulation) on a real mountain. A short exercise test in air like that at 2,500 m went well in [[p:muller-2022|21]] young people. That is not a night in a hut. Another team kept such people in thin air for 24 hours; we could not open that paper."
+ ],
+ "ask": [
+  "What is the pressure in my lung arteries now, and is it steady?",
+  "Can I have oxygen at my bed and in the car, not only in case of need?",
+  "If I have had altitude lung swelling, should somebody look at my heart?",
+  "How far is my route from a road down?"
+ ],
+ "go_down": [
+  "Fainting, or nearly fainting, when you make an effort. Lie down, take oxygen, go down.",
+  "A low reading at night or on waking. Do not wait until you feel bad. In that trial nobody did.",
+  "Swollen ankles or belly, chest pain, or blue lips."
+ ],
+ "left_out": "People whose disease is severe or not yet treated, and children. Everyone in the trials was stable, watched, and minutes away from oxygen.",
+ "sources": [
+  "schneider-2024",
+  "schneider-2021",
+  "lichtblau-2020",
+  "luks-2022",
+  "brenner-2015",
+  "allemann-2006",
+  "vecchiato-2024",
+  "muller-2022"
+ ]
+}

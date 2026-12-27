@@ -1,0 +1,27 @@
+{
+ "id": "scout-ranch-3048",
+ "source": "sharp-2024",
+ "place": "Philmont, New Mexico, 3,048 m",
+ "arrive_from": 200,
+ "nights_before": [
+  2011
+ ],
+ "plan": "typical",
+ "sleep_alt": 3048,
+ "day_alt": 3048,
+ "n": null,
+ "ill": null,
+ "rate": 13.7,
+ "score": "Lake Louise score with the sleep question",
+ "cutoff": "3 or more, with a headache",
+ "scale": "lls3",
+ "asked": "morning",
+ "night_number": 1,
+ "who": "adolescents aged 14 to 19",
+ "how_up": "on foot",
+ "metres_per_night": 1037,
+ "medicine": "none",
+ "use": "not-used",
+ "notes": "",
+ "why_not": "number of people not on file"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "abbott-2026",
+  "cite": "Abbott 2026, Front Physiol",
+  "title": "Prediction of acute mountain sickness from overnight pulse oximetry during ascent to Everest Base Camp: a field-based machine learning study",
+  "year": 2026,
+  "link": "https://doi.org/10.3389/fphys.2026.1939874",
+  "design": "field study with computer models",
+  "n": 139,
+  "who": "139 to 144 healthy lowlanders, depending on the night, walking to Everest base camp",
+  "found": "a whole night of finger readings foretold later illness better than chance but far from surely (0.74 on a scale where 0.5 is a coin and 1 is perfect)",
+  "read": "abstract"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "one-person-finger-same-day",
+ "source": "tang-2026",
+ "use": "one-person",
+ "test": "finger reading, 81.5% or less",
+ "when": "the same day, not a forecast",
+ "place": "4,086 m by train",
+ "n": 375,
+ "ill": null,
+ "what_counted": "moderate or severe mountain sickness",
+ "caught_of_100_ill": 67,
+ "cleared_of_100_well": 76,
+ "area_under_curve": 0.72,
+ "checked_on_new_people": false,
+ "notes": "31% ill in all."
+}

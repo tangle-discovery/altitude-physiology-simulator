@@ -1,0 +1,27 @@
+{
+ "id": "marangu-davies",
+ "source": "davies-2009",
+ "place": "Marangu route, Kilimanjaro, whole climb",
+ "arrive_from": 1400,
+ "nights_before": [
+  2700,
+  3700
+ ],
+ "plan": "reported",
+ "sleep_alt": 4700,
+ "day_alt": 5895,
+ "n": 181,
+ "ill": 139,
+ "rate": 76.8,
+ "score": "Lake Louise score with the sleep question",
+ "cutoff": "3 or more, with a headache",
+ "scale": "lls3",
+ "asked": "stay",
+ "night_number": 1,
+ "who": "adults",
+ "how_up": "on foot",
+ "metres_per_night": 1000,
+ "medicine": "some",
+ "use": "fit",
+ "notes": "Four and five day versions gave the same rate."
+}

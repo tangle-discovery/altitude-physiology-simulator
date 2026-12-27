@@ -1,0 +1,21 @@
+.ck{margin:20px 0}.ck figcaption{font:400 20px/1.25 Plate,serif;margin-bottom:10px;max-width:40rem}
+.ckwrap{width:100%}.ckc{width:100%;display:block}
+.two-say{display:grid;gap:16px;margin:18px 0}.two-say b{font-weight:600}
+@media(min-width:800px){.two-say{grid-template-columns:1fr 1fr;gap:28px}}
+.op .oplab{display:block;margin:6px 0 12px;font-weight:600}
+.op .opsel{font:inherit;color:inherit;background:#0003;border:0;border-bottom:2px solid var(--sign);padding:8px 4px;min-height:44px;max-width:100%}
+.dawn .op .opsel,.day .op .opsel,.stone .op .opsel{background:#0000000d}
+.opgrid{display:grid;grid-template-columns:repeat(20,1fr);gap:3px;max-width:30rem;margin:4px 0 12px}
+.opd{aspect-ratio:1;border-radius:50%;background:color-mix(in srgb,currentColor 22%,transparent);display:inline-block;width:11px;height:11px}
+.opd.ill{background:#d64500}
+.opd.flag{outline:2px solid currentColor;outline-offset:1px}
+.opkey{font-size:13px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center}
+.opkey .opd{margin-right:4px}
+.ck-leg{font-size:14px;margin:6px 0 0;display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center}
+.ck-k{display:inline-block;width:12px;height:12px;background:currentColor;margin-right:5px;vertical-align:-1px}
+.ck-k.ck-s{border-radius:0}.ck-k.ck-o{border-radius:50%}
+.ck-table{margin:10px 0 0;font-size:15px}.ck-table summary{cursor:pointer;min-height:40px;display:flex;align-items:center}
+.ck-scroll{overflow-x:auto}
+.ck-table table{border-collapse:collapse;width:100%;min-width:34rem}
+.ck-table th,.ck-table td{text-align:left;padding:5px 10px 5px 0;border-bottom:1px solid color-mix(in srgb,currentColor 20%,transparent);white-space:nowrap}
+.ck-table th{font-weight:600}

@@ -1,0 +1,38 @@
+{
+ "id": "had-it-before",
+ "name": "Altitude illness before",
+ "asked": "I was ill last time. Will it happen again?",
+ "short": "In adults who climb the same way, probably yes. In children, one trip says nothing about the next. What you can change is the climb. If you have had swelling of the lungs or brain, see a doctor who knows height before you go again.",
+ "known": [
+  "Taken quickly to 3,450 m twice, about a year apart, [[p:rexhaj-2011|14 of 18]] adults who were ill the first time were ill again, and nobody who had been well fell ill. That is 29 adults in all.",
+  "In children on the same trips it foretold nothing: [[p:rexhaj-2011|none of the six]] ill the first time was ill again, and four others were.",
+  "The climb can beat your history. Among mountaineers at 4,559 m who had been ill before, [[p:schneider-2002|58 in 100]] were ill after a fast climb with no recent nights up high. With both a slow climb and recent nights up high it was [[p:schneider-2002|7 in 100]].",
+  "Lung swelling comes back readily. On the same fast climb to 4,559 m it returned in [[p:bartsch-1991|7 of 11]] people on a dummy pill and [[p:bartsch-1991|1 of 10]] on nifedipine.",
+  "Doctors count an earlier attack of lung or brain swelling as [[p:bmj-2026-prevention|high risk]] on any next climb. It is not a ban. A second attack, or one at a modest height, is a reason to [[p:luks-2024b|look for a hidden cause]] in the heart or lungs."
+ ],
+ "unknown": [
+  "Whether brain swelling comes back. It is rare, and we found no count.",
+  "Whether your history still counts after ten years, or for a much slower climb.",
+  "A test at home that would tell you. A heart scan in thin air can pick out people whose lung vessels clamp down hard, but only [[p:dehnert-2015|4 of 33]] of them went on to get lung swelling."
+ ],
+ "ask": [
+  "Was it really altitude illness? What else could it have been?",
+  "After lung swelling: should somebody look at my heart, and is a medicine sensible for me next time?",
+  "Can we go through my nights one by one, and change the steepest?"
+ ],
+ "go_down": [
+  "Your own first sign from last time, whatever it was. You know it better than any chart. Stop there and then.",
+  "A dry cough, or slowing down on the flat, if you have had lung swelling before. It moves fast. Go down the same hour, do not sleep on it.",
+  "Any [[p:luks-2024|stumbling]], whether or not you have had brain swelling before. It is often the first sign."
+ ],
+ "left_out": "People who were badly ill and never went back. Most who were studied were young male climbers who took the fast way on purpose.",
+ "sources": [
+  "rexhaj-2011",
+  "schneider-2002",
+  "bartsch-1991",
+  "bmj-2026-prevention",
+  "luks-2024b",
+  "dehnert-2015",
+  "luks-2024"
+ ]
+}

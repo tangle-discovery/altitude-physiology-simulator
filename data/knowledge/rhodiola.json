@@ -1,0 +1,15 @@
+{
+  "id": "rhodiola",
+  "say": "Rhodiola, hongjingtian in Chinese, is sold as the herb to take before Lhasa. In pooled trials the odds of mountain sickness [[p:mou-2026|were the same with it and without it]].",
+  "why": "Odds ratio 1.02, somewhere between 0.69 and 1.52, so a small help or a small harm is still possible. A mountain disease specialist in Lhasa [[p:tibet-daily-2024|told the local paper]] that nothing taken beforehand of this kind is proven.",
+  "when": {
+    "place": "people",
+    "min_alt": 2500,
+    "night": null
+  },
+  "kind": "mistake",
+  "sources": [
+    "mou-2026",
+    "tibet-daily-2024"
+  ]
+}

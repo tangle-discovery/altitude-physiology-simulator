@@ -1,0 +1,55 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "signs",
+ "type": "object",
+ "required": [
+  "id",
+  "name",
+  "of",
+  "plain",
+  "do_now",
+  "sources"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+  },
+  "name": {
+   "type": "string"
+  },
+  "of": {
+   "enum": [
+    "ams",
+    "hace",
+    "hape",
+    "other"
+   ]
+  },
+  "plain": {
+   "type": "string"
+  },
+  "test": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "first_hours": {
+   "type": [
+    "array",
+    "null"
+   ]
+  },
+  "do_now": {
+   "type": "string"
+  },
+  "sources": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "uses": "sources"
+  }
+ }
+}

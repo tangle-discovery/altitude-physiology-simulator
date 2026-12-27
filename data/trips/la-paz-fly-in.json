@@ -1,0 +1,30 @@
+{
+ "id": "la-paz-fly-in",
+ "name": "Fly straight into La Paz",
+ "home": 50,
+ "nights": [
+  {
+   "name": "La Paz",
+   "alt": 3650,
+   "day": 4061
+  },
+  {
+   "name": "La Paz",
+   "alt": 3650
+  },
+  {
+   "name": "La Paz",
+   "alt": 3650
+  },
+  {
+   "name": "La Paz",
+   "alt": 3650
+  }
+ ],
+ "hoursUp": 1,
+ "note": "Home height is our assumption: a lowland city. You land at 4,061 m and sleep about 400 m lower.",
+ "sources": [
+  "wikipedia-la-paz",
+  "wikipedia-el-alto-airport"
+ ]
+}

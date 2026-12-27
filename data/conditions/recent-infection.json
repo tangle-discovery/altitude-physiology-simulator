@@ -1,0 +1,39 @@
+{
+ "id": "recent-infection",
+ "name": "A recent chest infection or covid",
+ "asked": "I have just had covid, or a chest infection. Can I still go up?",
+ "short": "A past mild covid infection did not bring more mountain sickness in the largest survey. A fresh infection is different: wait until it is over and you can walk your usual hill at your usual pace. After severe covid, get checked first.",
+ "known": [
+  "Among [[p:small-2023|2,935]] trekkers in Nepal, people who had had mild covid some months before were ill no more often than the rest.",
+  "On Jade Mountain in Taiwan they had [[p:shen-2026|1.34 times]] the odds, which could be chance (0.96 to 1.88).",
+  "One US review advises waiting [[p:luks-2022|two weeks]] after covid symptoms have gone, and a [[p:luks-2021|check-up first]] if you were in intensive care, had clots or still have symptoms. That borrows from advice to athletes. No study tested it.",
+  "In children a fresh infection matters more. The [[p:durmowicz-1997|large majority]] of visiting children with lung swelling had one. Seven children living at about 3,000 m got lung swelling [[p:mi-2023|two or three days]] into covid without having travelled at all.",
+  "Fever does not rule out altitude lung swelling. [[p:hultgren-1996|One in five]] of 150 people with it at a ski resort had a temperature above 37.8 C."
+ ],
+ "unknown": [
+  "Long covid. On 24 December 2026 PubMed held no paper that pairs it with mountain sickness.",
+  "People who were in hospital with covid. The surveys met hardly any.",
+  "How long to wait after flu or pneumonia. We found advice, no study."
+ ],
+ "ask": [
+  "Has my chest cleared, and is my oxygen normal after climbing stairs?",
+  "Should I have a walking test before I book?",
+  "If I am still short of breath, what is the cause?"
+ ],
+ "go_down": [
+  "A cough with breathlessness at rest. Treat it as lung swelling, with or without fever, and go down. Antibiotics are no reason to stay.",
+  "You are getting slower than your group each hour, on the flat.",
+  "[[p:nhs-pulmonary-embolism|Chest pain that is worse when you breathe in, sudden trouble breathing, or coughing blood]]. That can be a clot in the lung."
+ ],
+ "left_out": "People who had severe covid, people with lasting symptoms, and those who tried, felt bad and went home before the survey.",
+ "sources": [
+  "small-2023",
+  "shen-2026",
+  "luks-2022",
+  "luks-2021",
+  "durmowicz-1997",
+  "mi-2023",
+  "hultgren-1996",
+  "nhs-pulmonary-embolism"
+ ]
+}

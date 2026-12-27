@@ -1,0 +1,51 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "numbers",
+ "type": "object",
+ "required": [
+  "id",
+  "kind",
+  "value",
+  "say"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+  },
+  "kind": {
+   "enum": [
+    "computed",
+    "measured",
+    "assumed"
+   ]
+  },
+  "value": {
+   "type": [
+    "number",
+    "string",
+    "object",
+    "array"
+   ]
+  },
+  "unit": {
+   "type": "string"
+  },
+  "say": {
+   "type": "string"
+  },
+  "script": {
+   "type": "string"
+  },
+  "why": {
+   "type": "string"
+  },
+  "settle": {
+   "type": "string"
+  },
+  "tolerance": {
+   "type": "number",
+   "minimum": 0
+  }
+ }
+}

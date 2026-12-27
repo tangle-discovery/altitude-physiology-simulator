@@ -1,0 +1,14 @@
+{
+  "id": "smokers-are-not-spared",
+  "say": "\"Smokers do better up there\" has a grain of something in it. Thirty-one studies put together leaned that way a little, and the authors called it [[p:yu-2024|no clear effect]]. The cough is certain.",
+  "why": "Risk 0.88 times, range 0.78 to 1.01, and the studies disagree with each other. One guess is that smokers are used to carrying some carbon monoxide. Another is that smokers put a headache down to something else.",
+  "when": {
+    "place": "people",
+    "min_alt": 2500,
+    "night": null
+  },
+  "kind": "mistake",
+  "sources": [
+    "yu-2024"
+  ]
+}

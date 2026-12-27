@@ -1,0 +1,16 @@
+{
+ "id": "one-person-heart-rhythm-2400",
+ "source": "karinen-2012",
+ "use": "one-person",
+ "test": "heart rhythm, beat to beat",
+ "when": "on the way, 2,400 m",
+ "place": "3,000 to 4,300 m",
+ "n": 24,
+ "ill": null,
+ "what_counted": "mountain sickness, any",
+ "caught_of_100_ill": 92,
+ "cleared_of_100_well": 58,
+ "area_under_curve": null,
+ "checked_on_new_people": false,
+ "notes": ""
+}

@@ -1,0 +1,12 @@
+{
+ "id": "tymko-2021",
+ "cite": "Tymko 2021, J Appl Physiol",
+ "title": "Time course and magnitude of ventilatory and renal acid-base acclimatization following rapid ascent to and residence at 3,800 m over nine days",
+ "year": 2021,
+ "link": "https://doi.org/10.1152/japplphysiol.00973.2020",
+ "design": "arterial blood draws over a nine-day stay",
+ "n": 16,
+ "who": "16 healthy lowlanders tested at 1,045 m then on days 2 and 9 at 3,800 m (Barcroft, California)",
+ "found": "PaCO2 fell from 38.4 to 34.3 (day 2) to 30.5 mmHg (day 9); bicarbonate from 24.4 to 22.5 to 19.8 mM; arterial pH stayed near 7.41-7.42 (compensated within a day)",
+ "read": "full text"
+}

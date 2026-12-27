@@ -1,0 +1,12 @@
+{
+  "id": "vikne-2025",
+  "cite": "Vikne 2025, PLoS One",
+  "title": "Validity of pulse oximetry measures for heart rate and oxygen saturation during profound hypoxia in normobaric simulated extreme altitudes",
+  "year": 2025,
+  "link": "https://doi.org/10.1371/journal.pone.0326674",
+  "design": "laboratory test against blood samples",
+  "n": 17,
+  "who": "healthy adults breathing ever thinner air",
+  "found": "below a true 70% none of four approved probes agreed with the blood sample to within 6 points",
+  "read": "abstract"
+}

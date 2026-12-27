@@ -1,0 +1,12 @@
+{
+ "id": "noor",
+ "name": "Noor",
+ "invented": true,
+ "line": "Noor, 9, was asleep before the soup was cleared. Her father is still awake.",
+ "condition": "children",
+ "engine": {},
+ "learn": "At 3,450 m children had as little oxygen as their fathers but breathed more evenly: [[p:kohler-2008|8%]] of the night was uneven, against [[p:kohler-2008|34%]] for the men.",
+ "sources": [
+  "kohler-2008"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "one-person-clinic-first-time",
+ "source": "canoui-poitrine-2014",
+ "use": "one-person",
+ "test": "bike test in thin air plus nine questions",
+ "when": "at home",
+ "place": "a stay up high, first timers",
+ "n": 480,
+ "ill": null,
+ "what_counted": "severe altitude illness",
+ "caught_of_100_ill": 87,
+ "cleared_of_100_well": 73,
+ "area_under_curve": 0.89,
+ "checked_on_new_people": false,
+ "notes": "Few people sent their forms back."
+}

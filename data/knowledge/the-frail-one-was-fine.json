@@ -1,0 +1,15 @@
+{
+  "id": "the-frail-one-was-fine",
+  "say": "Do not look for the weak one. In the first party on Chimborazo three hardened mountaineers lay helpless while the frail fourth, who [[p:whymper-1892|could hardly cross a flat road without sitting down]], kept the fire going and nursed them.",
+  "why": "Whymper, page 51. One story proves nothing, but the counts agree: among 827 climbers at 4,559 m, [[p:schneider-2002|training made no difference]] to who fell ill. What counted was earlier illness, speed, and recent nights up high.",
+  "when": {
+    "place": "people",
+    "min_alt": 2500,
+    "night": null
+  },
+  "kind": "mistake",
+  "sources": [
+    "schneider-2002",
+    "whymper-1892"
+  ]
+}

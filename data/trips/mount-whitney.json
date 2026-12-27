@@ -1,0 +1,26 @@
+{
+ "id": "mount-whitney",
+ "name": "Mount Whitney with a night at Trail Camp",
+ "home": 50,
+ "nights": [
+  {
+   "name": "Lone Pine",
+   "alt": 1128
+  },
+  {
+   "name": "Trail Camp",
+   "alt": 3660
+  },
+  {
+   "name": "Trail Camp",
+   "alt": 3660,
+   "day": 4421
+  }
+ ],
+ "hoursUp": 5,
+ "note": "Home height is our assumption: a lowland city. Trail Camp at about 3,660 m (12,000 ft).",
+ "sources": [
+  "itinerary-whitney-3-days",
+  "wikipedia-mount-whitney"
+ ]
+}

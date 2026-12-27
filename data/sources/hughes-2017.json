@@ -1,0 +1,12 @@
+{
+ "id": "hughes-2017",
+ "cite": "Hughes 2017, Sleep",
+ "title": "The Impact of Altitude on Sleep-Disordered Breathing in Children Dwelling at High Altitude: A Crossover Study",
+ "year": 2017,
+ "link": "https://doi.org/10.1093/sleep/zsx120",
+ "design": "sleep recordings at two heights",
+ "n": 10,
+ "who": "school-age children living at about 2,500 m who already had signs of poor breathing in sleep",
+ "found": "breathing stops were 2.4 an hour at 1,644 m and about 11 at 2,531 m",
+ "read": "abstract"
+}

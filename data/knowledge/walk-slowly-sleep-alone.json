@@ -1,0 +1,15 @@
+{
+  "id": "walk-slowly-sleep-alone",
+  "say": "In La Paz newcomers are told: [[p:naiz-2026|andar despacito, comer poquito, dormir solito]]. Walk slowly, eat little, sleep alone. The first fits all we know. The second suits a stomach on strike. The third nobody has studied.",
+  "why": "A popular saying, printed again in a newspaper column in 2026. For the first: [[p:cdc-yellow-book-altitude|only mild exercise for 48 hours]] is standard advice. We found no trial of small meals on arrival. The third is usually said with a wink.",
+  "when": {
+    "place": "people",
+    "min_alt": 3000,
+    "night": 1
+  },
+  "kind": "feel",
+  "sources": [
+    "naiz-2026",
+    "cdc-yellow-book-altitude"
+  ]
+}

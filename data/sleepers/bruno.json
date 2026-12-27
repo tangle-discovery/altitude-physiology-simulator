@@ -1,0 +1,13 @@
+{
+ "id": "bruno",
+ "name": "Bruno",
+ "invented": true,
+ "line": "Bruno, 58, a big man and the best cook here, with his breathing machine on a battery beside him.",
+ "condition": "sleep-apnoea",
+ "engine": {},
+ "learn": "Without a machine, people with sleep apnoea had [[p:nussbaumer-ochsner-2012b|86]] breathing stops an hour at 2,590 m. With one it was [[p:latshang-2012|19]], and with acetazolamide as well, [[p:latshang-2012|7]].",
+ "sources": [
+  "nussbaumer-ochsner-2012b",
+  "latshang-2012"
+ ]
+}

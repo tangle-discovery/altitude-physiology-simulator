@@ -1,0 +1,12 @@
+{
+ "id": "gertsch-2010",
+ "cite": "Gertsch 2010, Wilderness Environ Med",
+ "title": "Prospective, double-blind, randomized, placebo-controlled comparison of acetazolamide versus ibuprofen for prophylaxis against high altitude headache: the Headache Evaluation at Altitude Trial (HEAT)",
+ "year": 2010,
+ "link": "https://doi.org/10.1016/j.wem.2010.06.009",
+ "design": "randomised, blinded trial",
+ "n": 265,
+ "who": "trekkers from 4,280 or 4,358 m to 4,928 m",
+ "found": "28.6% ill on placebo, 18.8% on acetazolamide, 13.7% on ibuprofen",
+ "read": "abstract"
+}

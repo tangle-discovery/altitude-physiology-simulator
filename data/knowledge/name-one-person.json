@@ -1,0 +1,14 @@
+{
+  "id": "name-one-person",
+  "say": "Three doctors in the group? Name one of them. Where nobody is in charge of health, everyone holds one piece and [[p:richalet-2022|nobody adds them up]]. Do it before the first night.",
+  "why": "From a published look back at one event: fourteen doctors and three altitude specialists, and a slow decision all the same. The authors call it \"expert group syndrome\". One event proves little, but it needs no doctors to happen in your group.",
+  "when": {
+    "place": "people",
+    "min_alt": 2500,
+    "night": null
+  },
+  "kind": "craft",
+  "sources": [
+    "richalet-2022"
+  ]
+}

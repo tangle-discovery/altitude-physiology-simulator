@@ -1,0 +1,12 @@
+{
+ "id": "beidleman-2019",
+ "cite": "Beidleman 2019, Physiol Rep",
+ "title": "New metric of hypoxic dose predicts altitude acclimatization status following various ascent profiles",
+ "year": 2019,
+ "link": "https://doi.org/10.14814/phy2.14263",
+ "design": "statistical model of nine staged and rapid ascent studies",
+ "n": 188,
+ "who": "lowlanders, 18 to 66 years, tested after about 24 hours at 4 km following 13 different ways up",
+ "found": "the more height and time gathered on the way, the fewer ill: log odds 2.188 minus 0.5335 for each km day above 1,200 m; area under the curve 0.83 (0.79 to 0.91). It covers one target height only, about 4 km",
+ "read": "full text"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "mont-blanc",
+ "name": "Mont Blanc with Gran Paradiso first",
+ "home": 400,
+ "nights": [
+  {
+   "name": "Chabod hut",
+   "alt": 2750
+  },
+  {
+   "name": "Chamonix",
+   "alt": 1035,
+   "day": 4061
+  },
+  {
+   "name": "Chamonix",
+   "alt": 1035
+  },
+  {
+   "name": "Tete Rousse hut",
+   "alt": 3167
+  },
+  {
+   "name": "Gouter hut",
+   "alt": 3835,
+   "day": 4808
+  }
+ ],
+ "hoursUp": 3,
+ "note": "Home height is our assumption. The page gives the first hut only as above 2,700 m; Chamonix at 1,035 m is from general knowledge.",
+ "sources": [
+  "itinerary-mont-blanc-6-days"
+ ]
+}

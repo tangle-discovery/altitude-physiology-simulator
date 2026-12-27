@@ -1,0 +1,26 @@
+{
+ "id": "swiss-hut-1990-4559",
+ "source": "maggiorini-1990",
+ "place": "Swiss Alpine hut, 4,559 m",
+ "arrive_from": 500,
+ "nights_before": [
+  3647
+ ],
+ "plan": "typical",
+ "sleep_alt": 4559,
+ "day_alt": 4559,
+ "n": 209,
+ "ill": 111,
+ "rate": 53.1,
+ "score": "list of symptoms, before the Lake Louise score existed",
+ "cutoff": "more than two symptoms or signs, on interview and examination",
+ "scale": "symptoms",
+ "asked": "morning",
+ "night_number": 1,
+ "who": "adults",
+ "how_up": "on foot",
+ "metres_per_night": 912,
+ "medicine": "none",
+ "use": "fit",
+ "notes": "Count worked back from the printed percentage. Most parties sleep once on the way to this hut; the paper abstract does not say how many."
+}

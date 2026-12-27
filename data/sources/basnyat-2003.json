@@ -1,0 +1,12 @@
+{
+ "id": "basnyat-2003",
+ "cite": "Basnyat 2003, High Alt Med Biol",
+ "title": "Efficacy of low-dose acetazolamide (125 mg BID) for the prophylaxis of acute mountain sickness: a prospective, double-blind, randomized, placebo-controlled trial",
+ "year": 2003,
+ "link": "https://doi.org/10.1089/152702903321488979",
+ "design": "randomised, blinded trial",
+ "n": 155,
+ "who": "trekkers between Pheriche (4,243 m) and Lobuche (4,937 m)",
+ "found": "20 of 81 on placebo ill, 9 of 74 on acetazolamide",
+ "read": "abstract"
+}

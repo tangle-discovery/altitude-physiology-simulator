@@ -1,0 +1,37 @@
+{
+ "id": "eye-surgery",
+ "name": "Eye surgery",
+ "asked": "I have had an operation on my eyes. What does height do to them?",
+ "short": "One thing is dangerous: a gas bubble left in the eye after retina surgery. It swells as you climb, even on a mountain road at 1,000 m, and can take your sight. Do not go up until your eye surgeon says it has gone.",
+ "known": [
+  "A man of 65 was driven up to 2,160 m three weeks after retina surgery, with gas still in his eye. It ached, then he vomited. He lost the sight of that eye [[p:chang-2025|for good]].",
+  "Another report gathers 12 people with a gas bubble whose eyes hurt on trips to [[p:teng-2026|1,000 m or more]]. How long the bubble lasts depends on the gas. It can be five weeks or more.",
+  "Old knife-cut surgery for short sight (radial keratotomy) makes eyes drift far-sighted up high: by [[p:mader-1995|1 dioptre]] at 3,660 m and nearly [[p:mader-1995|2]] at 5,180 m in the four eyes tested. The change takes about a day to build up.",
+  "Laser surgery holds up much better. After a week at 3,874 m, [[p:huang-2025|36 people]] who had had it saw as sharply as before.",
+  "It is not perfect at extremes. Of six Everest climbers with LASIK, [[p:dimmig-2003|three]] saw perfectly well on the summit and three had some blurring, which cleared lower down. Two doctors who climbed [[p:boes-2001|8 and 14 weeks]] after LASIK lost some distance sight for a while."
+ ],
+ "unknown": [
+  "How soon after laser surgery it is wise to go very high. The two early climbers are all we found.",
+  "New lenses after cataract surgery, and glaucoma drops, on a climb. We did not find a study that tested them."
+ ],
+ "ask": [
+  "Is there gas in my eye, which gas, and on what date will it be gone?",
+  "Which operation did I have, exactly? Get the name on paper.",
+  "Should I carry a spare pair of glasses for far sight?",
+  "Can I use my drops if they have been frozen?"
+ ],
+ "go_down": [
+  "Pain, fullness or dimming sight on the way up with a gas bubble in your eye. Turn round at once and go to an eye hospital. Vomiting can come from the eye.",
+  "Sudden blur, a dark patch or a curtain in one eye, in anyone. Go down and have the eye examined.",
+  "Sore, gritty, streaming eyes after a day on snow. That is snow blindness. Do not walk on alone."
+ ],
+ "left_out": "Nearly everyone. These are studies of a handful of eyes, mostly in young, fit climbers and in men.",
+ "sources": [
+  "chang-2025",
+  "teng-2026",
+  "mader-1995",
+  "huang-2025",
+  "dimmig-2003",
+  "boes-2001"
+ ]
+}

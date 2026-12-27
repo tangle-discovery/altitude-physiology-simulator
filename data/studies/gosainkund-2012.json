@@ -1,0 +1,27 @@
+{
+ "id": "gosainkund-2012",
+ "source": "macinnis-2013",
+ "place": "Gosainkunda, Nepal, 4,380 m, on arrival",
+ "arrive_from": 1400,
+ "nights_before": [
+  1950,
+  3566
+ ],
+ "plan": "reported",
+ "sleep_alt": 4380,
+ "day_alt": 4380,
+ "n": 491,
+ "ill": 167,
+ "rate": 34.0,
+ "score": "Lake Louise score with the sleep question",
+ "cutoff": "3 or more, with a headache",
+ "scale": "lls3",
+ "asked": "arrival",
+ "night_number": 1,
+ "who": "Nepalese pilgrims",
+ "how_up": "bus, then on foot",
+ "metres_per_night": 814,
+ "medicine": "none",
+ "use": "fit",
+ "notes": "The last bed was at 3,566 m on average (spread 652 m)."
+}

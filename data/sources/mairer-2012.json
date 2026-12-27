@@ -1,0 +1,12 @@
+{
+  "id": "mairer-2012",
+  "cite": "Mairer 2012, PLoS One",
+  "title": "MRI evidence: acute mountain sickness is not associated with cerebral edema formation during simulated high altitude",
+  "year": 2012,
+  "link": "https://doi.org/10.1371/journal.pone.0050334",
+  "design": "brain scans before and after thin air",
+  "n": 20,
+  "who": "20 men, eight hours in thin air, once resting and once with exercise",
+  "found": "brains took on water in thin air, more so with exercise, but no more in people who felt ill",
+  "read": "abstract"
+}

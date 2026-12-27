@@ -1,0 +1,14 @@
+{
+  "id": "skiers-lungs-below-2500",
+  "say": "Fluid on the lungs is not only for high peaks. One hospital in the French Alps saw [[p:gabry-2003|52 skiers with it]], all from between 1,400 and 2,400 metres. The 2,500 metre line is drawn on paper.",
+  "why": "Gabry, eight winters of records, other causes ruled out as far as they could be. Most were young men with no earlier illness and all got better. It is rare: a series counts the ill, not the thousands who skied and were fine.",
+  "when": {
+    "place": "lung",
+    "min_alt": 1400,
+    "night": 2
+  },
+  "kind": "mistake",
+  "sources": [
+    "gabry-2003"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+ "id": "score-three-answers",
+ "name": "One group of people, three answers",
+ "of": "ams",
+ "plain": "143 trekkers at Manang filled in the forms. Three points or more: [[p:cameron-2026|45]] in 100 ill. Five or more: [[p:cameron-2026|29]]. By the other well known questionnaire: [[p:cameron-2026|19]]. Nothing changed but the ruler.",
+ "test": null,
+ "first_hours": null,
+ "do_now": "Read every illness rate with this in mind, ours too.",
+ "sources": [
+  "cameron-2026",
+  "meier-2017"
+ ]
+}

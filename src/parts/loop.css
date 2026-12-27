@@ -1,0 +1,11 @@
+.loop-cap{font:400 clamp(36px,11.4vw,84px)/1.04 Plate,Georgia,serif;white-space:pre;height:2.12em;display:flex;align-items:flex-end;max-width:none}
+.loop-cap.quiet{opacity:.72}
+.loop-pad{display:block;width:100%;padding:0;margin:10px 0 0;touch-action:manipulation;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+.loop-pad canvas{display:block;width:100%}
+.loop-ctl{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:2px}
+.loop-b{min-height:56px;padding:0;text-align:left;text-decoration:underline;text-underline-offset:5px;font-size:19px;line-height:1.25}
+.loop-you{font-size:18px;min-height:2.9em}
+.loop-bed{display:flex;align-items:center;gap:8px;border-top:1px solid #ffffff33;border-bottom:1px solid #ffffff33;margin:8px 0 18px}
+.loop-bed p{flex:1;text-align:center;font-size:19px;line-height:1.25;margin:0!important}.loop-bed b{font-weight:600;white-space:nowrap}
+.loop-bed button{width:64px;height:64px;font-size:26px;flex:none}.loop-bed button:disabled{opacity:.25}
+.loop-say>*{max-width:40rem;margin-top:12px}.loop-say b{font-weight:600}.loop-say a{color:inherit}.loop-big{font-size:22px;line-height:1.35}

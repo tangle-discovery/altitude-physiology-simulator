@@ -1,0 +1,15 @@
+{
+  "id": "down-in-the-dark",
+  "say": "Confused, stumbling, or breathless at rest: the handbooks say [[p:medex-2008|now, not in the morning]]. Nobody has compared the two. A night path has its own dangers, so lights, company, and the easiest way down.",
+  "why": "The advice is the experience of expedition doctors, and it fits what is known: these two illnesses can kill within hours. The guideline puts [[p:luks-2024|going down first]] and says never alone. We found no study of leaving at night against waiting. If moving is impossible, oxygen or a pressure bag buys time.",
+  "when": {
+    "place": "sick",
+    "min_alt": 3000,
+    "night": null
+  },
+  "kind": "dispute",
+  "sources": [
+    "medex-2008",
+    "luks-2024"
+  ]
+}

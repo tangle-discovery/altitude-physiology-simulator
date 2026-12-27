@@ -1,0 +1,32 @@
+{
+ "id": "khumbu-2006-above-4500",
+ "source": "vardy-2006",
+ "place": "Everest region, 4,500 to 5,000 m",
+ "arrive_from": 1300,
+ "nights_before": [
+  2800,
+  3440,
+  3440,
+  3860,
+  4250,
+  4250
+ ],
+ "plan": "typical",
+ "sleep_alt": 4930,
+ "day_alt": 4930,
+ "n": null,
+ "ill": null,
+ "rate": 51,
+ "score": "Lake Louise score with the sleep question",
+ "cutoff": "3 or more, with a headache",
+ "scale": "lls3",
+ "asked": "morning",
+ "night_number": 1,
+ "who": "adults",
+ "how_up": "on foot",
+ "metres_per_night": 680,
+ "medicine": "none",
+ "use": "not-used",
+ "notes": "",
+ "why_not": "number of people in each height band not on file"
+}

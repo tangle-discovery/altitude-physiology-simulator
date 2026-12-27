@@ -1,0 +1,53 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "studies",
+ "type": "object",
+ "required": [
+  "id",
+  "source",
+  "n",
+  "use"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+  },
+  "source": {
+   "type": "string",
+   "uses": "sources"
+  },
+  "n": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "minimum": 1
+  },
+  "ill": {
+   "type": [
+    "number",
+    "null"
+   ]
+  },
+  "rate": {
+   "type": [
+    "number",
+    "null"
+   ],
+   "minimum": 0,
+   "maximum": 100
+  },
+  "use": {
+   "enum": [
+    "fit",
+    "held-out",
+    "one-person",
+    "not-used"
+   ]
+  },
+  "notes": {
+   "type": "string"
+  }
+ }
+}

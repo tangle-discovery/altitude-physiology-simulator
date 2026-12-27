@@ -1,0 +1,38 @@
+{
+ "id": "epilepsy",
+ "name": "Epilepsy and seizures",
+ "asked": "I have epilepsy. Is going high likely to bring on a seizure?",
+ "short": "If medicine holds your seizures, experts think height adds little risk, but nobody has followed people with epilepsy up a mountain to check. Missed tablets, broken sleep and alcohol are the likelier culprits. Go with someone who knows what to do.",
+ "known": [
+  "In healthy men, a first seizure up high is rare: [[p:srinath-2022|41]] among 39,213 who stayed above 2,500 m for more than a month. In [[p:srinath-2022|12]] of them the cause was a clot in a vein of the brain.",
+  "Old, quiet epilepsy can come back. A woman of 35, free of seizures since she was 20 and on no medicine, [[p:basnyat-1998|had a fatal one]] during a trek in Nepal. She had also just been ill and taken an antibiotic, so height may not be to blame. This is one case.",
+  "A first seizure can come [[p:daleau-2006|without any mountain sickness]], as one person found after a night at 5,200 m.",
+  "Doctors advise people whose seizures are [[p:luks-2022|poorly controlled]] to stay low, and warn against taking topiramate together with acetazolamide.",
+  "The climbers' medical commission names [[p:uiaa-neuro-2009|lost sleep and alcohol]] as things to avoid."
+ ],
+ "unknown": [
+  "Nobody has studied people with epilepsy on a trip to height. On 24 December 2026 PubMed held five papers with epilepsy and altitude in their titles: two on rats given epilepsy drugs, one more on rats, one single case, and one on people who live in Tibet.",
+  "Whether thin air changes the level of epilepsy medicine in people. It did in the rats."
+ ],
+ "ask": [
+  "Do any of my medicines clash with acetazolamide or with a stomach-bug antibiotic?",
+  "Should I carry a rescue medicine, and who in my group can give it?",
+  "If I came off tablets years ago, does this trip change that advice?",
+  "Is climbing, or walking on exposed ground, sensible for me at any height?"
+ ],
+ "go_down": [
+  "Any seizure up high. When it is over and the person is safe, go down and be seen by a doctor, even with known epilepsy. Up there it can also mean [[p:bmj-2026-prevention|brain swelling, low salt or low sugar]], or a clot.",
+  "A seizure that lasts [[p:nhs-seizure|more than five minutes]], or longer than is usual for you, or a second one before waking. This is an emergency anywhere.",
+  "A new headache with a seizure, weakness or blurred sight. Say the word clot."
+ ],
+ "left_out": "Women, and everybody with epilepsy. The big study took healthy men and left out anyone with a seizure in the two years before.",
+ "sources": [
+  "srinath-2022",
+  "basnyat-1998",
+  "daleau-2006",
+  "luks-2022",
+  "uiaa-neuro-2009",
+  "bmj-2026-prevention",
+  "nhs-seizure"
+ ]
+}

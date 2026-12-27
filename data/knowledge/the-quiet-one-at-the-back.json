@@ -1,0 +1,15 @@
+{
+  "id": "the-quiet-one-at-the-back",
+  "say": "Watch the one who stops caring, not the one who complains. No interest in the sunset, jacket left open, food untouched. In 1911 a doctor wrote of his own first evening ill that [[p:regnier-1911|everything became indifferent]].",
+  "why": "Regnier, page 82, our translation of \"tout devient indifférent\". The 2024 guideline lists [[p:luks-2024|apathy and not looking after oneself]] among the early, easily missed signs of brain swelling. How often quietness is a true warning has not been measured.",
+  "when": {
+    "place": "people",
+    "min_alt": 3000,
+    "night": 1
+  },
+  "kind": "cue",
+  "sources": [
+    "regnier-1911",
+    "luks-2024"
+  ]
+}

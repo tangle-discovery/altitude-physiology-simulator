@@ -1,0 +1,12 @@
+{
+ "id": "allemann-2006",
+ "cite": "Allemann 2006, JAMA",
+ "title": "Patent foramen ovale and high-altitude pulmonary edema",
+ "year": 2006,
+ "link": "https://doi.org/10.1001/jama.296.24.2954",
+ "design": "heart scans in two groups",
+ "n": 35,
+ "who": "16 climbers who had had high altitude lung swelling and 19 who had not",
+ "found": "56% of the first group and 11% of the second had a small hole between the upper heart chambers (odds 10.9 times, 1.9 to 64)",
+ "read": "abstract"
+}

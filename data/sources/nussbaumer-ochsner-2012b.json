@@ -1,0 +1,12 @@
+{
+ "id": "nussbaumer-ochsner-2012b",
+ "cite": "Nussbaumer-Ochsner 2012, Chest",
+ "title": "Patients with obstructive sleep apnea syndrome benefit from acetazolamide during an altitude sojourn: a randomized, placebo-controlled, double-blind trial",
+ "year": 2012,
+ "link": "https://doi.org/10.1378/chest.11-0375",
+ "design": "randomised crossover trial",
+ "n": 45,
+ "who": "adults with sleep apnoea sleeping without their machine at 1,860 m and 2,590 m",
+ "found": "breathing stops went from 51 an hour at 490 m to 86 at 2,590 m, and night oxygen saturation from 93% to 85%",
+ "read": "abstract"
+}

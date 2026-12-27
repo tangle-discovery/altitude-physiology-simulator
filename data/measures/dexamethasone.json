@@ -1,0 +1,27 @@
+{
+ "id": "dexamethasone",
+ "name": "Dexamethasone",
+ "kind": "medicine",
+ "short": "A strong steroid that prevents and treats the brain side of altitude illness. It eases the illness without getting you used to height.",
+ "compared_with": "a dummy pill",
+ "effect": {
+  "per100_without": 45,
+  "per100_with": 27,
+  "lo": 16,
+  "hi": 45,
+  "n": 176,
+  "trials": 4,
+  "lasted": "the first day at height",
+  "interval": "95% interval",
+  "note": "as treatment, 47 in 100 were free of all symptoms within 16 hours against none on a dummy (one trial, 35 people)"
+ },
+ "harms": "Symptoms can come back when it stops. High blood sugar, poor sleep, mood changes.",
+ "who_left_out": "Children should not take it for prevention, says the guideline. Women are few in the trials.",
+ "belief": "That it is a stronger version of acetazolamide. It works another way and leaves the body no better used to height.",
+ "sources": [
+  "nieto-estrada-2017",
+  "simancas-racines-2018",
+  "maggiorini-2006",
+  "luks-2024"
+ ]
+}

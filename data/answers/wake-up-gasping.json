@@ -1,0 +1,10 @@
+{
+  "id": "wake-up-gasping",
+  "q": "why do I wake up gasping at altitude",
+  "a": "In thin air the sleeping brain breathes in waves: a few big breaths, then a pause. The gasp is the breath coming back. Above about 2,700 m [[p:cdc-yellow-book-altitude|nearly everyone does it]]. It is different if you are breathless awake and resting, or coughing: then get help and go down.",
+  "sources": [
+    "cdc-yellow-book-altitude",
+    "nussbaumer-ochsner-2012"
+  ],
+  "place": "#night"
+}

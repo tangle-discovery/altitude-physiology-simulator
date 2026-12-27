@@ -1,0 +1,12 @@
+{
+  "id": "schommer-2012",
+  "cite": "Schommer 2012, J Appl Physiol",
+  "title": "Exercise intensity typical of mountain climbing does not exacerbate acute mountain sickness in normobaric hypoxia",
+  "year": 2012,
+  "link": "https://doi.org/10.1152/japplphysiol.00329.2012",
+  "design": "randomised crossover trial",
+  "n": 16,
+  "who": "16 adults, 18 hours in air like 4,500 m, once with exercise and once resting",
+  "found": "no clear difference: 64% ill with exercise, 43% at rest",
+  "read": "abstract"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "xue-children-2",
+ "source": "cheng-2017",
+ "place": "Xue Mountain, 3,100 m, second evening",
+ "arrive_from": 5,
+ "nights_before": [
+  2460
+ ],
+ "plan": "reported",
+ "sleep_alt": 3100,
+ "day_alt": 3100,
+ "n": 197,
+ "ill": 58,
+ "rate": 29.4,
+ "score": "Lake Louise score with the sleep question",
+ "cutoff": "3 or more, with a headache",
+ "scale": "lls3",
+ "asked": "arrival",
+ "night_number": 1,
+ "who": "children aged 11 and 12",
+ "how_up": "on foot",
+ "metres_per_night": 640,
+ "medicine": "none",
+ "use": "fit",
+ "notes": ""
+}

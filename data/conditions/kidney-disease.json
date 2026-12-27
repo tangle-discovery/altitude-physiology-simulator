@@ -1,0 +1,38 @@
+{
+ "id": "kidney-disease",
+ "name": "Kidney disease",
+ "asked": "My kidneys do not work well. Does height matter?",
+ "short": "Hardly anyone has followed visitors with kidney disease up high, so nobody can give you a number. Fluid balance, blood pressure and several mountain medicines all depend on your kidneys. Make the plan with your kidney team, medicine by medicine.",
+ "known": [
+  "Your kidneys do quiet work up high. They pass the salts that let your breathing speed up. A [[p:luks-2008|review from 2008]] says how little is known about people whose kidneys cannot, and worries that low oxygen may wear weak kidneys down faster.",
+  "Several mountain medicines leave the body through the kidneys. Doctors say the amounts [[p:luks-2022|have to be changed]] for people with kidney disease, so a friend's tablets are not for you.",
+  "There is one published warning. A man of 20 on home dialysis, who lived by the sea, went up to [[p:vizcarra-2022|3,827 m]] and got lung swelling. He needed a breathing machine, and recovered. One person cannot tell us how often that happens.",
+  "There is one hopeful sign. [[p:suh-2015|Ten people]] with a transplant or who had given an organ trekked to 5,150 m in Nepal, about as well as healthy companions. Only one of them had a new kidney. The rest were liver patients and donors.",
+  "Living high is a separate question, with a surprise in it. Among [[p:winkelmayer-2012|984,265]] Americans starting dialysis, those living above 1,830 m had [[p:winkelmayer-2012|31% fewer]] heart attacks than those near sea level. People who live high differ in many ways, so this is no reason to move."
+ ],
+ "unknown": [
+  "Whether visitors with kidney disease get more mountain sickness. On 24 December 2026 PubMed held three papers that name both. One was on mice, one was a single trekker with diabetes, and one was the transplant trek above.",
+  "Whether living high harms weak kidneys. A 2026 search of five databases [[p:kanjanabuch-2026|found no study]] that compared like with like.",
+  "People on dialysis or with a new kidney who travel up. We found single people only."
+ ],
+ "ask": [
+  "Which of my medicines, and which mountain medicines, need changing for my kidneys?",
+  "Is ibuprofen out for me? Many people carry it for headaches up high.",
+  "How much should I drink? The usual advice to drink plenty may be wrong for me.",
+  "If I need dialysis, who can do it near where I am staying?"
+ ],
+ "go_down": [
+  "Passing much less water, swollen ankles or face, or your weight climbing day by day.",
+  "Breathless lying down, or at rest. Go down.",
+  "Vomiting or drowsiness that does not pass, or a heartbeat that skips and races."
+ ],
+ "left_out": "Nearly everyone. Healthy volunteers are chosen for having good kidneys, and we found no group study of visitors whose kidneys are weak.",
+ "sources": [
+  "luks-2008",
+  "luks-2022",
+  "vizcarra-2022",
+  "suh-2015",
+  "winkelmayer-2012",
+  "kanjanabuch-2026"
+ ]
+}

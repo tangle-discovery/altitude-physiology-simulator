@@ -1,0 +1,14 @@
+.cabox{width:100%;font:inherit;color:inherit;background:#0000000d;border:0;border-bottom:2px solid currentColor;padding:10px 4px;min-height:44px;margin-bottom:8px}
+.calist{list-style:none;padding:0;margin:0}
+.caitem{border-top:1px solid color-mix(in srgb,currentColor 22%,transparent)}
+.carow{display:flex;align-items:center;gap:10px;width:100%;padding:12px 0;text-align:left;min-height:48px}
+.can{font-weight:600;font-size:19px}
+.cadot{width:11px;height:11px;border-radius:50%;background:currentColor;flex:none}
+.cadot.gap{background:none;border:2px solid currentColor}
+.cabody{padding:0 0 16px 21px}
+.caq{font:italic 19px/1.3 Plate,serif;margin:2px 0 10px}
+.cashort{font-size:19px;margin-bottom:12px}
+.cablock{margin-top:14px}.cablock h4{font:600 15px/1 Sign;text-transform:uppercase;letter-spacing:.05em;opacity:.7;margin-bottom:6px}
+.cablock p{margin-top:7px}
+.cagap{border-left:3px solid currentColor;padding-left:12px;opacity:.95}
+.caout{margin-top:12px;font-size:16px}.caout b{font-weight:600}

@@ -1,0 +1,16 @@
+{
+  "id": "must-there-be-a-headache",
+  "say": "By the book, no headache means no mountain sickness. [[p:luks-2024|Some doctors think the book is wrong.]] Sick, dizzy and worn out without one on your first night? Treat it as real, and go no higher.",
+  "why": "The 2018 rules [[p:roach-2018|kept headache as a must]], so that studies would count alike. That is a rule for counting people, not for looking after them. It runs the other way too: about half of the headaches in one study of 60 came [[p:silber-2003|with nothing else]].",
+  "when": {
+    "place": "check",
+    "min_alt": 2500,
+    "night": 1
+  },
+  "kind": "dispute",
+  "sources": [
+    "luks-2024",
+    "roach-2018",
+    "silber-2003"
+  ]
+}

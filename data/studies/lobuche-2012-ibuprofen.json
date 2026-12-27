@@ -1,0 +1,31 @@
+{
+ "id": "lobuche-2012-ibuprofen",
+ "source": "gertsch-2012",
+ "place": "Lobuche, Nepal, 4,928 m",
+ "arrive_from": 1300,
+ "nights_before": [
+  2800,
+  3440,
+  3440,
+  3860,
+  4243
+ ],
+ "plan": "typical",
+ "sleep_alt": 4928,
+ "day_alt": 4928,
+ "n": null,
+ "ill": null,
+ "rate": 24.4,
+ "score": "Lake Louise score with the sleep question",
+ "cutoff": "3 or more, with a headache",
+ "scale": "lls3",
+ "asked": "morning",
+ "night_number": 1,
+ "who": "adults",
+ "how_up": "on foot",
+ "metres_per_night": 685,
+ "medicine": "ibuprofen",
+ "use": "not-used",
+ "notes": "",
+ "why_not": "on a medicine"
+}

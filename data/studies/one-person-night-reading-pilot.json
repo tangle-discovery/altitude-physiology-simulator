@@ -1,0 +1,16 @@
+{
+ "id": "one-person-night-reading-pilot",
+ "source": "cutts-2026",
+ "use": "one-person",
+ "test": "a whole night of finger readings and a computer",
+ "when": "on the way, 2,600 m",
+ "place": "4,554 m",
+ "n": 20,
+ "ill": null,
+ "what_counted": "mountain sickness, any",
+ "caught_of_100_ill": 100,
+ "cleared_of_100_well": 100,
+ "area_under_curve": null,
+ "checked_on_new_people": false,
+ "notes": "Twenty people and more than 40 measures each: a computer can always sort so few. Treat the 100 as a warning, not a result."
+}

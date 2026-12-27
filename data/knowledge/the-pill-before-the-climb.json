@@ -1,0 +1,15 @@
+{
+  "id": "the-pill-before-the-climb",
+  "say": "A Fuji guide warns against taking headache and travel pills before you feel anything and climbing on: the illness can [[p:yamakei-guide-2022|arrive all at once]]. Trials are kinder: [[p:gertsch-2012|fewer people fell ill]] on ibuprofen. Both may be right.",
+  "why": "The trial counted headaches in 232 trekkers on one stage: 24 against 40 in 100. The guide speaks from experience and gives no count. Nobody has checked whether painkillers make the bad cases come later and harder. If you took something, count that as a reason to stay at this height today.",
+  "when": {
+    "place": "check",
+    "min_alt": 2500,
+    "night": null
+  },
+  "kind": "dispute",
+  "sources": [
+    "yamakei-guide-2022",
+    "gertsch-2012"
+  ]
+}

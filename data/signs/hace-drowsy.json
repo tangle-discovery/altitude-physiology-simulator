@@ -1,0 +1,16 @@
+{
+ "id": "hace-drowsy",
+ "name": "Too sleepy to wake properly",
+ "of": "hace",
+ "plain": "Hard to wake, drifts off while you talk. This is late.",
+ "test": "Can they be woken, sit up and answer? Never leave someone to sleep it off.",
+ "first_hours": [
+  24,
+  96
+ ],
+ "do_now": "Go down now, with someone who carries the load. Do not wait for morning. Give oxygen or use a pressure bag if there is one, and call for help. Lay them on their side.",
+ "sources": [
+  "luks-2024",
+  "cdc-yellow-book-altitude"
+ ]
+}

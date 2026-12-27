@@ -1,0 +1,15 @@
+{
+  "id": "keep-your-chest-free",
+  "say": "High up, never hold your breath to do something. Breathe out as you bend for the boot, and let out the chest strap. In 1892 Conway found a held breath or a tight rope [[p:conway-1894|brought giddiness at once]].",
+  "why": "Conway, page 459, above 18,000 feet (5,500 m); \"a few deep breaths\" put it right. After lacing one boot \"one had to lie down and take breath before one could lace the next\" (page 517). In 2023 clinic doctors in Japan gave [[p:yamakei-clinics-2023b|the same warning]] about bracing and holding your breath on rock. We know of no study of it. The chest strap is ours.",
+  "when": {
+    "place": "night",
+    "min_alt": 4500,
+    "night": null
+  },
+  "kind": "craft",
+  "sources": [
+    "conway-1894",
+    "yamakei-clinics-2023b"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "kilimanjaro-lemosho",
+ "name": "Kilimanjaro by the Lemosho route, 8 days",
+ "home": 50,
+ "nights": [
+  {
+   "name": "Moshi",
+   "alt": 900
+  },
+  {
+   "name": "Mti Mkubwa Camp",
+   "alt": 2750
+  },
+  {
+   "name": "Shira 1 Camp",
+   "alt": 3500
+  },
+  {
+   "name": "Shira 2 Camp",
+   "alt": 3900
+  },
+  {
+   "name": "Barranco Camp",
+   "alt": 3950,
+   "day": 4600
+  },
+  {
+   "name": "Karanga Camp",
+   "alt": 4035
+  },
+  {
+   "name": "Barafu Camp",
+   "alt": 4670
+  },
+  {
+   "name": "Mweka Camp",
+   "alt": 3100,
+   "day": 5895
+  }
+ ],
+ "hoursUp": 6,
+ "note": "Home height is our assumption: a lowland city. One more night on the plateau than Machame.",
+ "sources": [
+  "itinerary-lemosho"
+ ]
+}

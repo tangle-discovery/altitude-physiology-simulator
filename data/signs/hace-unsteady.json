@@ -1,0 +1,18 @@
+{
+ "id": "hace-unsteady",
+ "name": "Cannot walk a straight line",
+ "of": "hace",
+ "plain": "Often the first sign that the brain is swelling. They stagger like a drunk, sit down a lot, and drop things.",
+ "test": "Ten steps on flat ground, heel touching toe, arms at the sides, no pack. Have a well person do it first. Stepping off or falling means brain swelling until proven otherwise.",
+ "first_hours": [
+  24,
+  72
+ ],
+ "do_now": "Go down now, with someone who carries the load. Do not wait for morning. Give oxygen or use a pressure bag if there is one, and call for help. Without treatment coma can follow within 12 to 24 hours.",
+ "sources": [
+  "luks-2024",
+  "cdc-yellow-book-altitude",
+  "roach-2018",
+  "baumgartner-2002"
+ ]
+}

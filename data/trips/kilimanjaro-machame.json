@@ -1,0 +1,42 @@
+{
+ "id": "kilimanjaro-machame",
+ "name": "Kilimanjaro by the Machame route, 7 days",
+ "home": 50,
+ "nights": [
+  {
+   "name": "Moshi",
+   "alt": 900
+  },
+  {
+   "name": "Machame Camp",
+   "alt": 2835
+  },
+  {
+   "name": "Shira Cave Camp",
+   "alt": 3750
+  },
+  {
+   "name": "Barranco Camp",
+   "alt": 3950,
+   "day": 4600
+  },
+  {
+   "name": "Karanga Camp",
+   "alt": 4000
+  },
+  {
+   "name": "Barafu Camp",
+   "alt": 4600
+  },
+  {
+   "name": "Mweka Camp",
+   "alt": 3100,
+   "day": 5895
+  }
+ ],
+ "hoursUp": 6,
+ "note": "Home height is our assumption: a lowland city. Climbs to Lava Tower on day three and sleeps lower.",
+ "sources": [
+  "itinerary-machame-7-days"
+ ]
+}
